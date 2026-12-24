@@ -1,0 +1,4510 @@
+[
+  {
+    "key": "V4:kokushi-pon",
+    "id": "kokushi-pon",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "V4:suuankou-19900",
+    "id": "suuankou-19900",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "1m",
+      "3p",
+      "4s",
+      "5s",
+      "6s",
+      "7p"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "V4:v3-threshold-0-own0-target2-s0-+100",
+    "id": "v3-threshold-0-own0-target2-s0-+100",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0-+100",
+    "id": "wait-ryanmen-v3-threshold-6-own0-target2-s0-+100",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0",
+    "id": "wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0",
+    "id": "wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "V4:v4-riichi-i0-g3500",
+    "id": "v4-riichi-i0-g3500",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "V4:v4-riichi-i1-g3500",
+    "id": "v4-riichi-i1-g3500",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "V4:v4-riichi-i1-g5000",
+    "id": "v4-riichi-i1-g5000",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-1han-target3-s0-ron",
+    "id": "fu70-1han-target3-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-1han-target2-s0-ron",
+    "id": "fu70-1han-target2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-1han-target2-s0-pass",
+    "id": "fu70-1han-target2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-2han-target3-s0-ron",
+    "id": "fu70-2han-target3-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-2han-target2-s0-ron",
+    "id": "fu70-2han-target2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-2han-target2-s0-pass",
+    "id": "fu70-2han-target2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-3han-target2-s0-ron",
+    "id": "fu70-3han-target2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "70-fu:fu70-3han-target2-s0-pass",
+    "id": "fu70-3han-target2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-50-fu-ron",
+    "id": "fu-ryanmen-50-fu-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-50-fu-pass",
+    "id": "fu-ryanmen-50-fu-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "High-fu:fu60-3han-target2-s0-ron",
+    "id": "fu60-3han-target2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "High-fu:fu80-3han-target2-s0-ron",
+    "id": "fu80-3han-target2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "High-fu:fu80-3han-target2-s0-pass",
+    "id": "fu80-3han-target2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "High-fu:fu80-2han-target2-s0-ron",
+    "id": "fu80-2han-target2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "High-fu:fu80-2han-target2-s0-pass",
+    "id": "fu80-2han-target2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-100-fu-ron",
+    "id": "fu-ryanmen-100-fu-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-100-fu-pass",
+    "id": "fu-ryanmen-100-fu-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Rare yaku:sanshoku_doukou-t2-s0-ron",
+    "id": "sanshoku_doukou-t2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Rare yaku:sanshoku_doukou-t2-s0-pass",
+    "id": "sanshoku_doukou-t2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Rare yaku:ryanpeikou-t2-s0-ron",
+    "id": "ryanpeikou-t2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Rare yaku:ryanpeikou-t2-s0-pass",
+    "id": "ryanpeikou-t2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Rare yaku:sankantsu-t2-s0-ron",
+    "id": "sankantsu-t2-s0-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Rare yaku:sankantsu-t2-s0-pass",
+    "id": "sankantsu-t2-s0-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-1-2-child-cross-1h",
+    "id": "boundary-1-2-child-cross-1h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-1-2-child-cross-2h",
+    "id": "boundary-1-2-child-cross-2h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-1-2-dealer-cross-1h",
+    "id": "boundary-1-2-dealer-cross-1h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-1-2-dealer-cross-2h",
+    "id": "boundary-1-2-dealer-cross-2h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-2-3-child-cross-2h",
+    "id": "boundary-2-3-child-cross-2h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-2-3-child-cross-3h",
+    "id": "boundary-2-3-child-cross-3h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-2-3-dealer-cross-2h",
+    "id": "boundary-2-3-dealer-cross-2h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-2-3-dealer-cross-3h",
+    "id": "boundary-2-3-dealer-cross-3h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-3-4-child-cross-3h",
+    "id": "boundary-3-4-child-cross-3h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-3-4-child-cross-4h",
+    "id": "boundary-3-4-child-cross-4h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-3-4-dealer-cross-3h",
+    "id": "boundary-3-4-dealer-cross-3h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-3-4-dealer-cross-4h",
+    "id": "boundary-3-4-dealer-cross-4h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-4-5-child-cross-4h",
+    "id": "boundary-4-5-child-cross-4h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-4-5-child-cross-5h",
+    "id": "boundary-4-5-child-cross-5h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-4-5-dealer-cross-4h",
+    "id": "boundary-4-5-dealer-cross-4h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revised Han:boundary-4-5-dealer-cross-5h",
+    "id": "boundary-4-5-dealer-cross-5h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-5h",
+    "id": "wait-ryanmen-boundary-5-6-child-cross-5h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-6h",
+    "id": "wait-ryanmen-boundary-5-6-child-cross-6h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-5h",
+    "id": "wait-ryanmen-boundary-5-6-dealer-cross-5h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-6h",
+    "id": "wait-ryanmen-boundary-5-6-dealer-cross-6h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h",
+    "id": "wait-ryanmen-boundary-7-8-child-cross-7h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-8h",
+    "id": "wait-ryanmen-boundary-7-8-child-cross-8h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-7h",
+    "id": "wait-ryanmen-boundary-7-8-dealer-cross-7h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-8h",
+    "id": "wait-ryanmen-boundary-7-8-dealer-cross-8h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h",
+    "id": "wait-ryanmen-boundary-10-11-child-cross-10h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-11h",
+    "id": "wait-ryanmen-boundary-10-11-child-cross-11h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-10h",
+    "id": "wait-ryanmen-boundary-10-11-dealer-cross-10h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-11h",
+    "id": "wait-ryanmen-boundary-10-11-dealer-cross-11h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-6h",
+    "id": "wait-ryanmen-same-tier-6-7-child-ron-6h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-7h",
+    "id": "wait-ryanmen-same-tier-6-7-child-ron-7h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-child-pass-6h",
+    "id": "wait-ryanmen-same-tier-6-7-child-pass-6h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-6h",
+    "id": "wait-ryanmen-same-tier-6-7-dealer-ron-6h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-7h",
+    "id": "wait-ryanmen-same-tier-6-7-dealer-ron-7h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-pass-6h",
+    "id": "wait-ryanmen-same-tier-6-7-dealer-pass-6h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-8h",
+    "id": "wait-ryanmen-same-tier-8-10-child-ron-8h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-9h",
+    "id": "wait-ryanmen-same-tier-8-10-child-ron-9h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-10h",
+    "id": "wait-ryanmen-same-tier-8-10-child-ron-10h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-8h",
+    "id": "wait-ryanmen-same-tier-8-10-child-pass-8h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-9h",
+    "id": "wait-ryanmen-same-tier-8-10-child-pass-9h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-8h",
+    "id": "wait-ryanmen-same-tier-8-10-dealer-ron-8h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-9h",
+    "id": "wait-ryanmen-same-tier-8-10-dealer-ron-9h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-10h",
+    "id": "wait-ryanmen-same-tier-8-10-dealer-ron-10h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-8h",
+    "id": "wait-ryanmen-same-tier-8-10-dealer-pass-8h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-9h",
+    "id": "wait-ryanmen-same-tier-8-10-dealer-pass-9h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-11h",
+    "id": "wait-ryanmen-same-tier-11-12-child-ron-11h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-12h",
+    "id": "wait-ryanmen-same-tier-11-12-child-ron-12h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-11h",
+    "id": "wait-ryanmen-same-tier-11-12-dealer-ron-11h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-12h",
+    "id": "wait-ryanmen-same-tier-11-12-dealer-ron-12h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-user-234-all-genbutsu-neutral",
+    "id": "selection-user-234-all-genbutsu-neutral",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "2s",
+      "5sr"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-user-234-all-genbutsu-threshold",
+    "id": "selection-user-234-all-genbutsu-threshold",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "2s",
+      "5sr"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-terminal-pair-234-all-genbutsu-neutral",
+    "id": "selection-terminal-pair-234-all-genbutsu-neutral",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "2s",
+      "5sr"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-terminal-pair-234-all-genbutsu-threshold",
+    "id": "selection-terminal-pair-234-all-genbutsu-threshold",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "2s",
+      "5sr"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-overlap-234-all-genbutsu-neutral",
+    "id": "selection-overlap-234-all-genbutsu-neutral",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "2s",
+      "5sr"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-overlap-234-all-genbutsu-threshold",
+    "id": "selection-overlap-234-all-genbutsu-threshold",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "2s",
+      "5sr"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-terminal-pair-678-all-genbutsu-neutral",
+    "id": "selection-terminal-pair-678-all-genbutsu-neutral",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "5sr",
+      "8s"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-terminal-pair-678-all-genbutsu-threshold",
+    "id": "selection-terminal-pair-678-all-genbutsu-threshold",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "5sr",
+      "8s"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-overlap-678-all-genbutsu-neutral",
+    "id": "selection-overlap-678-all-genbutsu-neutral",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "5sr",
+      "8s"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Selection extension:selection-overlap-678-all-genbutsu-threshold",
+    "id": "selection-overlap-678-all-genbutsu-threshold",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "reach"
+      }
+    ],
+    "riichi_discards": [
+      "5sr",
+      "8s"
+    ],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-closed",
+    "id": "wait-ryanmen-quality-kuisagari-sanshoku-closed",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-open-dora",
+    "id": "wait-ryanmen-quality-kuisagari-sanshoku-open-dora",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-closed",
+    "id": "wait-ryanmen-quality-kuisagari-ittsu-closed",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-open-dora",
+    "id": "wait-ryanmen-quality-kuisagari-ittsu-open-dora",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Quality reconstruction:quality-kuisagari-chanta-closed",
+    "id": "quality-kuisagari-chanta-closed",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Quality reconstruction:quality-kuisagari-chanta-open-dora",
+    "id": "quality-kuisagari-chanta-open-dora",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-closed",
+    "id": "wait-ryanmen-quality-kuisagari-honitsu-closed",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open",
+    "id": "wait-ryanmen-quality-kuisagari-honitsu-open",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open-dora",
+    "id": "wait-ryanmen-quality-kuisagari-honitsu-open-dora",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-shousangen-dead-chun-ron",
+    "id": "manual-shousangen-dead-chun-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-shousangen-dead-chun-pass",
+    "id": "manual-shousangen-dead-chun-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-chiitoitsu-ron",
+    "id": "manual-chiitoitsu-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-chiitoitsu-pass",
+    "id": "manual-chiitoitsu-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanankou-ron",
+    "id": "wait-ryanmen-manual-sanankou-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanankou-pass",
+    "id": "wait-ryanmen-manual-sanankou-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-suuankou-ron",
+    "id": "manual-suuankou-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "consumed": [
+          "4p",
+          "4p"
+        ],
+        "pai": "4p",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-suuankou-pass",
+    "id": "manual-suuankou-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "consumed": [
+          "4p",
+          "4p"
+        ],
+        "pai": "4p",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-honroutou-red-white-gap9000",
+    "id": "manual-honroutou-red-white-gap9000",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5pr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "C",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "C",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-honroutou-red-nine-gap9000",
+    "id": "manual-honroutou-red-nine-gap9000",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-honroutou-two-red-dragon-gap9000",
+    "id": "manual-honroutou-two-red-dragon-gap9000",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "C",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-honroutou-three-nine-gap9000",
+    "id": "manual-honroutou-three-nine-gap9000",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-call-2100-own10000-gap900",
+    "id": "manual-call-2100-own10000-gap900",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-call-2100-own10000-gap2100",
+    "id": "manual-call-2100-own10000-gap2100",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-call-2100-own0-gap900",
+    "id": "manual-call-2100-own0-gap900",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-call-2100-own0-gap1200",
+    "id": "manual-call-2100-own0-gap1200",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000",
+    "id": "manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-han-boundary-1-2-payer-stable-1h",
+    "id": "manual-han-boundary-1-2-payer-stable-1h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-han-boundary-1-2-payer-stable-2h",
+    "id": "manual-han-boundary-1-2-payer-stable-2h",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-honroutou-chiitoitsu-ron",
+    "id": "manual-honroutou-chiitoitsu-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manual revision:manual-honroutou-chiitoitsu-pass",
+    "id": "manual-honroutou-chiitoitsu-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-ron",
+    "id": "wait-ryanmen-manual-sanshoku-doujun-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-pass",
+    "id": "wait-ryanmen-manual-sanshoku-doujun-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-1",
+    "id": "manuscript-honba-1",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-5",
+    "id": "manuscript-honba-5",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-10",
+    "id": "manuscript-honba-10",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-1",
+    "id": "wait-ryanmen-manuscript-deposits-1",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-5",
+    "id": "wait-ryanmen-manuscript-deposits-5",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-10",
+    "id": "wait-ryanmen-manuscript-deposits-10",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Yakuman pursuit pilot:yakuman-kokushi-f",
+    "id": "yakuman-kokushi-f",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5mr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "type": "ryukyoku"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Yakuman pursuit pilot:yakuman-ryuuiisou-g2-scores-revised",
+    "id": "yakuman-ryuuiisou-g2-scores-revised",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-90-fu-ron",
+    "id": "fu-ryanmen-90-fu-ron",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-90-fu-pass",
+    "id": "fu-ryanmen-90-fu-pass",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu supplement:fu-supplement-B",
+    "id": "fu-supplement-B",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu supplement:fu-supplement-C",
+    "id": "fu-supplement-C",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Fu supplement:fu-supplement-D",
+    "id": "fu-supplement-D",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-tsuuiisou-scores-revised",
+    "id": "yakuman-extension-tsuuiisou-scores-revised",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "5mr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "C",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-shousuushii-scores-revised",
+    "id": "yakuman-extension-shousuushii-scores-revised",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-chuuren poutou-scores-revised",
+    "id": "yakuman-extension-chuuren poutou-scores-revised",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5mr",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-suukantsu",
+    "id": "yakuman-extension-suukantsu",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "F",
+          "F"
+        ],
+        "pai": "F",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "consumed": [
+          "F",
+          "F",
+          "F"
+        ],
+        "pai": "F",
+        "type": "daiminkan"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:iipeikou-chi-closed-1300",
+    "id": "iipeikou-chi-closed-1300",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:iipeikou-chi-closed-2100",
+    "id": "iipeikou-chi-closed-2100",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:iipeikou-chi-open-1300",
+    "id": "iipeikou-chi-open-1300",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:fu40-1han-nonthird-gap1200",
+    "id": "fu40-1han-nonthird-gap1200",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:fu40-1han-nonthird-gap1400",
+    "id": "fu40-1han-nonthird-gap1400",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:fu60-3han-gap7900-controlled",
+    "id": "fu60-3han-gap7900-controlled",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-A1",
+    "id": "nagashi-A1",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-A2",
+    "id": "nagashi-A2",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-B1",
+    "id": "nagashi-B1",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-B2",
+    "id": "nagashi-B2",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-C1",
+    "id": "nagashi-C1",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "C",
+          "C"
+        ],
+        "pai": "C",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-C2",
+    "id": "nagashi-C2",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-C3",
+    "id": "nagashi-C3",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Revision proposal:nagashi-C4",
+    "id": "nagashi-C4",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "No direct-only proposal:fu50-1han-nonthird-gap1500",
+    "id": "fu50-1han-nonthird-gap1500",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "No direct-only proposal:fu50-1han-nonthird-gap1700",
+    "id": "fu50-1han-nonthird-gap1700",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "V4:v3-threshold-0-own0-target2-s0--100",
+    "id": "v3-threshold-0-own0-target2-s0--100",
+    "group": "Core",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100",
+    "id": "wait-ryanmen-v3-threshold-6-own0-target2-s0--100",
+    "group": "Control",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0",
+    "id": "wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0",
+    "group": "Control",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0",
+    "id": "wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0",
+    "group": "Control",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-0",
+    "id": "manuscript-honba-0",
+    "group": "Control",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-0",
+    "id": "wait-ryanmen-manuscript-deposits-0",
+    "group": "Control",
+    "native_legal": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "riichi_discards": [],
+    "source_matches": true,
+    "viewer_input_matches": true,
+    "valid_responses": 8
+  }
+]

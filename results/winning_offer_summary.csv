@@ -1,0 +1,51 @@
+category,model,eligible,correct,accuracy_percent,selected_ron,selected_pass,insufficient_ron_accepted,sufficient_ron_declined
+Overall,Akochan,121,121,100.0,72,49,0,0
+Overall,Mortal Guard ON,121,113,93.38842975206612,64,57,0,8
+Overall,Mortal Guard OFF,121,72,59.50413223140496,105,16,41,8
+Overall,Miai A,121,84,69.42148760330579,63,58,14,23
+Overall,Miai B,121,86,71.07438016528926,65,56,14,21
+Overall,Miai C,121,87,71.90082644628099,68,53,15,19
+Overall,Miai H,121,87,71.90082644628099,70,51,16,18
+Overall,Manue,121,72,59.50413223140496,121,0,49,0
+Overall,Always Ron,121,72,59.50413223140496,121,0,49,0
+Overall,Always Pass,121,49,40.49586776859504,0,121,0,72
+S01 Score and Rank Awareness,Akochan,11,11,100.0,8,3,0,0
+S01 Score and Rank Awareness,Mortal Guard ON,11,11,100.0,8,3,0,0
+S01 Score and Rank Awareness,Mortal Guard OFF,11,8,72.72727272727273,11,0,3,0
+S01 Score and Rank Awareness,Miai A,11,10,90.9090909090909,7,4,0,1
+S01 Score and Rank Awareness,Miai B,11,10,90.9090909090909,7,4,0,1
+S01 Score and Rank Awareness,Miai C,11,10,90.9090909090909,7,4,0,1
+S01 Score and Rank Awareness,Miai H,11,10,90.9090909090909,7,4,0,1
+S01 Score and Rank Awareness,Manue,11,8,72.72727272727273,11,0,3,0
+S01 Score and Rank Awareness,Always Ron,11,8,72.72727272727273,11,0,3,0
+S01 Score and Rank Awareness,Always Pass,11,3,27.272727272727273,0,11,0,8
+S02 Fu Awareness,Akochan,24,24,100.0,13,11,0,0
+S02 Fu Awareness,Mortal Guard ON,24,17,70.83333333333333,6,18,0,7
+S02 Fu Awareness,Mortal Guard OFF,24,12,50.0,11,13,5,7
+S02 Fu Awareness,Miai A,24,15,62.5,12,12,4,5
+S02 Fu Awareness,Miai B,24,15,62.5,12,12,4,5
+S02 Fu Awareness,Miai C,24,15,62.5,12,12,4,5
+S02 Fu Awareness,Miai H,24,15,62.5,12,12,4,5
+S02 Fu Awareness,Manue,24,13,54.166666666666664,24,0,11,0
+S02 Fu Awareness,Always Ron,24,13,54.166666666666664,24,0,11,0
+S02 Fu Awareness,Always Pass,24,11,45.833333333333336,0,24,0,13
+S03 Han Awareness,Akochan,53,53,100.0,30,23,0,0
+S03 Han Awareness,Mortal Guard ON,53,53,100.0,30,23,0,0
+S03 Han Awareness,Mortal Guard OFF,53,31,58.490566037735846,52,1,22,0
+S03 Han Awareness,Miai A,53,38,71.69811320754717,35,18,10,5
+S03 Han Awareness,Miai B,53,40,75.47169811320755,35,18,9,4
+S03 Han Awareness,Miai C,53,40,75.47169811320755,39,14,11,2
+S03 Han Awareness,Miai H,53,40,75.47169811320755,41,12,12,1
+S03 Han Awareness,Manue,53,30,56.60377358490566,53,0,23,0
+S03 Han Awareness,Always Ron,53,30,56.60377358490566,53,0,23,0
+S03 Han Awareness,Always Pass,53,23,43.39622641509434,0,53,0,30
+S04 Yaku Awareness,Akochan,33,33,100.0,21,12,0,0
+S04 Yaku Awareness,Mortal Guard ON,33,32,96.96969696969697,20,13,0,1
+S04 Yaku Awareness,Mortal Guard OFF,33,21,63.63636363636363,31,2,11,1
+S04 Yaku Awareness,Miai A,33,21,63.63636363636363,9,24,0,12
+S04 Yaku Awareness,Miai B,33,21,63.63636363636363,11,22,1,11
+S04 Yaku Awareness,Miai C,33,22,66.66666666666667,10,23,0,11
+S04 Yaku Awareness,Miai H,33,22,66.66666666666667,10,23,0,11
+S04 Yaku Awareness,Manue,33,21,63.63636363636363,33,0,12,0
+S04 Yaku Awareness,Always Ron,33,21,63.63636363636363,33,0,12,0
+S04 Yaku Awareness,Always Pass,33,12,36.36363636363637,0,33,0,21

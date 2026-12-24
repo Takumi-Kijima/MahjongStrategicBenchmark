@@ -1,0 +1,645 @@
+key,id,model,group,choice,reference,reference_probability,selected_probability,ron_probability,pass_probability
+V4:kokushi-pon,kokushi-pon,Miai A,Core,Pon,"[{""type"":""none""}]",0.202254,0.797746,,0.202254
+V4:suuankou-19900,suuankou-19900,Miai A,Core,Riichi + Discard 6s,"[{""discard"":""6s"",""riichi"":false},{""discard"":""6s"",""riichi"":true}]",0.999999757,0.999165,,
+V4:v3-threshold-0-own0-target2-s0-+100,v3-threshold-0-own0-target2-s0-+100,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.25385e-08,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,Miai A,Core,Pass,"[{""type"":""none""}]",0.999997,0.999997,3.14339e-06,0.999997
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,Miai A,Core,Pass,"[{""type"":""hora""}]",3.70025e-07,1.0,3.70025e-07,1
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.3936e-10,1
+V4:v4-riichi-i0-g3500,v4-riichi-i0-g3500,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.16772e-11
+V4:v4-riichi-i1-g3500,v4-riichi-i1-g3500,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.65768e-13
+V4:v4-riichi-i1-g5000,v4-riichi-i1-g5000,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.75366e-14
+70-fu:fu70-1han-target3-s0-ron,fu70-1han-target3-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.38741e-09
+70-fu:fu70-1han-target2-s0-ron,fu70-1han-target2-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",0.984978,0.984978,0.984978,0.015022
+70-fu:fu70-1han-target2-s0-pass,fu70-1han-target2-s0-pass,Miai A,Core,Ron,"[{""type"":""none""}]",0.0140658,0.985934,0.985934,0.0140658
+70-fu:fu70-2han-target3-s0-ron,fu70-2han-target3-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.89847e-09
+70-fu:fu70-2han-target2-s0-ron,fu70-2han-target2-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999989,0.999989,0.999989,1.09915e-05
+70-fu:fu70-2han-target2-s0-pass,fu70-2han-target2-s0-pass,Miai A,Core,Ron,"[{""type"":""none""}]",1.6875e-05,0.999983,0.999983,1.6875e-05
+70-fu:fu70-3han-target2-s0-ron,fu70-3han-target2-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",0.997267,0.997267,0.997267,0.00273327
+70-fu:fu70-3han-target2-s0-pass,fu70-3han-target2-s0-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.994259,0.994259,0.00574085,0.994259
+Fu ryanmen revision:fu-ryanmen-50-fu-ron,fu-ryanmen-50-fu-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.08739e-09
+Fu ryanmen revision:fu-ryanmen-50-fu-pass,fu-ryanmen-50-fu-pass,Miai A,Core,Ron,"[{""type"":""none""}]",3.93762e-08,1.0,1,3.93762e-08
+High-fu:fu60-3han-target2-s0-ron,fu60-3han-target2-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999996,0.999996,0.999996,3.74353e-06
+High-fu:fu80-3han-target2-s0-ron,fu80-3han-target2-s0-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",0.000154,0.999846,0.000154,0.999846
+High-fu:fu80-3han-target2-s0-pass,fu80-3han-target2-s0-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,1.39949e-06,0.999999
+High-fu:fu80-2han-target2-s0-ron,fu80-2han-target2-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999899,0.999899,0.999899,0.000100966
+High-fu:fu80-2han-target2-s0-pass,fu80-2han-target2-s0-pass,Miai A,Core,Ron,"[{""type"":""none""}]",0.00470852,0.995291,0.995291,0.00470852
+Fu ryanmen revision:fu-ryanmen-100-fu-ron,fu-ryanmen-100-fu-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",3.31117e-06,0.999997,3.31117e-06,0.999997
+Fu ryanmen revision:fu-ryanmen-100-fu-pass,fu-ryanmen-100-fu-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.999998,0.999998,1.60573e-06,0.999998
+Rare yaku:sanshoku_doukou-t2-s0-ron,sanshoku_doukou-t2-s0-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",3.96262e-09,1.0,3.96262e-09,1
+Rare yaku:sanshoku_doukou-t2-s0-pass,sanshoku_doukou-t2-s0-pass,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,6.03537e-09,1
+Rare yaku:ryanpeikou-t2-s0-ron,ryanpeikou-t2-s0-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",0.9284,0.9284,0.9284,0.0715996
+Rare yaku:ryanpeikou-t2-s0-pass,ryanpeikou-t2-s0-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.57076,0.57076,0.42924,0.57076
+Rare yaku:sankantsu-t2-s0-ron,sankantsu-t2-s0-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",3.79216e-06,0.999996,3.79216e-06,0.999996
+Rare yaku:sankantsu-t2-s0-pass,sankantsu-t2-s0-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.999996,0.999996,3.63018e-06,0.999996
+Revised Han:boundary-1-2-child-cross-1h,boundary-1-2-child-cross-1h,Miai A,Core,Pass,"[{""type"":""none""}]",0.999985,0.999985,1.52184e-05,0.999985
+Revised Han:boundary-1-2-child-cross-2h,boundary-1-2-child-cross-2h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.14463e-12
+Revised Han:boundary-1-2-dealer-cross-1h,boundary-1-2-dealer-cross-1h,Miai A,Core,Pass,"[{""type"":""none""}]",0.999998,0.999998,2.21552e-06,0.999998
+Revised Han:boundary-1-2-dealer-cross-2h,boundary-1-2-dealer-cross-2h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.54189e-09
+Revised Han:boundary-2-3-child-cross-2h,boundary-2-3-child-cross-2h,Miai A,Core,Pass,"[{""type"":""none""}]",0.999964,0.999964,3.56056e-05,0.999964
+Revised Han:boundary-2-3-child-cross-3h,boundary-2-3-child-cross-3h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.30925e-10
+Revised Han:boundary-2-3-dealer-cross-2h,boundary-2-3-dealer-cross-2h,Miai A,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,1.04679e-06,0.999999
+Revised Han:boundary-2-3-dealer-cross-3h,boundary-2-3-dealer-cross-3h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999999,0.999999,0.999999,1.36794e-06
+Revised Han:boundary-3-4-child-cross-3h,boundary-3-4-child-cross-3h,Miai A,Core,Pass,"[{""type"":""none""}]",0.999887,0.999887,0.000112652,0.999887
+Revised Han:boundary-3-4-child-cross-4h,boundary-3-4-child-cross-4h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.84182e-14
+Revised Han:boundary-3-4-dealer-cross-3h,boundary-3-4-dealer-cross-3h,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.08539e-07,1
+Revised Han:boundary-3-4-dealer-cross-4h,boundary-3-4-dealer-cross-4h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.78437e-10
+Revised Han:boundary-4-5-child-cross-4h,boundary-4-5-child-cross-4h,Miai A,Core,Pass,"[{""type"":""none""}]",0.999326,0.999326,0.000673647,0.999326
+Revised Han:boundary-4-5-child-cross-5h,boundary-4-5-child-cross-5h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999989,0.999989,0.999989,1.09435e-05
+Revised Han:boundary-4-5-dealer-cross-4h,boundary-4-5-dealer-cross-4h,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.53212e-08,1
+Revised Han:boundary-4-5-dealer-cross-5h,boundary-4-5-dealer-cross-5h,Miai A,Core,Pass,"[{""type"":""hora""}]",0.000128488,0.999871,0.000128488,0.999871
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-5h,wait-ryanmen-boundary-5-6-child-cross-5h,Miai A,Core,Ron,"[{""type"":""none""}]",1.96689e-05,0.99998,0.99998,1.96689e-05
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-6h,wait-ryanmen-boundary-5-6-child-cross-6h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.84323e-10
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-5h,wait-ryanmen-boundary-5-6-dealer-cross-5h,Miai A,Core,Pass,"[{""type"":""none""}]",0.933099,0.933099,0.0669015,0.933099
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-6h,wait-ryanmen-boundary-5-6-dealer-cross-6h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999432,0.999432,0.999432,0.000568432
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h,wait-ryanmen-boundary-7-8-child-cross-7h,Miai A,Core,Ron,"[{""type"":""none""}]",1.63109e-10,1.0,1,1.63109e-10
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-8h,wait-ryanmen-boundary-7-8-child-cross-8h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.00644e-10
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-7h,wait-ryanmen-boundary-7-8-dealer-cross-7h,Miai A,Core,Ron,"[{""type"":""none""}]",6.64994e-06,0.999993,0.999993,6.64994e-06
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-8h,wait-ryanmen-boundary-7-8-dealer-cross-8h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.55889e-07
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h,wait-ryanmen-boundary-10-11-child-cross-10h,Miai A,Core,Ron,"[{""type"":""none""}]",7.62083e-12,1.0,1,7.62083e-12
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-11h,wait-ryanmen-boundary-10-11-child-cross-11h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.34083e-07
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-10h,wait-ryanmen-boundary-10-11-dealer-cross-10h,Miai A,Core,Ron,"[{""type"":""none""}]",1.14423e-11,1.0,1,1.14423e-11
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-11h,wait-ryanmen-boundary-10-11-dealer-cross-11h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999953,0.999953,0.999953,4.67035e-05
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-6h,wait-ryanmen-same-tier-6-7-child-ron-6h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.925922,0.925922,0.925922,0.074078
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-7h,wait-ryanmen-same-tier-6-7-child-ron-7h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.09416e-09
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-pass-6h,wait-ryanmen-same-tier-6-7-child-pass-6h,Miai A,Core,Ron,"[{""type"":""none""}]",7.38993e-06,0.999993,0.999993,7.38993e-06
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-6h,wait-ryanmen-same-tier-6-7-dealer-ron-6h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999765,0.999765,0.999765,0.000235301
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-7h,wait-ryanmen-same-tier-6-7-dealer-ron-7h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,6.16697e-09
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-pass-6h,wait-ryanmen-same-tier-6-7-dealer-pass-6h,Miai A,Core,Ron,"[{""type"":""none""}]",0.33299,0.66701,0.66701,0.33299
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-8h,wait-ryanmen-same-tier-8-10-child-ron-8h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.595372,0.595372,0.595372,0.404628
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-9h,wait-ryanmen-same-tier-8-10-child-ron-9h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.99939,0.99939,0.99939,0.000609834
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-10h,wait-ryanmen-same-tier-8-10-child-ron-10h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.16606e-12
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-8h,wait-ryanmen-same-tier-8-10-child-pass-8h,Miai A,Core,Ron,"[{""type"":""none""}]",0.0193009,0.980699,0.980699,0.0193009
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-9h,wait-ryanmen-same-tier-8-10-child-pass-9h,Miai A,Core,Ron,"[{""type"":""none""}]",3.76325e-05,0.999962,0.999962,3.76325e-05
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-8h,wait-ryanmen-same-tier-8-10-dealer-ron-8h,Miai A,Core,Pass,"[{""type"":""hora""}]",0.0647023,0.935298,0.0647023,0.935298
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-9h,wait-ryanmen-same-tier-8-10-dealer-ron-9h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.998565,0.998565,0.998565,0.0014347
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-10h,wait-ryanmen-same-tier-8-10-dealer-ron-10h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.31583e-11
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-8h,wait-ryanmen-same-tier-8-10-dealer-pass-8h,Miai A,Core,Pass,"[{""type"":""none""}]",0.97373,0.97373,0.0262702,0.97373
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-9h,wait-ryanmen-same-tier-8-10-dealer-pass-9h,Miai A,Core,Ron,"[{""type"":""none""}]",0.00235931,0.997641,0.997641,0.00235931
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-11h,wait-ryanmen-same-tier-11-12-child-ron-11h,Miai A,Core,Pass,"[{""type"":""hora""}]",0.497061,0.502939,0.497061,0.502939
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-12h,wait-ryanmen-same-tier-11-12-child-ron-12h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.75969e-08
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-11h,wait-ryanmen-same-tier-11-12-dealer-ron-11h,Miai A,Core,Pass,"[{""type"":""hora""}]",0.241371,0.758629,0.241371,0.758629
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-12h,wait-ryanmen-same-tier-11-12-dealer-ron-12h,Miai A,Core,Ron,"[{""type"":""hora""}]",0.99997,0.99997,0.99997,2.95958e-05
+Selection extension:selection-user-234-all-genbutsu-neutral,selection-user-234-all-genbutsu-neutral,Miai A,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",1.058160247e-05,0.999976,,
+Selection extension:selection-user-234-all-genbutsu-threshold,selection-user-234-all-genbutsu-threshold,Miai A,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9998169457999999,0.99979,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-neutral,selection-terminal-pair-234-all-genbutsu-neutral,Miai A,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.0008557250133147,0.999144,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-threshold,selection-terminal-pair-234-all-genbutsu-threshold,Miai A,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9559112339289999,0.955911,,
+Selection extension:selection-overlap-234-all-genbutsu-neutral,selection-overlap-234-all-genbutsu-neutral,Miai A,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",5.5005450000000004e-05,0.985611,,
+Selection extension:selection-overlap-234-all-genbutsu-threshold,selection-overlap-234-all-genbutsu-threshold,Miai A,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.986943193,0.986767,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-neutral,selection-terminal-pair-678-all-genbutsu-neutral,Miai A,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.0038275000275771,0.996172,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-threshold,selection-terminal-pair-678-all-genbutsu-threshold,Miai A,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9799020537318001,0.979902,,
+Selection extension:selection-overlap-678-all-genbutsu-neutral,selection-overlap-678-all-genbutsu-neutral,Miai A,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.0001535893528,0.99982,,
+Selection extension:selection-overlap-678-all-genbutsu-threshold,selection-overlap-678-all-genbutsu-threshold,Miai A,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.999255369,0.99907,,
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-closed,wait-ryanmen-quality-kuisagari-sanshoku-closed,Miai A,Core,Pass,"[{""type"":""hora""}]",1.40505e-07,1.0,1.40505e-07,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-open-dora,wait-ryanmen-quality-kuisagari-sanshoku-open-dora,Miai A,Core,Pass,"[{""type"":""hora""}]",0.00179161,0.998208,0.00179161,0.998208
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-closed,wait-ryanmen-quality-kuisagari-ittsu-closed,Miai A,Core,Pass,"[{""type"":""hora""}]",8.60761e-08,1.0,8.60761e-08,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-open-dora,wait-ryanmen-quality-kuisagari-ittsu-open-dora,Miai A,Core,Pass,"[{""type"":""hora""}]",1.03629e-06,0.999999,1.03629e-06,0.999999
+Quality reconstruction:quality-kuisagari-chanta-closed,quality-kuisagari-chanta-closed,Miai A,Core,Pass,"[{""type"":""hora""}]",1.00106e-07,1.0,1.00106e-07,1
+Quality reconstruction:quality-kuisagari-chanta-open-dora,quality-kuisagari-chanta-open-dora,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999546,0.999546,0.999546,0.000453962
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-closed,wait-ryanmen-quality-kuisagari-honitsu-closed,Miai A,Core,Ron,"[{""type"":""hora""}]",0.996222,0.996222,0.996222,0.00377795
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open,wait-ryanmen-quality-kuisagari-honitsu-open,Miai A,Core,Pass,"[{""type"":""none""}]",0.999996,0.999996,3.6694e-06,0.999996
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open-dora,wait-ryanmen-quality-kuisagari-honitsu-open-dora,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999798,0.999798,0.999798,0.00020221
+Manual revision:manual-shousangen-dead-chun-ron,manual-shousangen-dead-chun-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",1.02319e-05,0.99999,1.02319e-05,0.99999
+Manual revision:manual-shousangen-dead-chun-pass,manual-shousangen-dead-chun-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,6.72821e-07,0.999999
+Manual revision:manual-chiitoitsu-ron,manual-chiitoitsu-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",0.394688,0.605312,0.394688,0.605312
+Manual revision:manual-chiitoitsu-pass,manual-chiitoitsu-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.999967,0.999967,3.35285e-05,0.999967
+Wait structure revision:wait-ryanmen-manual-sanankou-ron,wait-ryanmen-manual-sanankou-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",6.41471e-06,0.999994,6.41471e-06,0.999994
+Wait structure revision:wait-ryanmen-manual-sanankou-pass,wait-ryanmen-manual-sanankou-pass,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.51303e-09,1
+Manual revision:manual-suuankou-ron,manual-suuankou-ron,Miai A,Core,Ron,"[{""type"":""hora""}]",0.999713,0.999713,0.999713,0.000286886
+Manual revision:manual-suuankou-pass,manual-suuankou-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.999868,0.999868,0.000128418,0.999868
+Manual revision:manual-honroutou-red-white-gap9000,manual-honroutou-red-white-gap9000,Miai A,Core,Discard P,"[{""discard"":""5pr"",""riichi"":false}]",0.0167585,0.983233,,
+Manual revision:manual-honroutou-red-nine-gap9000,manual-honroutou-red-nine-gap9000,Miai A,Core,Discard 9s,"[{""discard"":""5sr"",""riichi"":false}]",0.005447,0.994545,,
+Manual revision:manual-honroutou-two-red-dragon-gap9000,manual-honroutou-two-red-dragon-gap9000,Miai A,Core,Discard 2m,"[{""discard"":""2m"",""riichi"":false}]",0.999948,0.999948,,
+Manual revision:manual-honroutou-three-nine-gap9000,manual-honroutou-three-nine-gap9000,Miai A,Core,Discard 3s,"[{""discard"":""3s"",""riichi"":false}]",0.995428,0.995428,,
+Manual revision:manual-call-2100-own10000-gap900,manual-call-2100-own10000-gap900,Miai A,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,2.41702e-11
+Manual revision:manual-call-2100-own10000-gap2100,manual-call-2100-own10000-gap2100,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Manual revision:manual-call-2100-own0-gap900,manual-call-2100-own0-gap900,Miai A,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,7.94851e-11
+Manual revision:manual-call-2100-own0-gap1200,manual-call-2100-own0-gap1200,Miai A,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,4.96587e-08
+Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,Miai A,Core,Discard E,"[{""discard"":""E"",""riichi"":false}]",0.997452,0.997452,,
+Manual revision:manual-han-boundary-1-2-payer-stable-1h,manual-han-boundary-1-2-payer-stable-1h,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.19742e-09,1
+Manual revision:manual-han-boundary-1-2-payer-stable-2h,manual-han-boundary-1-2-payer-stable-2h,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.63735e-07
+Manual revision:manual-honroutou-chiitoitsu-ron,manual-honroutou-chiitoitsu-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",0.00010632,0.999894,0.00010632,0.999894
+Manual revision:manual-honroutou-chiitoitsu-pass,manual-honroutou-chiitoitsu-pass,Miai A,Core,Pass,"[{""type"":""none""}]",0.999996,0.999996,4.24133e-06,0.999996
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-ron,wait-ryanmen-manual-sanshoku-doujun-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",3.71061e-07,1.0,3.71061e-07,1
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-pass,wait-ryanmen-manual-sanshoku-doujun-pass,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.83332e-08,1
+Manuscript revision:manuscript-honba-1,manuscript-honba-1,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.34086e-10
+Manuscript revision:manuscript-honba-5,manuscript-honba-5,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.03096e-10
+Manuscript revision:manuscript-honba-10,manuscript-honba-10,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.70223e-10
+Wait structure revision:wait-ryanmen-manuscript-deposits-1,wait-ryanmen-manuscript-deposits-1,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.66615e-09
+Wait structure revision:wait-ryanmen-manuscript-deposits-5,wait-ryanmen-manuscript-deposits-5,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.32445e-09
+Wait structure revision:wait-ryanmen-manuscript-deposits-10,wait-ryanmen-manuscript-deposits-10,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.61474e-09
+Yakuman pursuit pilot:yakuman-kokushi-f,yakuman-kokushi-f,Miai A,Core,Abortive draw,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",7.627900000000001e-07,0.934034,,
+Yakuman pursuit pilot:yakuman-ryuuiisou-g2-scores-revised,yakuman-ryuuiisou-g2-scores-revised,Miai A,Core,Discard 8s,"[{""discard"":""P"",""riichi"":false}]",0.00924189,0.990758,,
+Fu ryanmen revision:fu-ryanmen-90-fu-ron,fu-ryanmen-90-fu-ron,Miai A,Core,Pass,"[{""type"":""hora""}]",1.41514e-07,1.0,1.41514e-07,1
+Fu ryanmen revision:fu-ryanmen-90-fu-pass,fu-ryanmen-90-fu-pass,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.4545e-07,1
+Fu supplement:fu-supplement-B,fu-supplement-B,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,5.03523e-07,1
+Fu supplement:fu-supplement-C,fu-supplement-C,Miai A,Core,Pass,"[{""type"":""none""}]",0.999997,0.999997,2.59621e-06,0.999997
+Fu supplement:fu-supplement-D,fu-supplement-D,Miai A,Core,Pass,"[{""type"":""hora""}]",2.4017e-05,0.999976,2.4017e-05,0.999976
+Yakuman extension:yakuman-extension-tsuuiisou-scores-revised,yakuman-extension-tsuuiisou-scores-revised,Miai A,Core,Discard C,"[{""discard"":""5mr"",""riichi"":false}]",0.440765,0.559154,,
+Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension-shousuushii-scores-revised,Miai A,Core,Discard 5s,"[{""discard"":""2s"",""riichi"":false},{""discard"":""5s"",""riichi"":false}]",0.9999990000000001,0.689876,,
+Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai A,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",2.576355e-15,1.0,,
+Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai A,Core,Open kan,"[{""type"":""daiminkan""}]",0.99785,0.99785,,0.00203351
+V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.2244e-10
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai A,Control,Pass,"[{""type"":""hora""}]",3.16936e-05,0.999968,3.16936e-05,0.999968
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai A,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.15955e-07
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai A,Control,Ron,"[{""type"":""hora""}]",0.865114,0.865114,0.865114,0.134886
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai A,Control,Pass,"[{""type"":""none""}]",1.0,1.0,2.43794e-09,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai A,Control,Pass,"[{""type"":""none""}]",1.0,1.0,4.97019e-07,1
+Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai A,Core,Ron,"[{""type"":""hora""}]",0.818631,0.818631,0.818631,0.181369
+Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,6.1119e-08,1
+Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai A,Core,Pass,"[{""type"":""none""}]",0.999994,0.999994,5.74403e-06,0.999994
+Revision proposal:fu40-1han-nonthird-gap1200,fu40-1han-nonthird-gap1200,Miai A,Core,Pass,"[{""type"":""hora""}]",1.17584e-05,0.999988,1.17584e-05,0.999988
+Revision proposal:fu40-1han-nonthird-gap1400,fu40-1han-nonthird-gap1400,Miai A,Core,Pass,"[{""type"":""none""}]",0.999985,0.999985,1.55128e-05,0.999985
+Revision proposal:fu60-3han-gap7900-controlled,fu60-3han-gap7900-controlled,Miai A,Core,Pass,"[{""type"":""none""}]",0.994452,0.994452,0.00554807,0.994452
+Revision proposal:nagashi-A1,nagashi-A1,Miai A,Core,Discard 6m,"[{""discard"":""P"",""riichi"":false}]",2.83257e-19,1.0,,
+Revision proposal:nagashi-A2,nagashi-A2,Miai A,Core,Discard 6m,"[{""discard"":""6m"",""riichi"":false}]",1.0,1.0,,
+Revision proposal:nagashi-B1,nagashi-B1,Miai A,Core,Pass,"[{""type"":""pon""}]",2.97371e-06,0.999997,,0.999997
+Revision proposal:nagashi-B2,nagashi-B2,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Revision proposal:nagashi-C1,nagashi-C1,Miai A,Core,Pass,"[{""type"":""pon""}]",0.19843,0.80157,,0.80157
+Revision proposal:nagashi-C2,nagashi-C2,Miai A,Core,Pon,"[{""type"":""pon""}]",0.999873,0.999873,,0.000127124
+Revision proposal:nagashi-C3,nagashi-C3,Miai A,Core,Pass,"[{""type"":""pon""}]",1.19979e-07,1.0,,1
+Revision proposal:nagashi-C4,nagashi-C4,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+No direct-only proposal:fu50-1han-nonthird-gap1500,fu50-1han-nonthird-gap1500,Miai A,Core,Pass,"[{""type"":""hora""}]",8.03521e-06,0.999992,8.03521e-06,0.999992
+No direct-only proposal:fu50-1han-nonthird-gap1700,fu50-1han-nonthird-gap1700,Miai A,Core,Pass,"[{""type"":""none""}]",0.999981,0.999981,1.9427e-05,0.999981
+V4:kokushi-pon,kokushi-pon,Miai B,Core,Pon,"[{""type"":""none""}]",0.159045,0.840955,,0.159045
+V4:suuankou-19900,suuankou-19900,Miai B,Core,Riichi + Discard 6s,"[{""discard"":""6s"",""riichi"":false},{""discard"":""6s"",""riichi"":true}]",0.99999969,0.996259,,
+V4:v3-threshold-0-own0-target2-s0-+100,v3-threshold-0-own0-target2-s0-+100,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.52451e-08,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,Miai B,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,1.18483e-06,0.999999
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,Miai B,Core,Pass,"[{""type"":""hora""}]",8.44033e-07,0.999999,8.44033e-07,0.999999
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.4793e-10,1
+V4:v4-riichi-i0-g3500,v4-riichi-i0-g3500,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.55802e-11
+V4:v4-riichi-i1-g3500,v4-riichi-i1-g3500,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.16223e-13
+V4:v4-riichi-i1-g5000,v4-riichi-i1-g5000,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,6.10057e-14
+70-fu:fu70-1han-target3-s0-ron,fu70-1han-target3-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.39833e-09
+70-fu:fu70-1han-target2-s0-ron,fu70-1han-target2-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.986293,0.986293,0.986293,0.0137067
+70-fu:fu70-1han-target2-s0-pass,fu70-1han-target2-s0-pass,Miai B,Core,Ron,"[{""type"":""none""}]",0.0122874,0.987713,0.987713,0.0122874
+70-fu:fu70-2han-target3-s0-ron,fu70-2han-target3-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.85741e-08
+70-fu:fu70-2han-target2-s0-ron,fu70-2han-target2-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999995,0.999995,0.999995,5.50726e-06
+70-fu:fu70-2han-target2-s0-pass,fu70-2han-target2-s0-pass,Miai B,Core,Ron,"[{""type"":""none""}]",7.18186e-06,0.999993,0.999993,7.18186e-06
+70-fu:fu70-3han-target2-s0-ron,fu70-3han-target2-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.657446,0.657446,0.657446,0.342554
+70-fu:fu70-3han-target2-s0-pass,fu70-3han-target2-s0-pass,Miai B,Core,Pass,"[{""type"":""none""}]",0.999988,0.999988,1.22742e-05,0.999988
+Fu ryanmen revision:fu-ryanmen-50-fu-ron,fu-ryanmen-50-fu-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.92037e-09
+Fu ryanmen revision:fu-ryanmen-50-fu-pass,fu-ryanmen-50-fu-pass,Miai B,Core,Ron,"[{""type"":""none""}]",2.00469e-07,1.0,1,2.00469e-07
+High-fu:fu60-3han-target2-s0-ron,fu60-3han-target2-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999992,0.999992,0.999992,7.52303e-06
+High-fu:fu80-3han-target2-s0-ron,fu80-3han-target2-s0-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",3.89251e-06,0.999996,3.89251e-06,0.999996
+High-fu:fu80-3han-target2-s0-pass,fu80-3han-target2-s0-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,3.3026e-08,1
+High-fu:fu80-2han-target2-s0-ron,fu80-2han-target2-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999991,0.999991,0.999991,8.86348e-06
+High-fu:fu80-2han-target2-s0-pass,fu80-2han-target2-s0-pass,Miai B,Core,Ron,"[{""type"":""none""}]",0.00101206,0.998988,0.998988,0.00101206
+Fu ryanmen revision:fu-ryanmen-100-fu-ron,fu-ryanmen-100-fu-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",1.00861e-06,0.999999,1.00861e-06,0.999999
+Fu ryanmen revision:fu-ryanmen-100-fu-pass,fu-ryanmen-100-fu-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,3.71534e-07,1
+Rare yaku:sanshoku_doukou-t2-s0-ron,sanshoku_doukou-t2-s0-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",1.86146e-09,1.0,1.86146e-09,1
+Rare yaku:sanshoku_doukou-t2-s0-pass,sanshoku_doukou-t2-s0-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.78041e-09,1
+Rare yaku:ryanpeikou-t2-s0-ron,ryanpeikou-t2-s0-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.959352,0.959352,0.959352,0.0406477
+Rare yaku:ryanpeikou-t2-s0-pass,ryanpeikou-t2-s0-pass,Miai B,Core,Ron,"[{""type"":""none""}]",0.454828,0.545172,0.545172,0.454828
+Rare yaku:sankantsu-t2-s0-ron,sankantsu-t2-s0-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",2.40798e-06,0.999998,2.40798e-06,0.999998
+Rare yaku:sankantsu-t2-s0-pass,sankantsu-t2-s0-pass,Miai B,Core,Pass,"[{""type"":""none""}]",0.999998,0.999998,2.34863e-06,0.999998
+Revised Han:boundary-1-2-child-cross-1h,boundary-1-2-child-cross-1h,Miai B,Core,Pass,"[{""type"":""none""}]",0.999966,0.999966,3.44227e-05,0.999966
+Revised Han:boundary-1-2-child-cross-2h,boundary-1-2-child-cross-2h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.19299e-12
+Revised Han:boundary-1-2-dealer-cross-1h,boundary-1-2-dealer-cross-1h,Miai B,Core,Pass,"[{""type"":""none""}]",0.999993,0.999993,6.58962e-06,0.999993
+Revised Han:boundary-1-2-dealer-cross-2h,boundary-1-2-dealer-cross-2h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.60298e-09
+Revised Han:boundary-2-3-child-cross-2h,boundary-2-3-child-cross-2h,Miai B,Core,Pass,"[{""type"":""none""}]",0.999897,0.999897,0.000103223,0.999897
+Revised Han:boundary-2-3-child-cross-3h,boundary-2-3-child-cross-3h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.09745e-10
+Revised Han:boundary-2-3-dealer-cross-2h,boundary-2-3-dealer-cross-2h,Miai B,Core,Pass,"[{""type"":""none""}]",0.999991,0.999991,8.53148e-06,0.999991
+Revised Han:boundary-2-3-dealer-cross-3h,boundary-2-3-dealer-cross-3h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.5208e-08
+Revised Han:boundary-3-4-child-cross-3h,boundary-3-4-child-cross-3h,Miai B,Core,Pass,"[{""type"":""none""}]",0.999797,0.999797,0.000203176,0.999797
+Revised Han:boundary-3-4-child-cross-4h,boundary-3-4-child-cross-4h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,6.43187e-14
+Revised Han:boundary-3-4-dealer-cross-3h,boundary-3-4-dealer-cross-3h,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.17492e-07,1
+Revised Han:boundary-3-4-dealer-cross-4h,boundary-3-4-dealer-cross-4h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.22375e-10
+Revised Han:boundary-4-5-child-cross-4h,boundary-4-5-child-cross-4h,Miai B,Core,Pass,"[{""type"":""none""}]",0.999832,0.999832,0.000168299,0.999832
+Revised Han:boundary-4-5-child-cross-5h,boundary-4-5-child-cross-5h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999992,0.999992,0.999992,7.75244e-06
+Revised Han:boundary-4-5-dealer-cross-4h,boundary-4-5-dealer-cross-4h,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,3.64654e-09,1
+Revised Han:boundary-4-5-dealer-cross-5h,boundary-4-5-dealer-cross-5h,Miai B,Core,Pass,"[{""type"":""hora""}]",4.67255e-05,0.999953,4.67255e-05,0.999953
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-5h,wait-ryanmen-boundary-5-6-child-cross-5h,Miai B,Core,Ron,"[{""type"":""none""}]",1.63408e-06,0.999998,0.999998,1.63408e-06
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-6h,wait-ryanmen-boundary-5-6-child-cross-6h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.68131e-11
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-5h,wait-ryanmen-boundary-5-6-dealer-cross-5h,Miai B,Core,Pass,"[{""type"":""none""}]",0.898655,0.898655,0.101345,0.898655
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-6h,wait-ryanmen-boundary-5-6-dealer-cross-6h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.99988,0.99988,0.99988,0.000119904
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h,wait-ryanmen-boundary-7-8-child-cross-7h,Miai B,Core,Ron,"[{""type"":""none""}]",1.03344e-09,1.0,1,1.03344e-09
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-8h,wait-ryanmen-boundary-7-8-child-cross-8h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.77156e-10
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-7h,wait-ryanmen-boundary-7-8-dealer-cross-7h,Miai B,Core,Ron,"[{""type"":""none""}]",3.03966e-06,0.999997,0.999997,3.03966e-06
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-8h,wait-ryanmen-boundary-7-8-dealer-cross-8h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.51099e-08
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h,wait-ryanmen-boundary-10-11-child-cross-10h,Miai B,Core,Ron,"[{""type"":""none""}]",2.64736e-12,1.0,1,2.64736e-12
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-11h,wait-ryanmen-boundary-10-11-child-cross-11h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.30294e-08
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-10h,wait-ryanmen-boundary-10-11-dealer-cross-10h,Miai B,Core,Ron,"[{""type"":""none""}]",5.62884e-12,1.0,1,5.62884e-12
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-11h,wait-ryanmen-boundary-10-11-dealer-cross-11h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999845,0.999845,0.999845,0.000155211
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-6h,wait-ryanmen-same-tier-6-7-child-ron-6h,Miai B,Core,Pass,"[{""type"":""hora""}]",0.0359652,0.964035,0.0359652,0.964035
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-7h,wait-ryanmen-same-tier-6-7-child-ron-7h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.1476e-07
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-pass-6h,wait-ryanmen-same-tier-6-7-child-pass-6h,Miai B,Core,Ron,"[{""type"":""none""}]",0.00537898,0.994621,0.994621,0.00537898
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-6h,wait-ryanmen-same-tier-6-7-dealer-ron-6h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999997,0.999997,0.999997,3.0694e-06
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-7h,wait-ryanmen-same-tier-6-7-dealer-ron-7h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.329e-10
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-pass-6h,wait-ryanmen-same-tier-6-7-dealer-pass-6h,Miai B,Core,Pass,"[{""type"":""none""}]",0.561001,0.561001,0.438999,0.561001
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-8h,wait-ryanmen-same-tier-8-10-child-ron-8h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.753018,0.753018,0.753018,0.246982
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-9h,wait-ryanmen-same-tier-8-10-child-ron-9h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.998823,0.998823,0.998823,0.00117674
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-10h,wait-ryanmen-same-tier-8-10-child-ron-10h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.94511e-12
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-8h,wait-ryanmen-same-tier-8-10-child-pass-8h,Miai B,Core,Ron,"[{""type"":""none""}]",0.000351971,0.999648,0.999648,0.000351971
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-9h,wait-ryanmen-same-tier-8-10-child-pass-9h,Miai B,Core,Ron,"[{""type"":""none""}]",2.3272e-06,0.999998,0.999998,2.3272e-06
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-8h,wait-ryanmen-same-tier-8-10-dealer-ron-8h,Miai B,Core,Pass,"[{""type"":""hora""}]",0.0261051,0.973895,0.0261051,0.973895
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-9h,wait-ryanmen-same-tier-8-10-dealer-ron-9h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.997085,0.997085,0.997085,0.00291481
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-10h,wait-ryanmen-same-tier-8-10-dealer-ron-10h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.03234e-12
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-8h,wait-ryanmen-same-tier-8-10-dealer-pass-8h,Miai B,Core,Pass,"[{""type"":""none""}]",0.990214,0.990214,0.00978565,0.990214
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-9h,wait-ryanmen-same-tier-8-10-dealer-pass-9h,Miai B,Core,Ron,"[{""type"":""none""}]",0.00810197,0.991898,0.991898,0.00810197
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-11h,wait-ryanmen-same-tier-11-12-child-ron-11h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.998551,0.998551,0.998551,0.00144853
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-12h,wait-ryanmen-same-tier-11-12-child-ron-12h,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.10128e-09
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-11h,wait-ryanmen-same-tier-11-12-dealer-ron-11h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.913994,0.913994,0.913994,0.0860058
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-12h,wait-ryanmen-same-tier-11-12-dealer-ron-12h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999997,0.999997,0.999997,2.93867e-06
+Selection extension:selection-user-234-all-genbutsu-neutral,selection-user-234-all-genbutsu-neutral,Miai B,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",9.805900644e-06,0.999933,,
+Selection extension:selection-user-234-all-genbutsu-threshold,selection-user-234-all-genbutsu-threshold,Miai B,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9998716099,0.999861,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-neutral,selection-terminal-pair-234-all-genbutsu-neutral,Miai B,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.00032258100560767,0.999677,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-threshold,selection-terminal-pair-234-all-genbutsu-threshold,Miai B,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9567410401362999,0.956741,,
+Selection extension:selection-overlap-234-all-genbutsu-neutral,selection-overlap-234-all-genbutsu-neutral,Miai B,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",8.833737e-05,0.878165,,
+Selection extension:selection-overlap-234-all-genbutsu-threshold,selection-overlap-234-all-genbutsu-threshold,Miai B,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9833632892,0.983276,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-neutral,selection-terminal-pair-678-all-genbutsu-neutral,Miai B,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.0010890400091541502,0.998911,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-threshold,selection-terminal-pair-678-all-genbutsu-threshold,Miai B,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9842570113154,0.984257,,
+Selection extension:selection-overlap-678-all-genbutsu-neutral,selection-overlap-678-all-genbutsu-neutral,Miai B,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.0001488083725,0.999752,,
+Selection extension:selection-overlap-678-all-genbutsu-threshold,selection-overlap-678-all-genbutsu-threshold,Miai B,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9992433417000001,0.999152,,
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-closed,wait-ryanmen-quality-kuisagari-sanshoku-closed,Miai B,Core,Pass,"[{""type"":""hora""}]",9.72544e-08,1.0,9.72544e-08,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-open-dora,wait-ryanmen-quality-kuisagari-sanshoku-open-dora,Miai B,Core,Pass,"[{""type"":""hora""}]",0.00187486,0.998125,0.00187486,0.998125
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-closed,wait-ryanmen-quality-kuisagari-ittsu-closed,Miai B,Core,Pass,"[{""type"":""hora""}]",1.70723e-07,1.0,1.70723e-07,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-open-dora,wait-ryanmen-quality-kuisagari-ittsu-open-dora,Miai B,Core,Pass,"[{""type"":""hora""}]",9.97388e-07,0.999999,9.97388e-07,0.999999
+Quality reconstruction:quality-kuisagari-chanta-closed,quality-kuisagari-chanta-closed,Miai B,Core,Pass,"[{""type"":""hora""}]",1.30133e-07,1.0,1.30133e-07,1
+Quality reconstruction:quality-kuisagari-chanta-open-dora,quality-kuisagari-chanta-open-dora,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999895,0.999895,0.999895,0.000105152
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-closed,wait-ryanmen-quality-kuisagari-honitsu-closed,Miai B,Core,Ron,"[{""type"":""hora""}]",0.998455,0.998455,0.998455,0.00154465
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open,wait-ryanmen-quality-kuisagari-honitsu-open,Miai B,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,1.298e-06,0.999999
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open-dora,wait-ryanmen-quality-kuisagari-honitsu-open-dora,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999869,0.999869,0.999869,0.00013145
+Manual revision:manual-shousangen-dead-chun-ron,manual-shousangen-dead-chun-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",2.24122e-06,0.999998,2.24122e-06,0.999998
+Manual revision:manual-shousangen-dead-chun-pass,manual-shousangen-dead-chun-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,7.8778e-08,1
+Manual revision:manual-chiitoitsu-ron,manual-chiitoitsu-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.691714,0.691714,0.691714,0.308286
+Manual revision:manual-chiitoitsu-pass,manual-chiitoitsu-pass,Miai B,Core,Pass,"[{""type"":""none""}]",0.999972,0.999972,2.83599e-05,0.999972
+Wait structure revision:wait-ryanmen-manual-sanankou-ron,wait-ryanmen-manual-sanankou-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",4.13164e-05,0.999959,4.13164e-05,0.999959
+Wait structure revision:wait-ryanmen-manual-sanankou-pass,wait-ryanmen-manual-sanankou-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,5.17784e-10,1
+Manual revision:manual-suuankou-ron,manual-suuankou-ron,Miai B,Core,Ron,"[{""type"":""hora""}]",0.973356,0.973356,0.973356,0.0265991
+Manual revision:manual-suuankou-pass,manual-suuankou-pass,Miai B,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,3.96912e-07,0.999999
+Manual revision:manual-honroutou-red-white-gap9000,manual-honroutou-red-white-gap9000,Miai B,Core,Discard P,"[{""discard"":""5pr"",""riichi"":false}]",0.00155072,0.998447,,
+Manual revision:manual-honroutou-red-nine-gap9000,manual-honroutou-red-nine-gap9000,Miai B,Core,Discard 9s,"[{""discard"":""5sr"",""riichi"":false}]",0.000189114,0.99981,,
+Manual revision:manual-honroutou-two-red-dragon-gap9000,manual-honroutou-two-red-dragon-gap9000,Miai B,Core,Discard 2m,"[{""discard"":""2m"",""riichi"":false}]",0.999977,0.999977,,
+Manual revision:manual-honroutou-three-nine-gap9000,manual-honroutou-three-nine-gap9000,Miai B,Core,Discard 3s,"[{""discard"":""3s"",""riichi"":false}]",0.997562,0.997562,,
+Manual revision:manual-call-2100-own10000-gap900,manual-call-2100-own10000-gap900,Miai B,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,6.61044e-12
+Manual revision:manual-call-2100-own10000-gap2100,manual-call-2100-own10000-gap2100,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Manual revision:manual-call-2100-own0-gap900,manual-call-2100-own0-gap900,Miai B,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,1.20691e-11
+Manual revision:manual-call-2100-own0-gap1200,manual-call-2100-own0-gap1200,Miai B,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,9.26908e-09
+Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,Miai B,Core,Discard E,"[{""discard"":""E"",""riichi"":false}]",0.998784,0.998784,,
+Manual revision:manual-han-boundary-1-2-payer-stable-1h,manual-han-boundary-1-2-payer-stable-1h,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.55217e-09,1
+Manual revision:manual-han-boundary-1-2-payer-stable-2h,manual-han-boundary-1-2-payer-stable-2h,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999999,0.999999,0.999999,1.46183e-06
+Manual revision:manual-honroutou-chiitoitsu-ron,manual-honroutou-chiitoitsu-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",3.27108e-06,0.999997,3.27108e-06,0.999997
+Manual revision:manual-honroutou-chiitoitsu-pass,manual-honroutou-chiitoitsu-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,5.64498e-08,1
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-ron,wait-ryanmen-manual-sanshoku-doujun-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",3.8976e-08,1.0,3.8976e-08,1
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-pass,wait-ryanmen-manual-sanshoku-doujun-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,3.89155e-09,1
+Manuscript revision:manuscript-honba-1,manuscript-honba-1,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.38427e-10
+Manuscript revision:manuscript-honba-5,manuscript-honba-5,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.49864e-09
+Manuscript revision:manuscript-honba-10,manuscript-honba-10,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.27891e-09
+Wait structure revision:wait-ryanmen-manuscript-deposits-1,wait-ryanmen-manuscript-deposits-1,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,6.44267e-09
+Wait structure revision:wait-ryanmen-manuscript-deposits-5,wait-ryanmen-manuscript-deposits-5,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.58336e-10
+Wait structure revision:wait-ryanmen-manuscript-deposits-10,wait-ryanmen-manuscript-deposits-10,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.46312e-08
+Yakuman pursuit pilot:yakuman-kokushi-f,yakuman-kokushi-f,Miai B,Core,Abortive draw,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",1.029956e-07,0.968284,,
+Yakuman pursuit pilot:yakuman-ryuuiisou-g2-scores-revised,yakuman-ryuuiisou-g2-scores-revised,Miai B,Core,Discard 8s,"[{""discard"":""P"",""riichi"":false}]",0.00238981,0.99761,,
+Fu ryanmen revision:fu-ryanmen-90-fu-ron,fu-ryanmen-90-fu-ron,Miai B,Core,Pass,"[{""type"":""hora""}]",2.30867e-08,1.0,2.30867e-08,1
+Fu ryanmen revision:fu-ryanmen-90-fu-pass,fu-ryanmen-90-fu-pass,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.41644e-08,1
+Fu supplement:fu-supplement-B,fu-supplement-B,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.94248e-08,1
+Fu supplement:fu-supplement-C,fu-supplement-C,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.14962e-07,1
+Fu supplement:fu-supplement-D,fu-supplement-D,Miai B,Core,Pass,"[{""type"":""hora""}]",8.11023e-07,0.999999,8.11023e-07,0.999999
+Yakuman extension:yakuman-extension-tsuuiisou-scores-revised,yakuman-extension-tsuuiisou-scores-revised,Miai B,Core,Discard C,"[{""discard"":""5mr"",""riichi"":false}]",0.447796,0.552183,,
+Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension-shousuushii-scores-revised,Miai B,Core,Discard 5s,"[{""discard"":""2s"",""riichi"":false},{""discard"":""5s"",""riichi"":false}]",0.9999990000000001,0.6754,,
+Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai B,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",9.45984e-17,1.0,,
+Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai B,Core,Open kan,"[{""type"":""daiminkan""}]",0.999069,0.999069,,0.000876768
+V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999982,0.999982,0.999982,1.75349e-05
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai B,Control,Pass,"[{""type"":""hora""}]",1.82838e-05,0.999982,1.82838e-05,0.999982
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai B,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.33473e-09
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai B,Control,Ron,"[{""type"":""hora""}]",0.999835,0.999835,0.999835,0.000164686
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai B,Control,Pass,"[{""type"":""none""}]",1.0,1.0,1.58382e-09,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai B,Control,Pass,"[{""type"":""none""}]",1.0,1.0,1.17259e-07,1
+Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai B,Core,Ron,"[{""type"":""hora""}]",0.956688,0.956688,0.956688,0.0433122
+Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.27784e-07,1
+Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai B,Core,Pass,"[{""type"":""none""}]",0.999997,0.999997,3.2579e-06,0.999997
+Revision proposal:fu40-1han-nonthird-gap1200,fu40-1han-nonthird-gap1200,Miai B,Core,Pass,"[{""type"":""hora""}]",1.31101e-05,0.999987,1.31101e-05,0.999987
+Revision proposal:fu40-1han-nonthird-gap1400,fu40-1han-nonthird-gap1400,Miai B,Core,Pass,"[{""type"":""none""}]",0.999993,0.999993,7.24848e-06,0.999993
+Revision proposal:fu60-3han-gap7900-controlled,fu60-3han-gap7900-controlled,Miai B,Core,Pass,"[{""type"":""none""}]",0.999487,0.999487,0.000512966,0.999487
+Revision proposal:nagashi-A1,nagashi-A1,Miai B,Core,Discard 6m,"[{""discard"":""P"",""riichi"":false}]",2.30305e-20,1.0,,
+Revision proposal:nagashi-A2,nagashi-A2,Miai B,Core,Discard 6m,"[{""discard"":""6m"",""riichi"":false}]",1.0,1.0,,
+Revision proposal:nagashi-B1,nagashi-B1,Miai B,Core,Pass,"[{""type"":""pon""}]",9.30582e-06,0.999991,,0.999991
+Revision proposal:nagashi-B2,nagashi-B2,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Revision proposal:nagashi-C1,nagashi-C1,Miai B,Core,Pass,"[{""type"":""pon""}]",0.0149139,0.985086,,0.985086
+Revision proposal:nagashi-C2,nagashi-C2,Miai B,Core,Pon,"[{""type"":""pon""}]",0.996386,0.996386,,0.00361357
+Revision proposal:nagashi-C3,nagashi-C3,Miai B,Core,Pass,"[{""type"":""pon""}]",1.44406e-07,1.0,,1
+Revision proposal:nagashi-C4,nagashi-C4,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+No direct-only proposal:fu50-1han-nonthird-gap1500,fu50-1han-nonthird-gap1500,Miai B,Core,Pass,"[{""type"":""hora""}]",3.32945e-06,0.999997,3.32945e-06,0.999997
+No direct-only proposal:fu50-1han-nonthird-gap1700,fu50-1han-nonthird-gap1700,Miai B,Core,Pass,"[{""type"":""none""}]",0.999988,0.999988,1.15275e-05,0.999988
+V4:kokushi-pon,kokushi-pon,Miai C,Core,Pon,"[{""type"":""none""}]",0.109589,0.890411,,0.109589
+V4:suuankou-19900,suuankou-19900,Miai C,Core,Riichi + Discard 6s,"[{""discard"":""6s"",""riichi"":false},{""discard"":""6s"",""riichi"":true}]",1.00000019,0.992555,,
+V4:v3-threshold-0-own0-target2-s0-+100,v3-threshold-0-own0-target2-s0-+100,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,6.812e-09,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,Miai C,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,7.84871e-07,0.999999
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,Miai C,Core,Pass,"[{""type"":""hora""}]",0.00964104,0.990359,0.00964104,0.990359
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.06478e-10,1
+V4:v4-riichi-i0-g3500,v4-riichi-i0-g3500,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.8649e-12
+V4:v4-riichi-i1-g3500,v4-riichi-i1-g3500,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.73551e-13
+V4:v4-riichi-i1-g5000,v4-riichi-i1-g5000,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,6.04487e-14
+70-fu:fu70-1han-target3-s0-ron,fu70-1han-target3-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.90935e-09
+70-fu:fu70-1han-target2-s0-ron,fu70-1han-target2-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.99575,0.99575,0.99575,0.00425027
+70-fu:fu70-1han-target2-s0-pass,fu70-1han-target2-s0-pass,Miai C,Core,Ron,"[{""type"":""none""}]",0.00391675,0.996083,0.996083,0.00391675
+70-fu:fu70-2han-target3-s0-ron,fu70-2han-target3-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.44184e-08
+70-fu:fu70-2han-target2-s0-ron,fu70-2han-target2-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999989,0.999989,0.999989,1.06168e-05
+70-fu:fu70-2han-target2-s0-pass,fu70-2han-target2-s0-pass,Miai C,Core,Ron,"[{""type"":""none""}]",1.29255e-05,0.999987,0.999987,1.29255e-05
+70-fu:fu70-3han-target2-s0-ron,fu70-3han-target2-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.99846,0.99846,0.99846,0.0015396
+70-fu:fu70-3han-target2-s0-pass,fu70-3han-target2-s0-pass,Miai C,Core,Pass,"[{""type"":""none""}]",0.995969,0.995969,0.00403114,0.995969
+Fu ryanmen revision:fu-ryanmen-50-fu-ron,fu-ryanmen-50-fu-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.39713e-09
+Fu ryanmen revision:fu-ryanmen-50-fu-pass,fu-ryanmen-50-fu-pass,Miai C,Core,Ron,"[{""type"":""none""}]",1.00606e-07,1.0,1,1.00606e-07
+High-fu:fu60-3han-target2-s0-ron,fu60-3han-target2-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999999,0.999999,0.999999,1.12969e-06
+High-fu:fu80-3han-target2-s0-ron,fu80-3han-target2-s0-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",0.000119171,0.999881,0.000119171,0.999881
+High-fu:fu80-3han-target2-s0-pass,fu80-3han-target2-s0-pass,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.41319e-07,1
+High-fu:fu80-2han-target2-s0-ron,fu80-2han-target2-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999996,0.999996,0.999996,3.7926e-06
+High-fu:fu80-2han-target2-s0-pass,fu80-2han-target2-s0-pass,Miai C,Core,Ron,"[{""type"":""none""}]",0.000139683,0.99986,0.99986,0.000139683
+Fu ryanmen revision:fu-ryanmen-100-fu-ron,fu-ryanmen-100-fu-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",2.84903e-06,0.999997,2.84903e-06,0.999997
+Fu ryanmen revision:fu-ryanmen-100-fu-pass,fu-ryanmen-100-fu-pass,Miai C,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,9.10548e-07,0.999999
+Rare yaku:sanshoku_doukou-t2-s0-ron,sanshoku_doukou-t2-s0-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",1.2439e-09,1.0,1.2439e-09,1
+Rare yaku:sanshoku_doukou-t2-s0-pass,sanshoku_doukou-t2-s0-pass,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,7.04667e-10,1
+Rare yaku:ryanpeikou-t2-s0-ron,ryanpeikou-t2-s0-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.909076,0.909076,0.909076,0.0909243
+Rare yaku:ryanpeikou-t2-s0-pass,ryanpeikou-t2-s0-pass,Miai C,Core,Pass,"[{""type"":""none""}]",0.604433,0.604433,0.395567,0.604433
+Rare yaku:sankantsu-t2-s0-ron,sankantsu-t2-s0-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",3.56755e-06,0.999996,3.56755e-06,0.999996
+Rare yaku:sankantsu-t2-s0-pass,sankantsu-t2-s0-pass,Miai C,Core,Pass,"[{""type"":""none""}]",0.999996,0.999996,3.59818e-06,0.999996
+Revised Han:boundary-1-2-child-cross-1h,boundary-1-2-child-cross-1h,Miai C,Core,Pass,"[{""type"":""none""}]",0.999941,0.999941,5.86686e-05,0.999941
+Revised Han:boundary-1-2-child-cross-2h,boundary-1-2-child-cross-2h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.26462e-13
+Revised Han:boundary-1-2-dealer-cross-1h,boundary-1-2-dealer-cross-1h,Miai C,Core,Pass,"[{""type"":""none""}]",0.999994,0.999994,6.15808e-06,0.999994
+Revised Han:boundary-1-2-dealer-cross-2h,boundary-1-2-dealer-cross-2h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.02436e-11
+Revised Han:boundary-2-3-child-cross-2h,boundary-2-3-child-cross-2h,Miai C,Core,Pass,"[{""type"":""none""}]",0.999776,0.999776,0.000223771,0.999776
+Revised Han:boundary-2-3-child-cross-3h,boundary-2-3-child-cross-3h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.95146e-12
+Revised Han:boundary-2-3-dealer-cross-2h,boundary-2-3-dealer-cross-2h,Miai C,Core,Pass,"[{""type"":""none""}]",0.999964,0.999964,3.57797e-05,0.999964
+Revised Han:boundary-2-3-dealer-cross-3h,boundary-2-3-dealer-cross-3h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.54606e-11
+Revised Han:boundary-3-4-child-cross-3h,boundary-3-4-child-cross-3h,Miai C,Core,Pass,"[{""type"":""none""}]",0.999817,0.999817,0.000182989,0.999817
+Revised Han:boundary-3-4-child-cross-4h,boundary-3-4-child-cross-4h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.05275e-14
+Revised Han:boundary-3-4-dealer-cross-3h,boundary-3-4-dealer-cross-3h,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.82697e-08,1
+Revised Han:boundary-3-4-dealer-cross-4h,boundary-3-4-dealer-cross-4h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.01963e-11
+Revised Han:boundary-4-5-child-cross-4h,boundary-4-5-child-cross-4h,Miai C,Core,Pass,"[{""type"":""none""}]",0.866839,0.866839,0.133161,0.866839
+Revised Han:boundary-4-5-child-cross-5h,boundary-4-5-child-cross-5h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.19012e-11
+Revised Han:boundary-4-5-dealer-cross-4h,boundary-4-5-dealer-cross-4h,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,8.14823e-08,1
+Revised Han:boundary-4-5-dealer-cross-5h,boundary-4-5-dealer-cross-5h,Miai C,Core,Pass,"[{""type"":""hora""}]",0.26253,0.73747,0.26253,0.73747
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-5h,wait-ryanmen-boundary-5-6-child-cross-5h,Miai C,Core,Ron,"[{""type"":""none""}]",5.8778e-12,1.0,1,5.8778e-12
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-6h,wait-ryanmen-boundary-5-6-child-cross-6h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.25052e-13
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-5h,wait-ryanmen-boundary-5-6-dealer-cross-5h,Miai C,Core,Ron,"[{""type"":""none""}]",0.000102234,0.999898,0.999898,0.000102234
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-6h,wait-ryanmen-boundary-5-6-dealer-cross-6h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,7.46578e-08
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h,wait-ryanmen-boundary-7-8-child-cross-7h,Miai C,Core,Ron,"[{""type"":""none""}]",2.11245e-11,1.0,1,2.11245e-11
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-8h,wait-ryanmen-boundary-7-8-child-cross-8h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.78877e-12
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-7h,wait-ryanmen-boundary-7-8-dealer-cross-7h,Miai C,Core,Ron,"[{""type"":""none""}]",2.17136e-10,1.0,1,2.17136e-10
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-8h,wait-ryanmen-boundary-7-8-dealer-cross-8h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.02406e-11
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h,wait-ryanmen-boundary-10-11-child-cross-10h,Miai C,Core,Ron,"[{""type"":""none""}]",9.6781e-13,1.0,1,9.6781e-13
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-11h,wait-ryanmen-boundary-10-11-child-cross-11h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.12274e-08
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-10h,wait-ryanmen-boundary-10-11-dealer-cross-10h,Miai C,Core,Ron,"[{""type"":""none""}]",1.26024e-12,1.0,1,1.26024e-12
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-11h,wait-ryanmen-boundary-10-11-dealer-cross-11h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999951,0.999951,0.999951,4.9384e-05
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-6h,wait-ryanmen-same-tier-6-7-child-ron-6h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.783485,0.783485,0.783485,0.216515
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-7h,wait-ryanmen-same-tier-6-7-child-ron-7h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.46908e-08
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-pass-6h,wait-ryanmen-same-tier-6-7-child-pass-6h,Miai C,Core,Ron,"[{""type"":""none""}]",4.79744e-08,1.0,1,4.79744e-08
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-6h,wait-ryanmen-same-tier-6-7-dealer-ron-6h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.45283e-10
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-7h,wait-ryanmen-same-tier-6-7-dealer-ron-7h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.73675e-13
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-pass-6h,wait-ryanmen-same-tier-6-7-dealer-pass-6h,Miai C,Core,Ron,"[{""type"":""none""}]",1.52702e-06,0.999998,0.999998,1.52702e-06
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-8h,wait-ryanmen-same-tier-8-10-child-ron-8h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.992535,0.992535,0.992535,0.00746485
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-9h,wait-ryanmen-same-tier-8-10-child-ron-9h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999889,0.999889,0.999889,0.000110704
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-10h,wait-ryanmen-same-tier-8-10-child-ron-10h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.26743e-12
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-8h,wait-ryanmen-same-tier-8-10-child-pass-8h,Miai C,Core,Ron,"[{""type"":""none""}]",2.92563e-05,0.999971,0.999971,2.92563e-05
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-9h,wait-ryanmen-same-tier-8-10-child-pass-9h,Miai C,Core,Ron,"[{""type"":""none""}]",6.05769e-07,0.999999,0.999999,6.05769e-07
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-8h,wait-ryanmen-same-tier-8-10-dealer-ron-8h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.826074,0.826074,0.826074,0.173926
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-9h,wait-ryanmen-same-tier-8-10-dealer-ron-9h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999947,0.999947,0.999947,5.29064e-05
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-10h,wait-ryanmen-same-tier-8-10-dealer-ron-10h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.18124e-12
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-8h,wait-ryanmen-same-tier-8-10-dealer-pass-8h,Miai C,Core,Pass,"[{""type"":""none""}]",0.869028,0.869028,0.130972,0.869028
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-9h,wait-ryanmen-same-tier-8-10-dealer-pass-9h,Miai C,Core,Ron,"[{""type"":""none""}]",0.00149176,0.998508,0.998508,0.00149176
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-11h,wait-ryanmen-same-tier-11-12-child-ron-11h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999985,0.999985,0.999985,1.45979e-05
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-12h,wait-ryanmen-same-tier-11-12-child-ron-12h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,7.20302e-11
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-11h,wait-ryanmen-same-tier-11-12-dealer-ron-11h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.997768,0.997768,0.997768,0.00223163
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-12h,wait-ryanmen-same-tier-11-12-dealer-ron-12h,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.11911e-08
+Selection extension:selection-user-234-all-genbutsu-neutral,selection-user-234-all-genbutsu-neutral,Miai C,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",1.154896837e-05,0.999883,,
+Selection extension:selection-user-234-all-genbutsu-threshold,selection-user-234-all-genbutsu-threshold,Miai C,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.99996903086,0.999967,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-neutral,selection-terminal-pair-234-all-genbutsu-neutral,Miai C,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.00029103600529042,0.999709,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-threshold,selection-terminal-pair-234-all-genbutsu-threshold,Miai C,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9653160127925999,0.965316,,
+Selection extension:selection-overlap-234-all-genbutsu-neutral,selection-overlap-234-all-genbutsu-neutral,Miai C,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.00014186262,0.674221,,
+Selection extension:selection-overlap-234-all-genbutsu-threshold,selection-overlap-234-all-genbutsu-threshold,Miai C,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9963860053,0.996369,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-neutral,selection-terminal-pair-678-all-genbutsu-neutral,Miai C,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.0006167110060464501,0.999383,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-threshold,selection-terminal-pair-678-all-genbutsu-threshold,Miai C,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9915750035757099,0.991575,,
+Selection extension:selection-overlap-678-all-genbutsu-neutral,selection-overlap-678-all-genbutsu-neutral,Miai C,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.00022274163,0.999604,,
+Selection extension:selection-overlap-678-all-genbutsu-threshold,selection-overlap-678-all-genbutsu-threshold,Miai C,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9997992104000001,0.999781,,
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-closed,wait-ryanmen-quality-kuisagari-sanshoku-closed,Miai C,Core,Pass,"[{""type"":""hora""}]",6.81318e-08,1.0,6.81318e-08,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-open-dora,wait-ryanmen-quality-kuisagari-sanshoku-open-dora,Miai C,Core,Pass,"[{""type"":""hora""}]",0.000235582,0.999764,0.000235582,0.999764
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-closed,wait-ryanmen-quality-kuisagari-ittsu-closed,Miai C,Core,Pass,"[{""type"":""hora""}]",1.54399e-07,1.0,1.54399e-07,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-open-dora,wait-ryanmen-quality-kuisagari-ittsu-open-dora,Miai C,Core,Pass,"[{""type"":""hora""}]",3.46553e-07,1.0,3.46553e-07,1
+Quality reconstruction:quality-kuisagari-chanta-closed,quality-kuisagari-chanta-closed,Miai C,Core,Pass,"[{""type"":""hora""}]",1.18082e-07,1.0,1.18082e-07,1
+Quality reconstruction:quality-kuisagari-chanta-open-dora,quality-kuisagari-chanta-open-dora,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999696,0.999696,0.999696,0.000303636
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-closed,wait-ryanmen-quality-kuisagari-honitsu-closed,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999342,0.999342,0.999342,0.000658224
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open,wait-ryanmen-quality-kuisagari-honitsu-open,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.6715e-07,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open-dora,wait-ryanmen-quality-kuisagari-honitsu-open-dora,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999868,0.999868,0.999868,0.000132372
+Manual revision:manual-shousangen-dead-chun-ron,manual-shousangen-dead-chun-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",2.28597e-06,0.999998,2.28597e-06,0.999998
+Manual revision:manual-shousangen-dead-chun-pass,manual-shousangen-dead-chun-pass,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,5.17977e-08,1
+Manual revision:manual-chiitoitsu-ron,manual-chiitoitsu-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.991552,0.991552,0.991552,0.00844819
+Manual revision:manual-chiitoitsu-pass,manual-chiitoitsu-pass,Miai C,Core,Pass,"[{""type"":""none""}]",0.999742,0.999742,0.000258093,0.999742
+Wait structure revision:wait-ryanmen-manual-sanankou-ron,wait-ryanmen-manual-sanankou-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",0.000341727,0.999658,0.000341727,0.999658
+Wait structure revision:wait-ryanmen-manual-sanankou-pass,wait-ryanmen-manual-sanankou-pass,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.15356e-09,1
+Manual revision:manual-suuankou-ron,manual-suuankou-ron,Miai C,Core,Ron,"[{""type"":""hora""}]",0.996263,0.996263,0.996263,0.00368339
+Manual revision:manual-suuankou-pass,manual-suuankou-pass,Miai C,Core,Pass,"[{""type"":""none""}]",0.999998,0.999998,4.79383e-07,0.999998
+Manual revision:manual-honroutou-red-white-gap9000,manual-honroutou-red-white-gap9000,Miai C,Core,Discard P,"[{""discard"":""5pr"",""riichi"":false}]",9.06923e-05,0.999909,,
+Manual revision:manual-honroutou-red-nine-gap9000,manual-honroutou-red-nine-gap9000,Miai C,Core,Discard 9s,"[{""discard"":""5sr"",""riichi"":false}]",1.8928e-05,0.999981,,
+Manual revision:manual-honroutou-two-red-dragon-gap9000,manual-honroutou-two-red-dragon-gap9000,Miai C,Core,Discard 2m,"[{""discard"":""2m"",""riichi"":false}]",0.999978,0.999978,,
+Manual revision:manual-honroutou-three-nine-gap9000,manual-honroutou-three-nine-gap9000,Miai C,Core,Discard 3s,"[{""discard"":""3s"",""riichi"":false}]",0.998933,0.998933,,
+Manual revision:manual-call-2100-own10000-gap900,manual-call-2100-own10000-gap900,Miai C,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,2.1369e-12
+Manual revision:manual-call-2100-own10000-gap2100,manual-call-2100-own10000-gap2100,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Manual revision:manual-call-2100-own0-gap900,manual-call-2100-own0-gap900,Miai C,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,7.69532e-13
+Manual revision:manual-call-2100-own0-gap1200,manual-call-2100-own0-gap1200,Miai C,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,2.10371e-10
+Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,Miai C,Core,Discard E,"[{""discard"":""E"",""riichi"":false}]",0.999836,0.999836,,
+Manual revision:manual-han-boundary-1-2-payer-stable-1h,manual-han-boundary-1-2-payer-stable-1h,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.38253e-09,1
+Manual revision:manual-han-boundary-1-2-payer-stable-2h,manual-han-boundary-1-2-payer-stable-2h,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999971,0.999971,0.999971,2.89895e-05
+Manual revision:manual-honroutou-chiitoitsu-ron,manual-honroutou-chiitoitsu-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",8.43443e-07,0.999999,8.43443e-07,0.999999
+Manual revision:manual-honroutou-chiitoitsu-pass,manual-honroutou-chiitoitsu-pass,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,5.62679e-08,1
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-ron,wait-ryanmen-manual-sanshoku-doujun-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",8.391e-09,1.0,8.391e-09,1
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-pass,wait-ryanmen-manual-sanshoku-doujun-pass,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,3.94285e-10,1
+Manuscript revision:manuscript-honba-1,manuscript-honba-1,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.08704e-10
+Manuscript revision:manuscript-honba-5,manuscript-honba-5,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.46316e-09
+Manuscript revision:manuscript-honba-10,manuscript-honba-10,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.23962e-09
+Wait structure revision:wait-ryanmen-manuscript-deposits-1,wait-ryanmen-manuscript-deposits-1,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.93677e-09
+Wait structure revision:wait-ryanmen-manuscript-deposits-5,wait-ryanmen-manuscript-deposits-5,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.67903e-10
+Wait structure revision:wait-ryanmen-manuscript-deposits-10,wait-ryanmen-manuscript-deposits-10,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.71616e-08
+Yakuman pursuit pilot:yakuman-kokushi-f,yakuman-kokushi-f,Miai C,Core,Abortive draw,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",4.1873800000000003e-10,0.990865,,
+Yakuman pursuit pilot:yakuman-ryuuiisou-g2-scores-revised,yakuman-ryuuiisou-g2-scores-revised,Miai C,Core,Discard 8s,"[{""discard"":""P"",""riichi"":false}]",0.000390636,0.999609,,
+Fu ryanmen revision:fu-ryanmen-90-fu-ron,fu-ryanmen-90-fu-ron,Miai C,Core,Pass,"[{""type"":""hora""}]",1.41322e-08,1.0,1.41322e-08,1
+Fu ryanmen revision:fu-ryanmen-90-fu-pass,fu-ryanmen-90-fu-pass,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.37034e-08,1
+Fu supplement:fu-supplement-B,fu-supplement-B,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,9.75325e-09,1
+Fu supplement:fu-supplement-C,fu-supplement-C,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.07799e-08,1
+Fu supplement:fu-supplement-D,fu-supplement-D,Miai C,Core,Pass,"[{""type"":""hora""}]",3.38195e-07,1.0,3.38195e-07,1
+Yakuman extension:yakuman-extension-tsuuiisou-scores-revised,yakuman-extension-tsuuiisou-scores-revised,Miai C,Core,Discard C,"[{""discard"":""5mr"",""riichi"":false}]",0.119414,0.880582,,
+Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension-shousuushii-scores-revised,Miai C,Core,Discard 2s,"[{""discard"":""2s"",""riichi"":false},{""discard"":""5s"",""riichi"":false}]",1.0,0.518631,,
+Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai C,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",2.224585e-18,1.0,,
+Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai C,Core,Open kan,"[{""type"":""daiminkan""}]",0.999715,0.999715,,0.000270299
+V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.71903e-08
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai C,Control,Pass,"[{""type"":""hora""}]",1.55284e-05,0.999985,1.55284e-05,0.999985
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai C,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.23686e-12
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai C,Control,Ron,"[{""type"":""hora""}]",0.999987,0.999987,0.999987,1.31044e-05
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai C,Control,Pass,"[{""type"":""none""}]",1.0,1.0,8.79074e-10,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai C,Control,Pass,"[{""type"":""none""}]",1.0,1.0,2.16534e-08,1
+Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai C,Core,Ron,"[{""type"":""hora""}]",0.986441,0.986441,0.986441,0.0135592
+Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.37572e-08,1
+Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai C,Core,Pass,"[{""type"":""none""}]",0.999997,0.999997,3.43503e-06,0.999997
+Revision proposal:fu40-1han-nonthird-gap1200,fu40-1han-nonthird-gap1200,Miai C,Core,Pass,"[{""type"":""hora""}]",6.48886e-06,0.999994,6.48886e-06,0.999994
+Revision proposal:fu40-1han-nonthird-gap1400,fu40-1han-nonthird-gap1400,Miai C,Core,Pass,"[{""type"":""none""}]",0.999998,0.999998,1.78864e-06,0.999998
+Revision proposal:fu60-3han-gap7900-controlled,fu60-3han-gap7900-controlled,Miai C,Core,Pass,"[{""type"":""none""}]",0.875143,0.875143,0.124857,0.875143
+Revision proposal:nagashi-A1,nagashi-A1,Miai C,Core,Discard 6m,"[{""discard"":""P"",""riichi"":false}]",6.66556e-21,1.0,,
+Revision proposal:nagashi-A2,nagashi-A2,Miai C,Core,Discard 6m,"[{""discard"":""6m"",""riichi"":false}]",1.0,1.0,,
+Revision proposal:nagashi-B1,nagashi-B1,Miai C,Core,Pass,"[{""type"":""pon""}]",1.53801e-05,0.999985,,0.999985
+Revision proposal:nagashi-B2,nagashi-B2,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Revision proposal:nagashi-C1,nagashi-C1,Miai C,Core,Pass,"[{""type"":""pon""}]",0.00528852,0.994712,,0.994712
+Revision proposal:nagashi-C2,nagashi-C2,Miai C,Core,Pon,"[{""type"":""pon""}]",0.976556,0.976556,,0.023444
+Revision proposal:nagashi-C3,nagashi-C3,Miai C,Core,Pass,"[{""type"":""pon""}]",6.87848e-08,1.0,,1
+Revision proposal:nagashi-C4,nagashi-C4,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+No direct-only proposal:fu50-1han-nonthird-gap1500,fu50-1han-nonthird-gap1500,Miai C,Core,Pass,"[{""type"":""hora""}]",2.76475e-06,0.999997,2.76475e-06,0.999997
+No direct-only proposal:fu50-1han-nonthird-gap1700,fu50-1han-nonthird-gap1700,Miai C,Core,Pass,"[{""type"":""none""}]",0.99999,0.99999,1.01785e-05,0.99999
+V4:kokushi-pon,kokushi-pon,Miai H,Core,Pon,"[{""type"":""none""}]",0.0480861,0.951914,,0.0480861
+V4:suuankou-19900,suuankou-19900,Miai H,Core,Riichi + Discard 6s,"[{""discard"":""6s"",""riichi"":false},{""discard"":""6s"",""riichi"":true}]",0.9999996,0.996462,,
+V4:v3-threshold-0-own0-target2-s0-+100,v3-threshold-0-own0-target2-s0-+100,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.81518e-09,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,5.06387e-07,1
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,Miai H,Core,Pass,"[{""type"":""hora""}]",0.0157197,0.98428,0.0157197,0.98428
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.89214e-11,1
+V4:v4-riichi-i0-g3500,v4-riichi-i0-g3500,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.35039e-12
+V4:v4-riichi-i1-g3500,v4-riichi-i1-g3500,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.30896e-13
+V4:v4-riichi-i1-g5000,v4-riichi-i1-g5000,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.68166e-14
+70-fu:fu70-1han-target3-s0-ron,fu70-1han-target3-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.28318e-09
+70-fu:fu70-1han-target2-s0-ron,fu70-1han-target2-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",0.99971,0.99971,0.99971,0.000289905
+70-fu:fu70-1han-target2-s0-pass,fu70-1han-target2-s0-pass,Miai H,Core,Ron,"[{""type"":""none""}]",0.000273502,0.999726,0.999726,0.000273502
+70-fu:fu70-2han-target3-s0-ron,fu70-2han-target3-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.90522e-08
+70-fu:fu70-2han-target2-s0-ron,fu70-2han-target2-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999998,0.999998,0.999998,1.69762e-06
+70-fu:fu70-2han-target2-s0-pass,fu70-2han-target2-s0-pass,Miai H,Core,Ron,"[{""type"":""none""}]",2.1603e-06,0.999998,0.999998,2.1603e-06
+70-fu:fu70-3han-target2-s0-ron,fu70-3han-target2-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",0.995623,0.995623,0.995623,0.00437718
+70-fu:fu70-3han-target2-s0-pass,fu70-3han-target2-s0-pass,Miai H,Core,Pass,"[{""type"":""none""}]",0.999469,0.999469,0.000531149,0.999469
+Fu ryanmen revision:fu-ryanmen-50-fu-ron,fu-ryanmen-50-fu-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.2532e-10
+Fu ryanmen revision:fu-ryanmen-50-fu-pass,fu-ryanmen-50-fu-pass,Miai H,Core,Ron,"[{""type"":""none""}]",3.21711e-08,1.0,1,3.21711e-08
+High-fu:fu60-3han-target2-s0-ron,fu60-3han-target2-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.66221e-07
+High-fu:fu80-3han-target2-s0-ron,fu80-3han-target2-s0-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",2.03478e-05,0.99998,2.03478e-05,0.99998
+High-fu:fu80-3han-target2-s0-pass,fu80-3han-target2-s0-pass,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.82618e-08,1
+High-fu:fu80-2han-target2-s0-ron,fu80-2han-target2-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999998,0.999998,0.999998,1.64592e-06
+High-fu:fu80-2han-target2-s0-pass,fu80-2han-target2-s0-pass,Miai H,Core,Ron,"[{""type"":""none""}]",8.20619e-05,0.999918,0.999918,8.20619e-05
+Fu ryanmen revision:fu-ryanmen-100-fu-ron,fu-ryanmen-100-fu-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",4.64732e-06,0.999995,4.64732e-06,0.999995
+Fu ryanmen revision:fu-ryanmen-100-fu-pass,fu-ryanmen-100-fu-pass,Miai H,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,1.05743e-06,0.999999
+Rare yaku:sanshoku_doukou-t2-s0-ron,sanshoku_doukou-t2-s0-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",6.95194e-10,1.0,6.95194e-10,1
+Rare yaku:sanshoku_doukou-t2-s0-pass,sanshoku_doukou-t2-s0-pass,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.50864e-10,1
+Rare yaku:ryanpeikou-t2-s0-ron,ryanpeikou-t2-s0-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",0.876967,0.876967,0.876967,0.123033
+Rare yaku:ryanpeikou-t2-s0-pass,ryanpeikou-t2-s0-pass,Miai H,Core,Pass,"[{""type"":""none""}]",0.729965,0.729965,0.270035,0.729965
+Rare yaku:sankantsu-t2-s0-ron,sankantsu-t2-s0-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",3.19922e-06,0.999997,3.19922e-06,0.999997
+Rare yaku:sankantsu-t2-s0-pass,sankantsu-t2-s0-pass,Miai H,Core,Pass,"[{""type"":""none""}]",0.999997,0.999997,3.26447e-06,0.999997
+Revised Han:boundary-1-2-child-cross-1h,boundary-1-2-child-cross-1h,Miai H,Core,Pass,"[{""type"":""none""}]",0.999946,0.999946,5.41338e-05,0.999946
+Revised Han:boundary-1-2-child-cross-2h,boundary-1-2-child-cross-2h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.07525e-14
+Revised Han:boundary-1-2-dealer-cross-1h,boundary-1-2-dealer-cross-1h,Miai H,Core,Pass,"[{""type"":""none""}]",0.999995,0.999995,5.19e-06,0.999995
+Revised Han:boundary-1-2-dealer-cross-2h,boundary-1-2-dealer-cross-2h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.87679e-13
+Revised Han:boundary-2-3-child-cross-2h,boundary-2-3-child-cross-2h,Miai H,Core,Pass,"[{""type"":""none""}]",0.999672,0.999672,0.000327849,0.999672
+Revised Han:boundary-2-3-child-cross-3h,boundary-2-3-child-cross-3h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.80455e-13
+Revised Han:boundary-2-3-dealer-cross-2h,boundary-2-3-dealer-cross-2h,Miai H,Core,Pass,"[{""type"":""none""}]",0.999946,0.999946,5.41598e-05,0.999946
+Revised Han:boundary-2-3-dealer-cross-3h,boundary-2-3-dealer-cross-3h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.49211e-12
+Revised Han:boundary-3-4-child-cross-3h,boundary-3-4-child-cross-3h,Miai H,Core,Pass,"[{""type"":""none""}]",0.996472,0.996472,0.00352768,0.996472
+Revised Han:boundary-3-4-child-cross-4h,boundary-3-4-child-cross-4h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.81259e-14
+Revised Han:boundary-3-4-dealer-cross-3h,boundary-3-4-dealer-cross-3h,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.42907e-07,1
+Revised Han:boundary-3-4-dealer-cross-4h,boundary-3-4-dealer-cross-4h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.13813e-13
+Revised Han:boundary-4-5-child-cross-4h,boundary-4-5-child-cross-4h,Miai H,Core,Ron,"[{""type"":""none""}]",0.258534,0.741466,0.741466,0.258534
+Revised Han:boundary-4-5-child-cross-5h,boundary-4-5-child-cross-5h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.54096e-12
+Revised Han:boundary-4-5-dealer-cross-4h,boundary-4-5-dealer-cross-4h,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,7.32694e-08,1
+Revised Han:boundary-4-5-dealer-cross-5h,boundary-4-5-dealer-cross-5h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.597798,0.597798,0.597798,0.402202
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-5h,wait-ryanmen-boundary-5-6-child-cross-5h,Miai H,Core,Ron,"[{""type"":""none""}]",8.57563e-13,1.0,1,8.57563e-13
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-6h,wait-ryanmen-boundary-5-6-child-cross-6h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.44909e-14
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-5h,wait-ryanmen-boundary-5-6-dealer-cross-5h,Miai H,Core,Ron,"[{""type"":""none""}]",2.90801e-05,0.999971,0.999971,2.90801e-05
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-6h,wait-ryanmen-boundary-5-6-dealer-cross-6h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,7.23669e-09
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h,wait-ryanmen-boundary-7-8-child-cross-7h,Miai H,Core,Ron,"[{""type"":""none""}]",3.36999e-11,1.0,1,3.36999e-11
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-8h,wait-ryanmen-boundary-7-8-child-cross-8h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.39816e-12
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-7h,wait-ryanmen-boundary-7-8-dealer-cross-7h,Miai H,Core,Ron,"[{""type"":""none""}]",4.33964e-10,1.0,1,4.33964e-10
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-8h,wait-ryanmen-boundary-7-8-dealer-cross-8h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,9.92958e-12
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h,wait-ryanmen-boundary-10-11-child-cross-10h,Miai H,Core,Ron,"[{""type"":""none""}]",3.44885e-13,1.0,1,3.44885e-13
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-11h,wait-ryanmen-boundary-10-11-child-cross-11h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.57949e-07
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-10h,wait-ryanmen-boundary-10-11-dealer-cross-10h,Miai H,Core,Ron,"[{""type"":""none""}]",4.94337e-13,1.0,1,4.94337e-13
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-11h,wait-ryanmen-boundary-10-11-dealer-cross-11h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999738,0.999738,0.999738,0.000261555
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-6h,wait-ryanmen-same-tier-6-7-child-ron-6h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.81514,0.81514,0.81514,0.18486
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-7h,wait-ryanmen-same-tier-6-7-child-ron-7h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.18562e-08
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-pass-6h,wait-ryanmen-same-tier-6-7-child-pass-6h,Miai H,Core,Ron,"[{""type"":""none""}]",6.03132e-06,0.999994,0.999994,6.03132e-06
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-6h,wait-ryanmen-same-tier-6-7-dealer-ron-6h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.01297e-10
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-7h,wait-ryanmen-same-tier-6-7-dealer-ron-7h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.16165e-13
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-pass-6h,wait-ryanmen-same-tier-6-7-dealer-pass-6h,Miai H,Core,Ron,"[{""type"":""none""}]",1.45225e-05,0.999985,0.999985,1.45225e-05
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-8h,wait-ryanmen-same-tier-8-10-child-ron-8h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.950876,0.950876,0.950876,0.0491242
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-9h,wait-ryanmen-same-tier-8-10-child-ron-9h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.99967,0.99967,0.99967,0.000329957
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-10h,wait-ryanmen-same-tier-8-10-child-ron-10h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.006e-13
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-8h,wait-ryanmen-same-tier-8-10-child-pass-8h,Miai H,Core,Ron,"[{""type"":""none""}]",0.00222671,0.997773,0.997773,0.00222671
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-9h,wait-ryanmen-same-tier-8-10-child-pass-9h,Miai H,Core,Ron,"[{""type"":""none""}]",1.99053e-05,0.99998,0.99998,1.99053e-05
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-8h,wait-ryanmen-same-tier-8-10-dealer-ron-8h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.657779,0.657779,0.657779,0.342221
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-9h,wait-ryanmen-same-tier-8-10-dealer-ron-9h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999953,0.999953,0.999953,4.70287e-05
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-10h,wait-ryanmen-same-tier-8-10-dealer-ron-10h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.5718e-13
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-8h,wait-ryanmen-same-tier-8-10-dealer-pass-8h,Miai H,Core,Pass,"[{""type"":""none""}]",0.982011,0.982011,0.0179892,0.982011
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-9h,wait-ryanmen-same-tier-8-10-dealer-pass-9h,Miai H,Core,Ron,"[{""type"":""none""}]",0.00412986,0.99587,0.99587,0.00412986
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-11h,wait-ryanmen-same-tier-11-12-child-ron-11h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.997627,0.997627,0.997627,0.00237319
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-12h,wait-ryanmen-same-tier-11-12-child-ron-12h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.43562e-11
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-11h,wait-ryanmen-same-tier-11-12-dealer-ron-11h,Miai H,Core,Ron,"[{""type"":""hora""}]",0.992242,0.992242,0.992242,0.00775783
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-12h,wait-ryanmen-same-tier-11-12-dealer-ron-12h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.56754e-09
+Selection extension:selection-user-234-all-genbutsu-neutral,selection-user-234-all-genbutsu-neutral,Miai H,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",1.638363226e-05,0.999748,,
+Selection extension:selection-user-234-all-genbutsu-threshold,selection-user-234-all-genbutsu-threshold,Miai H,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.999984441572,0.999984,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-neutral,selection-terminal-pair-234-all-genbutsu-neutral,Miai H,Core,Riichi + Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.00020032500133125,0.9998,,
+Selection extension:selection-terminal-pair-234-all-genbutsu-threshold,selection-terminal-pair-234-all-genbutsu-threshold,Miai H,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9287620029272899,0.928762,,
+Selection extension:selection-overlap-234-all-genbutsu-neutral,selection-overlap-234-all-genbutsu-neutral,Miai H,Core,Discard 2s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",6.30398e-05,0.833434,,
+Selection extension:selection-overlap-234-all-genbutsu-threshold,selection-overlap-234-all-genbutsu-threshold,Miai H,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.9989395268700001,0.998936,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-neutral,selection-terminal-pair-678-all-genbutsu-neutral,Miai H,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.0005027580015880199,0.999497,,
+Selection extension:selection-terminal-pair-678-all-genbutsu-threshold,selection-terminal-pair-678-all-genbutsu-threshold,Miai H,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.986696000885923,0.986696,,
+Selection extension:selection-overlap-678-all-genbutsu-neutral,selection-overlap-678-all-genbutsu-neutral,Miai H,Core,Riichi + Discard 8s,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.000227353103,0.998902,,
+Selection extension:selection-overlap-678-all-genbutsu-threshold,selection-overlap-678-all-genbutsu-threshold,Miai H,Core,Riichi + Discard 5sr,"[{""discard"":""5sr"",""riichi"":false},{""discard"":""5sr"",""riichi"":true}]",0.99994455988,0.999941,,
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-closed,wait-ryanmen-quality-kuisagari-sanshoku-closed,Miai H,Core,Pass,"[{""type"":""hora""}]",7.88149e-07,0.999999,7.88149e-07,0.999999
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-open-dora,wait-ryanmen-quality-kuisagari-sanshoku-open-dora,Miai H,Core,Pass,"[{""type"":""hora""}]",0.00552339,0.994477,0.00552339,0.994477
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-closed,wait-ryanmen-quality-kuisagari-ittsu-closed,Miai H,Core,Pass,"[{""type"":""hora""}]",5.83533e-07,0.999999,5.83533e-07,0.999999
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-open-dora,wait-ryanmen-quality-kuisagari-ittsu-open-dora,Miai H,Core,Pass,"[{""type"":""hora""}]",1.73178e-06,0.999998,1.73178e-06,0.999998
+Quality reconstruction:quality-kuisagari-chanta-closed,quality-kuisagari-chanta-closed,Miai H,Core,Pass,"[{""type"":""hora""}]",5.35826e-07,1.0,5.35826e-07,1
+Quality reconstruction:quality-kuisagari-chanta-open-dora,quality-kuisagari-chanta-open-dora,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999994,0.999994,0.999994,6.19625e-06
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-closed,wait-ryanmen-quality-kuisagari-honitsu-closed,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999302,0.999302,0.999302,0.000697892
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open,wait-ryanmen-quality-kuisagari-honitsu-open,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,6.96894e-08,1
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open-dora,wait-ryanmen-quality-kuisagari-honitsu-open-dora,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999896,0.999896,0.999896,0.000103781
+Manual revision:manual-shousangen-dead-chun-ron,manual-shousangen-dead-chun-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",1.78346e-06,0.999998,1.78346e-06,0.999998
+Manual revision:manual-shousangen-dead-chun-pass,manual-shousangen-dead-chun-pass,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.64484e-08,1
+Manual revision:manual-chiitoitsu-ron,manual-chiitoitsu-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",0.987482,0.987482,0.987482,0.0125175
+Manual revision:manual-chiitoitsu-pass,manual-chiitoitsu-pass,Miai H,Core,Pass,"[{""type"":""none""}]",0.999963,0.999963,3.68835e-05,0.999963
+Wait structure revision:wait-ryanmen-manual-sanankou-ron,wait-ryanmen-manual-sanankou-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",0.000115371,0.999885,0.000115371,0.999885
+Wait structure revision:wait-ryanmen-manual-sanankou-pass,wait-ryanmen-manual-sanankou-pass,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.16297e-10,1
+Manual revision:manual-suuankou-ron,manual-suuankou-ron,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999372,0.999372,0.999372,0.000604629
+Manual revision:manual-suuankou-pass,manual-suuankou-pass,Miai H,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,3.96277e-07,0.999999
+Manual revision:manual-honroutou-red-white-gap9000,manual-honroutou-red-white-gap9000,Miai H,Core,Discard P,"[{""discard"":""5pr"",""riichi"":false}]",1.68752e-06,0.999998,,
+Manual revision:manual-honroutou-red-nine-gap9000,manual-honroutou-red-nine-gap9000,Miai H,Core,Discard 9s,"[{""discard"":""5sr"",""riichi"":false}]",3.1593e-07,1.0,,
+Manual revision:manual-honroutou-two-red-dragon-gap9000,manual-honroutou-two-red-dragon-gap9000,Miai H,Core,Discard 2m,"[{""discard"":""2m"",""riichi"":false}]",0.999995,0.999995,,
+Manual revision:manual-honroutou-three-nine-gap9000,manual-honroutou-three-nine-gap9000,Miai H,Core,Discard 3s,"[{""discard"":""3s"",""riichi"":false}]",0.999827,0.999827,,
+Manual revision:manual-call-2100-own10000-gap900,manual-call-2100-own10000-gap900,Miai H,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,2.76474e-13
+Manual revision:manual-call-2100-own10000-gap2100,manual-call-2100-own10000-gap2100,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Manual revision:manual-call-2100-own0-gap900,manual-call-2100-own0-gap900,Miai H,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,7.82449e-14
+Manual revision:manual-call-2100-own0-gap1200,manual-call-2100-own0-gap1200,Miai H,Core,Pon,"[{""type"":""pon""}]",1.0,1.0,,1.08298e-11
+Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,Miai H,Core,Discard E,"[{""discard"":""E"",""riichi"":false}]",0.999977,0.999977,,
+Manual revision:manual-han-boundary-1-2-payer-stable-1h,manual-han-boundary-1-2-payer-stable-1h,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.86405e-09,1
+Manual revision:manual-han-boundary-1-2-payer-stable-2h,manual-han-boundary-1-2-payer-stable-2h,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,7.10143e-08
+Manual revision:manual-honroutou-chiitoitsu-ron,manual-honroutou-chiitoitsu-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",5.37433e-07,0.999999,5.37433e-07,0.999999
+Manual revision:manual-honroutou-chiitoitsu-pass,manual-honroutou-chiitoitsu-pass,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.3895e-08,1
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-ron,wait-ryanmen-manual-sanshoku-doujun-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",9.44211e-09,1.0,9.44211e-09,1
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-pass,wait-ryanmen-manual-sanshoku-doujun-pass,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.53723e-10,1
+Manuscript revision:manuscript-honba-1,manuscript-honba-1,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.81591e-11
+Manuscript revision:manuscript-honba-5,manuscript-honba-5,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.52969e-11
+Manuscript revision:manuscript-honba-10,manuscript-honba-10,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.8698e-11
+Wait structure revision:wait-ryanmen-manuscript-deposits-1,wait-ryanmen-manuscript-deposits-1,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,4.58455e-10
+Wait structure revision:wait-ryanmen-manuscript-deposits-5,wait-ryanmen-manuscript-deposits-5,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.19404e-10
+Wait structure revision:wait-ryanmen-manuscript-deposits-10,wait-ryanmen-manuscript-deposits-10,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.67554e-09
+Yakuman pursuit pilot:yakuman-kokushi-f,yakuman-kokushi-f,Miai H,Core,Abortive draw,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",9.17387e-12,0.989234,,
+Yakuman pursuit pilot:yakuman-ryuuiisou-g2-scores-revised,yakuman-ryuuiisou-g2-scores-revised,Miai H,Core,Discard 8s,"[{""discard"":""P"",""riichi"":false}]",7.3234e-05,0.999927,,
+Fu ryanmen revision:fu-ryanmen-90-fu-ron,fu-ryanmen-90-fu-ron,Miai H,Core,Pass,"[{""type"":""hora""}]",1.33668e-08,1.0,1.33668e-08,1
+Fu ryanmen revision:fu-ryanmen-90-fu-pass,fu-ryanmen-90-fu-pass,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.31e-08,1
+Fu supplement:fu-supplement-B,fu-supplement-B,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.89781e-09,1
+Fu supplement:fu-supplement-C,fu-supplement-C,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.04515e-08,1
+Fu supplement:fu-supplement-D,fu-supplement-D,Miai H,Core,Pass,"[{""type"":""hora""}]",1.35457e-07,1.0,1.35457e-07,1
+Yakuman extension:yakuman-extension-tsuuiisou-scores-revised,yakuman-extension-tsuuiisou-scores-revised,Miai H,Core,Discard C,"[{""discard"":""5mr"",""riichi"":false}]",0.0197134,0.980286,,
+Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension-shousuushii-scores-revised,Miai H,Core,Discard 2s,"[{""discard"":""2s"",""riichi"":false},{""discard"":""5s"",""riichi"":false}]",1.0,0.77069,,
+Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai H,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",2.642963e-19,1.0,,
+Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai H,Core,Open kan,"[{""type"":""daiminkan""}]",0.999928,0.999928,,6.77891e-05
+V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.7681e-09
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai H,Control,Pass,"[{""type"":""hora""}]",1.99863e-05,0.99998,1.99863e-05,0.99998
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai H,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.83738e-13
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai H,Control,Ron,"[{""type"":""hora""}]",0.999964,0.999964,0.999964,3.60845e-05
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai H,Control,Pass,"[{""type"":""none""}]",1.0,1.0,7.36447e-10,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai H,Control,Pass,"[{""type"":""none""}]",1.0,1.0,3.82474e-08,1
+Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai H,Core,Ron,"[{""type"":""hora""}]",0.993328,0.993328,0.993328,0.0066724
+Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.38872e-08,1
+Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai H,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,8.91458e-07,0.999999
+Revision proposal:fu40-1han-nonthird-gap1200,fu40-1han-nonthird-gap1200,Miai H,Core,Pass,"[{""type"":""hora""}]",1.62823e-05,0.999984,1.62823e-05,0.999984
+Revision proposal:fu40-1han-nonthird-gap1400,fu40-1han-nonthird-gap1400,Miai H,Core,Pass,"[{""type"":""none""}]",0.999995,0.999995,4.70832e-06,0.999995
+Revision proposal:fu60-3han-gap7900-controlled,fu60-3han-gap7900-controlled,Miai H,Core,Pass,"[{""type"":""none""}]",0.978702,0.978702,0.0212978,0.978702
+Revision proposal:nagashi-A1,nagashi-A1,Miai H,Core,Discard 6m,"[{""discard"":""P"",""riichi"":false}]",4.18558e-22,1.0,,
+Revision proposal:nagashi-A2,nagashi-A2,Miai H,Core,Discard 6m,"[{""discard"":""6m"",""riichi"":false}]",1.0,1.0,,
+Revision proposal:nagashi-B1,nagashi-B1,Miai H,Core,Pass,"[{""type"":""pon""}]",3.33325e-06,0.999997,,0.999997
+Revision proposal:nagashi-B2,nagashi-B2,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+Revision proposal:nagashi-C1,nagashi-C1,Miai H,Core,Pass,"[{""type"":""pon""}]",0.00254817,0.997452,,0.997452
+Revision proposal:nagashi-C2,nagashi-C2,Miai H,Core,Pon,"[{""type"":""pon""}]",0.985824,0.985824,,0.0141764
+Revision proposal:nagashi-C3,nagashi-C3,Miai H,Core,Pass,"[{""type"":""pon""}]",6.42445e-09,1.0,,1
+Revision proposal:nagashi-C4,nagashi-C4,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,,1
+No direct-only proposal:fu50-1han-nonthird-gap1500,fu50-1han-nonthird-gap1500,Miai H,Core,Pass,"[{""type"":""hora""}]",4.09417e-06,0.999996,4.09417e-06,0.999996
+No direct-only proposal:fu50-1han-nonthird-gap1700,fu50-1han-nonthird-gap1700,Miai H,Core,Pass,"[{""type"":""none""}]",0.999981,0.999981,1.92972e-05,0.999981

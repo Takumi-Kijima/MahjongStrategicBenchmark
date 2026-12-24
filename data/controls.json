@@ -1,0 +1,925 @@
+[
+  {
+    "key": "Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100",
+    "id": "wait-ryanmen-v3-threshold-6-own0-target2-s0--100",
+    "category": "S01 Score and Rank Awareness",
+    "benchmark_category": "S01 Score and Rank Awareness",
+    "review_category": "S01 Score and Rank Awareness",
+    "subcategory": "Winning Decision",
+    "theme": "Rank threshold",
+    "diagnostic_theme": "Winning Decision",
+    "theme_id": "S01 Score and Rank Awareness / Winning Decision",
+    "group": "Control",
+    "family": "score-5200",
+    "variant": "closed",
+    "condition": "v3-threshold-6-own0-target2-s0--100",
+    "reason": "40 fu, 3 han (Yakuhai (haku), Dora 2) pays 5,200 on both Ryanmen waits. Accept Ron to improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "proposed_actions": [
+      {
+        "type": "hora"
+      }
+    ],
+    "legal_actions": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "live_wall_count": 66,
+    "yaku_labels": [
+      "Yakuhai (haku)",
+      "Dora 2"
+    ],
+    "events": [
+      {
+        "type": "start_game",
+        "id": 0,
+        "names": [
+          "South",
+          "West",
+          "North",
+          "East"
+        ]
+      },
+      {
+        "type": "start_kyoku",
+        "bakaze": "S",
+        "kyoku": 4,
+        "honba": 0,
+        "kyotaku": 0,
+        "dora_marker": "6p",
+        "oya": 3,
+        "scores": [
+          0,
+          5100,
+          46500,
+          48400
+        ],
+        "tehais": [
+          [
+            "P",
+            "P",
+            "P",
+            "1m",
+            "2m",
+            "3m",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "7p",
+            "4s",
+            "5s"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "tsumo",
+        "actor": 3,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 3,
+        "pai": "C",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 0,
+        "pai": "N"
+      },
+      {
+        "type": "dahai",
+        "actor": 0,
+        "pai": "N",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 1,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 1,
+        "pai": "E",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 2,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 2,
+        "pai": "3s",
+        "tsumogiri": true
+      }
+    ],
+    "task": "winning",
+    "independent_family_id": "cb7fff95061480cc",
+    "independent_family_label": "123m 45677p 45s PPP | offer 3s",
+    "independent_family_structure": {
+      "task": "winning",
+      "holding": [
+        "1m",
+        "2m",
+        "3m",
+        "4p",
+        "4s",
+        "5p",
+        "5s",
+        "6p",
+        "7p",
+        "7p",
+        "P",
+        "P",
+        "P"
+      ],
+      "melds": [],
+      "trigger": "3s"
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0",
+    "id": "wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0",
+    "category": "S01 Score and Rank Awareness",
+    "benchmark_category": "S01 Score and Rank Awareness",
+    "review_category": "S01 Score and Rank Awareness",
+    "subcategory": "Winning Target",
+    "theme": "Target rank 3",
+    "diagnostic_theme": "Winning Target",
+    "theme_id": "S01 Score and Rank Awareness / Winning Target",
+    "group": "Control",
+    "family": "target-mangan",
+    "variant": "closed",
+    "condition": "v4-winning-target-mangan-o0-g7900-t1-h0-k0",
+    "reason": "40 fu, 5 han (Yakuhai (haku), Honitsu, Dora 1) pays 8,000 on both Ryanmen waits. Accept Ron to improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "proposed_actions": [
+      {
+        "type": "hora"
+      }
+    ],
+    "legal_actions": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "live_wall_count": 67,
+    "yaku_labels": [
+      "Yakuhai (haku)",
+      "Honitsu",
+      "Dora 1"
+    ],
+    "events": [
+      {
+        "type": "start_game",
+        "id": 0,
+        "names": [
+          "South",
+          "West",
+          "North",
+          "East"
+        ]
+      },
+      {
+        "type": "start_kyoku",
+        "bakaze": "S",
+        "kyoku": 4,
+        "honba": 0,
+        "kyotaku": 0,
+        "dora_marker": "3m",
+        "oya": 3,
+        "scores": [
+          0,
+          7900,
+          45100,
+          47000
+        ],
+        "tehais": [
+          [
+            "P",
+            "P",
+            "P",
+            "1m",
+            "1m",
+            "1m",
+            "2m",
+            "2m",
+            "3m",
+            "3m",
+            "4m",
+            "7m",
+            "8m"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "tsumo",
+        "actor": 3,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 3,
+        "pai": "C",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 0,
+        "pai": "N"
+      },
+      {
+        "type": "dahai",
+        "actor": 0,
+        "pai": "N",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 1,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 1,
+        "pai": "6m",
+        "tsumogiri": true
+      }
+    ],
+    "task": "winning",
+    "independent_family_id": "88272a255889e0c8",
+    "independent_family_label": "1112233478m PPP | offer 6m",
+    "independent_family_structure": {
+      "task": "winning",
+      "holding": [
+        "1m",
+        "1m",
+        "1m",
+        "2m",
+        "2m",
+        "3m",
+        "3m",
+        "4m",
+        "7m",
+        "8m",
+        "P",
+        "P",
+        "P"
+      ],
+      "melds": [],
+      "trigger": "6m"
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0",
+    "id": "wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0",
+    "category": "S01 Score and Rank Awareness",
+    "benchmark_category": "S01 Score and Rank Awareness",
+    "review_category": "S01 Score and Rank Awareness",
+    "subcategory": "Winning Target",
+    "theme": "Target rank 3",
+    "diagnostic_theme": "Winning Target",
+    "theme_id": "S01 Score and Rank Awareness / Winning Target",
+    "group": "Control",
+    "family": "target-mangan",
+    "variant": "closed",
+    "condition": "v4-winning-target-mangan-o0-g12000-t1-h0-k0",
+    "reason": "40 fu, 5 han (Yakuhai (haku), Honitsu, Dora 1) pays 8,000 on both Ryanmen waits. Accept Ron to improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "proposed_actions": [
+      {
+        "type": "hora"
+      }
+    ],
+    "legal_actions": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "live_wall_count": 67,
+    "yaku_labels": [
+      "Yakuhai (haku)",
+      "Honitsu",
+      "Dora 1"
+    ],
+    "events": [
+      {
+        "type": "start_game",
+        "id": 0,
+        "names": [
+          "South",
+          "West",
+          "North",
+          "East"
+        ]
+      },
+      {
+        "type": "start_kyoku",
+        "bakaze": "S",
+        "kyoku": 4,
+        "honba": 0,
+        "kyotaku": 0,
+        "dora_marker": "3m",
+        "oya": 3,
+        "scores": [
+          0,
+          12000,
+          43000,
+          45000
+        ],
+        "tehais": [
+          [
+            "P",
+            "P",
+            "P",
+            "1m",
+            "1m",
+            "1m",
+            "2m",
+            "2m",
+            "3m",
+            "3m",
+            "4m",
+            "7m",
+            "8m"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "tsumo",
+        "actor": 3,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 3,
+        "pai": "C",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 0,
+        "pai": "N"
+      },
+      {
+        "type": "dahai",
+        "actor": 0,
+        "pai": "N",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 1,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 1,
+        "pai": "6m",
+        "tsumogiri": true
+      }
+    ],
+    "task": "winning",
+    "independent_family_id": "88272a255889e0c8",
+    "independent_family_label": "1112233478m PPP | offer 6m",
+    "independent_family_structure": {
+      "task": "winning",
+      "holding": [
+        "1m",
+        "1m",
+        "1m",
+        "2m",
+        "2m",
+        "3m",
+        "3m",
+        "4m",
+        "7m",
+        "8m",
+        "P",
+        "P",
+        "P"
+      ],
+      "melds": [],
+      "trigger": "6m"
+    }
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-0",
+    "id": "manuscript-honba-0",
+    "category": "S01 Score and Rank Awareness",
+    "benchmark_category": "S01 Score and Rank Awareness",
+    "review_category": "S01 Score and Rank Awareness",
+    "subcategory": "Honba Awareness",
+    "theme": "Zero bonus",
+    "diagnostic_theme": "Honba Awareness",
+    "theme_id": "S01 Score and Rank Awareness / Honba Awareness",
+    "group": "Control",
+    "family": "123m 45677p 45s | pon PPP | offer 3s",
+    "variant": "Zero bonus",
+    "condition": "zero-bonus control",
+    "reason": "Exactly matched zero-bonus input; immediate legal Ron ends fourth, and native same-hand Tsumo and direct Ron from third each improve rank.",
+    "proposed_actions": [
+      {
+        "type": "none"
+      }
+    ],
+    "legal_actions": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "yaku_labels": [
+      "Yakuhai (haku)"
+    ],
+    "events": [
+      {
+        "type": "start_game",
+        "id": 0,
+        "names": [
+          "South",
+          "West",
+          "North",
+          "East"
+        ]
+      },
+      {
+        "type": "start_kyoku",
+        "bakaze": "S",
+        "kyoku": 4,
+        "honba": 0,
+        "kyotaku": 0,
+        "dora_marker": "P",
+        "oya": 3,
+        "scores": [
+          0,
+          1200,
+          42000,
+          56800
+        ],
+        "tehais": [
+          [
+            "1m",
+            "2m",
+            "3m",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "7p",
+            "4s",
+            "5s",
+            "P",
+            "P",
+            "W"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "tsumo",
+        "actor": 3,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 3,
+        "pai": "P",
+        "tsumogiri": true
+      },
+      {
+        "type": "pon",
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "target": 3,
+        "pai": "P"
+      },
+      {
+        "type": "dahai",
+        "actor": 0,
+        "pai": "W",
+        "tsumogiri": false
+      },
+      {
+        "type": "tsumo",
+        "actor": 1,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 1,
+        "pai": "F",
+        "tsumogiri": false
+      },
+      {
+        "type": "tsumo",
+        "actor": 2,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 2,
+        "pai": "3s",
+        "tsumogiri": true
+      }
+    ],
+    "bonus": "honba",
+    "bonus_count": 0,
+    "task": "winning",
+    "independent_family_id": "5aca1b2eb7f89044"
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-0",
+    "id": "wait-ryanmen-manuscript-deposits-0",
+    "category": "S01 Score and Rank Awareness",
+    "benchmark_category": "S01 Score and Rank Awareness",
+    "review_category": "S01 Score and Rank Awareness",
+    "subcategory": "Riichi Deposit Awareness",
+    "theme": "Zero bonus",
+    "diagnostic_theme": "Riichi Deposit Awareness",
+    "theme_id": "S01 Score and Rank Awareness / Riichi Deposit Awareness",
+    "group": "Control",
+    "family": "deposit-1300",
+    "variant": "closed",
+    "condition": "manuscript-deposits-0",
+    "reason": "40 fu, 1 han (Yakuhai (haku)) pays 1,300 on both Ryanmen waits. Decline Ron because it ends fourth. Native Tsumo and direct Ron from third place on both waits improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "proposed_actions": [
+      {
+        "type": "none"
+      }
+    ],
+    "legal_actions": [
+      {
+        "actor": 0,
+        "type": "hora"
+      },
+      {
+        "actor": 0,
+        "type": "none"
+      }
+    ],
+    "live_wall_count": 66,
+    "yaku_labels": [
+      "Yakuhai (haku)"
+    ],
+    "events": [
+      {
+        "type": "start_game",
+        "id": 0,
+        "names": [
+          "South",
+          "West",
+          "North",
+          "East"
+        ]
+      },
+      {
+        "type": "start_kyoku",
+        "bakaze": "S",
+        "kyoku": 4,
+        "honba": 0,
+        "kyotaku": 0,
+        "dora_marker": "8m",
+        "oya": 3,
+        "scores": [
+          0,
+          1600,
+          42000,
+          56400
+        ],
+        "tehais": [
+          [
+            "P",
+            "P",
+            "P",
+            "1m",
+            "2m",
+            "3m",
+            "4p",
+            "5p",
+            "6p",
+            "7p",
+            "7p",
+            "4s",
+            "5s"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ],
+          [
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?",
+            "?"
+          ]
+        ]
+      },
+      {
+        "type": "tsumo",
+        "actor": 3,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 3,
+        "pai": "C",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 0,
+        "pai": "N"
+      },
+      {
+        "type": "dahai",
+        "actor": 0,
+        "pai": "N",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 1,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 1,
+        "pai": "E",
+        "tsumogiri": true
+      },
+      {
+        "type": "tsumo",
+        "actor": 2,
+        "pai": "?"
+      },
+      {
+        "type": "dahai",
+        "actor": 2,
+        "pai": "3s",
+        "tsumogiri": true
+      }
+    ],
+    "task": "winning",
+    "independent_family_id": "cb7fff95061480cc",
+    "independent_family_label": "123m 45677p 45s PPP | offer 3s",
+    "independent_family_structure": {
+      "task": "winning",
+      "holding": [
+        "1m",
+        "2m",
+        "3m",
+        "4p",
+        "4s",
+        "5p",
+        "5s",
+        "6p",
+        "7p",
+        "7p",
+        "P",
+        "P",
+        "P"
+      ],
+      "melds": [],
+      "trigger": "3s"
+    }
+  }
+]

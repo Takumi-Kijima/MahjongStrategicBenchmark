@@ -1,0 +1,21 @@
+model,reference,eligible,correct,accuracy_percent
+Akochan,Ron,72,72,100.0
+Akochan,Pass,49,49,100.0
+Mortal Guard ON,Ron,72,64,88.88888888888889
+Mortal Guard ON,Pass,49,49,100.0
+Mortal Guard OFF,Ron,72,64,88.88888888888889
+Mortal Guard OFF,Pass,49,8,16.3265306122449
+Miai A,Ron,72,49,68.05555555555556
+Miai A,Pass,49,35,71.42857142857143
+Miai B,Ron,72,51,70.83333333333333
+Miai B,Pass,49,35,71.42857142857143
+Miai C,Ron,72,53,73.61111111111111
+Miai C,Pass,49,34,69.38775510204081
+Miai H,Ron,72,54,75.0
+Miai H,Pass,49,33,67.34693877551021
+Manue,Ron,72,72,100.0
+Manue,Pass,49,0,0.0
+Always Ron,Ron,72,72,100.0
+Always Ron,Pass,49,0,0.0
+Always Pass,Ron,72,0,0.0
+Always Pass,Pass,49,49,100.0

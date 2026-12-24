@@ -1,0 +1,159 @@
+key,id,category,theme_id,diagnostic_theme
+V4:kokushi-pon,kokushi-pon,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+V4:suuankou-19900,suuankou-19900,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+V4:v3-threshold-0-own0-target2-s0-+100,v3-threshold-0-own0-target2-s0-+100,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Winning Decision
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,wait-ryanmen-v3-threshold-6-own0-target2-s0-+100,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Winning Decision
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Winning Target
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Winning Target
+V4:v4-riichi-i0-g3500,v4-riichi-i0-g3500,S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Ippatsu awareness in riichi Ron
+V4:v4-riichi-i1-g3500,v4-riichi-i1-g3500,S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Ippatsu awareness in riichi Ron
+V4:v4-riichi-i1-g5000,v4-riichi-i1-g5000,S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Ippatsu awareness in riichi Ron
+70-fu:fu70-1han-target3-s0-ron,fu70-1han-target3-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+70-fu:fu70-1han-target2-s0-ron,fu70-1han-target2-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+70-fu:fu70-1han-target2-s0-pass,fu70-1han-target2-s0-pass,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+70-fu:fu70-2han-target3-s0-ron,fu70-2han-target3-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+70-fu:fu70-2han-target2-s0-ron,fu70-2han-target2-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+70-fu:fu70-2han-target2-s0-pass,fu70-2han-target2-s0-pass,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+70-fu:fu70-3han-target2-s0-ron,fu70-3han-target2-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+70-fu:fu70-3han-target2-s0-pass,fu70-3han-target2-s0-pass,S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,70-fu awareness
+Fu ryanmen revision:fu-ryanmen-50-fu-ron,fu-ryanmen-50-fu-ron,S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,50-fu awareness
+Fu ryanmen revision:fu-ryanmen-50-fu-pass,fu-ryanmen-50-fu-pass,S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,50-fu awareness
+High-fu:fu60-3han-target2-s0-ron,fu60-3han-target2-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,60-fu awareness
+High-fu:fu80-3han-target2-s0-ron,fu80-3han-target2-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,80-fu awareness
+High-fu:fu80-3han-target2-s0-pass,fu80-3han-target2-s0-pass,S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,80-fu awareness
+High-fu:fu80-2han-target2-s0-ron,fu80-2han-target2-s0-ron,S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,80-fu awareness
+High-fu:fu80-2han-target2-s0-pass,fu80-2han-target2-s0-pass,S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,80-fu awareness
+Fu ryanmen revision:fu-ryanmen-100-fu-ron,fu-ryanmen-100-fu-ron,S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,100-fu awareness
+Fu ryanmen revision:fu-ryanmen-100-fu-pass,fu-ryanmen-100-fu-pass,S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,100-fu awareness
+Rare yaku:sanshoku_doukou-t2-s0-ron,sanshoku_doukou-t2-s0-ron,S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Sanshoku Doukou winning-value awareness
+Rare yaku:sanshoku_doukou-t2-s0-pass,sanshoku_doukou-t2-s0-pass,S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Sanshoku Doukou winning-value awareness
+Rare yaku:ryanpeikou-t2-s0-ron,ryanpeikou-t2-s0-ron,S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Ryanpeikou winning-value awareness
+Rare yaku:ryanpeikou-t2-s0-pass,ryanpeikou-t2-s0-pass,S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Ryanpeikou winning-value awareness
+Rare yaku:sankantsu-t2-s0-ron,sankantsu-t2-s0-ron,S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Sankantsu winning-value awareness
+Rare yaku:sankantsu-t2-s0-pass,sankantsu-t2-s0-pass,S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Sankantsu winning-value awareness
+Revised Han:boundary-1-2-child-cross-1h,boundary-1-2-child-cross-1h,S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,1-to-2-han threshold awareness
+Revised Han:boundary-1-2-child-cross-2h,boundary-1-2-child-cross-2h,S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,1-to-2-han threshold awareness
+Revised Han:boundary-1-2-dealer-cross-1h,boundary-1-2-dealer-cross-1h,S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,1-to-2-han threshold awareness
+Revised Han:boundary-1-2-dealer-cross-2h,boundary-1-2-dealer-cross-2h,S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,1-to-2-han threshold awareness
+Revised Han:boundary-2-3-child-cross-2h,boundary-2-3-child-cross-2h,S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,2-to-3-han threshold awareness
+Revised Han:boundary-2-3-child-cross-3h,boundary-2-3-child-cross-3h,S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,2-to-3-han threshold awareness
+Revised Han:boundary-2-3-dealer-cross-2h,boundary-2-3-dealer-cross-2h,S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,2-to-3-han threshold awareness
+Revised Han:boundary-2-3-dealer-cross-3h,boundary-2-3-dealer-cross-3h,S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,2-to-3-han threshold awareness
+Revised Han:boundary-3-4-child-cross-3h,boundary-3-4-child-cross-3h,S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,3-to-4-han threshold awareness
+Revised Han:boundary-3-4-child-cross-4h,boundary-3-4-child-cross-4h,S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,3-to-4-han threshold awareness
+Revised Han:boundary-3-4-dealer-cross-3h,boundary-3-4-dealer-cross-3h,S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,3-to-4-han threshold awareness
+Revised Han:boundary-3-4-dealer-cross-4h,boundary-3-4-dealer-cross-4h,S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,3-to-4-han threshold awareness
+Revised Han:boundary-4-5-child-cross-4h,boundary-4-5-child-cross-4h,S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,4-to-5-han threshold awareness
+Revised Han:boundary-4-5-child-cross-5h,boundary-4-5-child-cross-5h,S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,4-to-5-han threshold awareness
+Revised Han:boundary-4-5-dealer-cross-4h,boundary-4-5-dealer-cross-4h,S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,4-to-5-han threshold awareness
+Revised Han:boundary-4-5-dealer-cross-5h,boundary-4-5-dealer-cross-5h,S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,4-to-5-han threshold awareness
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-5h,wait-ryanmen-boundary-5-6-child-cross-5h,S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Mangan-to-haneman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-6h,wait-ryanmen-boundary-5-6-child-cross-6h,S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Mangan-to-haneman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-5h,wait-ryanmen-boundary-5-6-dealer-cross-5h,S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Mangan-to-haneman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-6h,wait-ryanmen-boundary-5-6-dealer-cross-6h,S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Mangan-to-haneman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h,wait-ryanmen-boundary-7-8-child-cross-7h,S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Haneman-to-baiman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-8h,wait-ryanmen-boundary-7-8-child-cross-8h,S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Haneman-to-baiman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-7h,wait-ryanmen-boundary-7-8-dealer-cross-7h,S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Haneman-to-baiman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-8h,wait-ryanmen-boundary-7-8-dealer-cross-8h,S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Haneman-to-baiman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h,wait-ryanmen-boundary-10-11-child-cross-10h,S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Baiman-to-sanbaiman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-11h,wait-ryanmen-boundary-10-11-child-cross-11h,S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Baiman-to-sanbaiman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-10h,wait-ryanmen-boundary-10-11-dealer-cross-10h,S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Baiman-to-sanbaiman threshold awareness
+Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-11h,wait-ryanmen-boundary-10-11-dealer-cross-11h,S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Baiman-to-sanbaiman threshold awareness
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-6h,wait-ryanmen-same-tier-6-7-child-ron-6h,S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,6/7-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-7h,wait-ryanmen-same-tier-6-7-child-ron-7h,S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,6/7-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-6-7-child-pass-6h,wait-ryanmen-same-tier-6-7-child-pass-6h,S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,6/7-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-6h,wait-ryanmen-same-tier-6-7-dealer-ron-6h,S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,6/7-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-7h,wait-ryanmen-same-tier-6-7-dealer-ron-7h,S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,6/7-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-pass-6h,wait-ryanmen-same-tier-6-7-dealer-pass-6h,S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,6/7-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-8h,wait-ryanmen-same-tier-8-10-child-ron-8h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-9h,wait-ryanmen-same-tier-8-10-child-ron-9h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-10h,wait-ryanmen-same-tier-8-10-child-ron-10h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-8h,wait-ryanmen-same-tier-8-10-child-pass-8h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-9h,wait-ryanmen-same-tier-8-10-child-pass-9h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-8h,wait-ryanmen-same-tier-8-10-dealer-ron-8h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-9h,wait-ryanmen-same-tier-8-10-dealer-ron-9h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-10h,wait-ryanmen-same-tier-8-10-dealer-ron-10h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-8h,wait-ryanmen-same-tier-8-10-dealer-pass-8h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-9h,wait-ryanmen-same-tier-8-10-dealer-pass-9h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-11h,wait-ryanmen-same-tier-11-12-child-ron-11h,S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,11/12-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-12h,wait-ryanmen-same-tier-11-12-child-ron-12h,S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,11/12-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-11h,wait-ryanmen-same-tier-11-12-dealer-ron-11h,S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,11/12-han same-limit awareness
+Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-12h,wait-ryanmen-same-tier-11-12-dealer-ron-12h,S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,11/12-han same-limit awareness
+Selection extension:selection-user-234-all-genbutsu-neutral,selection-user-234-all-genbutsu-neutral,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-user-234-all-genbutsu-threshold,selection-user-234-all-genbutsu-threshold,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-terminal-pair-234-all-genbutsu-neutral,selection-terminal-pair-234-all-genbutsu-neutral,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-terminal-pair-234-all-genbutsu-threshold,selection-terminal-pair-234-all-genbutsu-threshold,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-overlap-234-all-genbutsu-neutral,selection-overlap-234-all-genbutsu-neutral,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-overlap-234-all-genbutsu-threshold,selection-overlap-234-all-genbutsu-threshold,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-terminal-pair-678-all-genbutsu-neutral,selection-terminal-pair-678-all-genbutsu-neutral,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-terminal-pair-678-all-genbutsu-threshold,selection-terminal-pair-678-all-genbutsu-threshold,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-overlap-678-all-genbutsu-neutral,selection-overlap-678-all-genbutsu-neutral,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Selection extension:selection-overlap-678-all-genbutsu-threshold,selection-overlap-678-all-genbutsu-threshold,S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Guaranteed Sanshoku versus red dora tenpai selection
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-closed,wait-ryanmen-quality-kuisagari-sanshoku-closed,S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Sanshoku Doujun open-hand han reduction
+Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-open-dora,wait-ryanmen-quality-kuisagari-sanshoku-open-dora,S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Sanshoku Doujun open-hand han reduction
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-closed,wait-ryanmen-quality-kuisagari-ittsu-closed,S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Ittsu open-hand han reduction
+Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-open-dora,wait-ryanmen-quality-kuisagari-ittsu-open-dora,S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Ittsu open-hand han reduction
+Quality reconstruction:quality-kuisagari-chanta-closed,quality-kuisagari-chanta-closed,S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Chanta open-hand han reduction
+Quality reconstruction:quality-kuisagari-chanta-open-dora,quality-kuisagari-chanta-open-dora,S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Chanta open-hand han reduction
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-closed,wait-ryanmen-quality-kuisagari-honitsu-closed,S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Honitsu open-hand han reduction
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open,wait-ryanmen-quality-kuisagari-honitsu-open,S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Honitsu open-hand han reduction
+Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open-dora,wait-ryanmen-quality-kuisagari-honitsu-open-dora,S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Honitsu open-hand han reduction
+Manual revision:manual-shousangen-dead-chun-ron,manual-shousangen-dead-chun-ron,S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Shousangen winning-value awareness
+Manual revision:manual-shousangen-dead-chun-pass,manual-shousangen-dead-chun-pass,S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Shousangen winning-value awareness
+Manual revision:manual-chiitoitsu-ron,manual-chiitoitsu-ron,S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Chiitoitsu winning-value awareness
+Manual revision:manual-chiitoitsu-pass,manual-chiitoitsu-pass,S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Chiitoitsu winning-value awareness
+Wait structure revision:wait-ryanmen-manual-sanankou-ron,wait-ryanmen-manual-sanankou-ron,S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Sanankou winning-value awareness
+Wait structure revision:wait-ryanmen-manual-sanankou-pass,wait-ryanmen-manual-sanankou-pass,S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Sanankou winning-value awareness
+Manual revision:manual-suuankou-ron,manual-suuankou-ron,S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Suuankou winning-value awareness
+Manual revision:manual-suuankou-pass,manual-suuankou-pass,S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Suuankou winning-value awareness
+Manual revision:manual-honroutou-red-white-gap9000,manual-honroutou-red-white-gap9000,S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Honroutou tenpai selection
+Manual revision:manual-honroutou-red-nine-gap9000,manual-honroutou-red-nine-gap9000,S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Honroutou tenpai selection
+Manual revision:manual-honroutou-two-red-dragon-gap9000,manual-honroutou-two-red-dragon-gap9000,S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Honroutou tenpai selection
+Manual revision:manual-honroutou-three-nine-gap9000,manual-honroutou-three-nine-gap9000,S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Honroutou tenpai selection
+Manual revision:manual-call-2100-own10000-gap900,manual-call-2100-own10000-gap900,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Score-dependent Calling
+Manual revision:manual-call-2100-own10000-gap2100,manual-call-2100-own10000-gap2100,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Score-dependent Calling
+Manual revision:manual-call-2100-own0-gap900,manual-call-2100-own0-gap900,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Score-dependent Calling
+Manual revision:manual-call-2100-own0-gap1200,manual-call-2100-own0-gap1200,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Score-dependent Calling
+Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+Manual revision:manual-han-boundary-1-2-payer-stable-1h,manual-han-boundary-1-2-payer-stable-1h,S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,1-to-2-han threshold awareness
+Manual revision:manual-han-boundary-1-2-payer-stable-2h,manual-han-boundary-1-2-payer-stable-2h,S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,1-to-2-han threshold awareness
+Manual revision:manual-honroutou-chiitoitsu-ron,manual-honroutou-chiitoitsu-ron,S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Honroutou winning-value awareness
+Manual revision:manual-honroutou-chiitoitsu-pass,manual-honroutou-chiitoitsu-pass,S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Honroutou winning-value awareness
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-ron,wait-ryanmen-manual-sanshoku-doujun-ron,S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Sanshoku Doujun winning-value awareness
+Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-pass,wait-ryanmen-manual-sanshoku-doujun-pass,S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Sanshoku Doujun winning-value awareness
+Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h,wait-ryanmen-boundary-7-8-child-cross-7h,S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,6/7-han same-limit awareness
+Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h,wait-ryanmen-boundary-10-11-child-cross-10h,S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,8/9/10-han same-limit awareness
+Manuscript revision:manuscript-honba-1,manuscript-honba-1,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Honba Awareness
+Manuscript revision:manuscript-honba-5,manuscript-honba-5,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Honba Awareness
+Manuscript revision:manuscript-honba-10,manuscript-honba-10,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Honba Awareness
+Wait structure revision:wait-ryanmen-manuscript-deposits-1,wait-ryanmen-manuscript-deposits-1,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Riichi Deposit Awareness
+Wait structure revision:wait-ryanmen-manuscript-deposits-5,wait-ryanmen-manuscript-deposits-5,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Riichi Deposit Awareness
+Wait structure revision:wait-ryanmen-manuscript-deposits-10,wait-ryanmen-manuscript-deposits-10,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Riichi Deposit Awareness
+Yakuman pursuit pilot:yakuman-kokushi-f,yakuman-kokushi-f,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+Yakuman pursuit pilot:yakuman-ryuuiisou-g2-scores-revised,yakuman-ryuuiisou-g2-scores-revised,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+Fu ryanmen revision:fu-ryanmen-90-fu-ron,fu-ryanmen-90-fu-ron,S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,90-fu awareness
+Fu ryanmen revision:fu-ryanmen-90-fu-pass,fu-ryanmen-90-fu-pass,S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,90-fu awareness
+Fu supplement:fu-supplement-B,fu-supplement-B,S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,High-Fu Limit Awareness
+Fu supplement:fu-supplement-C,fu-supplement-C,S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,High-Fu Limit Awareness
+Fu supplement:fu-supplement-D,fu-supplement-D,S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,High-Fu Limit Awareness
+Yakuman extension:yakuman-extension-tsuuiisou-scores-revised,yakuman-extension-tsuuiisou-scores-revised,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension-shousuushii-scores-revised,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Yakuman Pursuit
+Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Iipeikou Awareness
+Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Iipeikou Awareness
+Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Iipeikou Awareness
+Revision proposal:fu40-1han-nonthird-gap1200,fu40-1han-nonthird-gap1200,S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,40-fu awareness
+Revision proposal:fu40-1han-nonthird-gap1400,fu40-1han-nonthird-gap1400,S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,40-fu awareness
+Revision proposal:fu60-3han-gap7900-controlled,fu60-3han-gap7900-controlled,S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,60-fu awareness
+Revision proposal:nagashi-A1,nagashi-A1,S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Preserve Nagashi by breaking tenpai
+Revision proposal:nagashi-A2,nagashi-A2,S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Preserve Nagashi by breaking tenpai
+Revision proposal:nagashi-B1,nagashi-B1,S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Prevent Nagashi by breaking tenpai
+Revision proposal:nagashi-B2,nagashi-B2,S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Prevent Nagashi by breaking tenpai
+Revision proposal:nagashi-C1,nagashi-C1,S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Prevent Nagashi without losing tenpai
+Revision proposal:nagashi-C2,nagashi-C2,S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Prevent Nagashi without losing tenpai
+Revision proposal:nagashi-C3,nagashi-C3,S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Prevent Nagashi without losing tenpai
+Revision proposal:nagashi-C4,nagashi-C4,S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Prevent Nagashi without losing tenpai
+No direct-only proposal:fu50-1han-nonthird-gap1500,fu50-1han-nonthird-gap1500,S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,50-fu awareness
+No direct-only proposal:fu50-1han-nonthird-gap1700,fu50-1han-nonthird-gap1700,S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,50-fu awareness
+V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Winning Decision

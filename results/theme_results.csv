@@ -1,0 +1,353 @@
+category,theme_id,model,eligible,correct,case_accuracy,exact_correct,mean_reference_probability,case_accuracy_percent,mean_reference_probability_percent
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Akochan,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Akochan,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Akochan,4,4,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Akochan,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Akochan,2,2,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Akochan,2,2,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Akochan,2,2,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Akochan,4,4,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Akochan,2,2,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Akochan,8,8,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Akochan,4,4,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Akochan,2,2,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Akochan,6,6,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Akochan,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Akochan,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Akochan,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Akochan,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Akochan,7,7,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Akochan,11,11,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Akochan,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Akochan,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Akochan,3,3,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Akochan,4,4,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Akochan,10,10,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Akochan,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Akochan,4,4,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Akochan,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Akochan,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Akochan,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Akochan,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Akochan,4,1,0.25,0,,25.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Akochan,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Akochan,9,7,0.7777777777777778,0,,77.77777777777779,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Mortal Guard ON,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Mortal Guard ON,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Mortal Guard ON,4,4,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Mortal Guard ON,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Mortal Guard ON,2,2,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Mortal Guard ON,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Mortal Guard ON,4,3,0.75,0,,75.0,
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Mortal Guard ON,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Mortal Guard ON,8,6,0.75,0,,75.0,
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Mortal Guard ON,4,3,0.75,0,,75.0,
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Mortal Guard ON,2,1,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Mortal Guard ON,6,6,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Mortal Guard ON,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Mortal Guard ON,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Mortal Guard ON,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Mortal Guard ON,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Mortal Guard ON,7,7,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Mortal Guard ON,11,11,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Mortal Guard ON,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Mortal Guard ON,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Mortal Guard ON,3,3,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Mortal Guard ON,4,4,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Mortal Guard ON,10,10,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Mortal Guard ON,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Mortal Guard ON,4,4,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Mortal Guard ON,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Mortal Guard ON,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Mortal Guard ON,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Mortal Guard ON,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Mortal Guard ON,4,1,0.25,0,,25.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Mortal Guard ON,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Mortal Guard ON,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Mortal Guard ON,9,8,0.8888888888888888,0,,88.88888888888889,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Mortal Guard OFF,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Mortal Guard OFF,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Mortal Guard OFF,4,4,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Mortal Guard OFF,3,1,0.3333333333333333,0,,33.33333333333333,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Mortal Guard OFF,8,4,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Mortal Guard OFF,6,3,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Mortal Guard OFF,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Mortal Guard OFF,7,4,0.5714285714285714,0,,57.14285714285714,
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Mortal Guard OFF,11,6,0.5454545454545454,0,,54.54545454545454,
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Mortal Guard OFF,3,2,0.6666666666666666,0,,66.66666666666666,
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Mortal Guard OFF,4,2,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Mortal Guard OFF,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Mortal Guard OFF,10,10,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Mortal Guard OFF,3,2,0.6666666666666666,0,,66.66666666666666,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Mortal Guard OFF,4,4,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Mortal Guard OFF,3,1,0.3333333333333333,0,,33.33333333333333,
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Mortal Guard OFF,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Mortal Guard OFF,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Mortal Guard OFF,4,1,0.25,0,,25.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Mortal Guard OFF,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Mortal Guard OFF,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Mortal Guard OFF,9,8,0.8888888888888888,0,,88.88888888888889,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Miai A,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Miai A,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Miai A,4,4,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Miai A,3,3,1.0,1,0.999999,100.0,99.9999
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Miai A,2,1,0.5,0,0.5000001850125,50.0,50.00001850125
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Miai A,2,1,0.5,0,0.5000006555850001,50.0,50.000065558500005
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Miai A,2,1,0.5,0,0.4999983792,50.0,49.999837920000004
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Miai A,4,2,0.5,0,0.49999726864655003,50.0,49.999726864655
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Miai A,2,2,1.0,1,0.997224,100.0,99.7224
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Miai A,8,6,0.75,0,0.7488219593750001,75.0,74.8821959375
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Miai A,4,2,0.5,0,0.50119013,50.0,50.119013
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Miai A,2,1,0.5,0,0.500000070757,50.0,50.000007075700005
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Miai A,6,6,1.0,1,0.9999971666666667,100.0,99.99971666666667
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Miai A,4,2,0.5,0,0.6846005,50.0,68.46005
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Miai A,4,4,1.0,1,0.9999904999999999,100.0,99.99904999999998
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Miai A,4,4,1.0,1,0.99997175,100.0,99.997175
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Miai A,4,3,0.75,0,0.7498608720000001,75.0,74.9860872
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Miai A,7,4,0.5714285714285714,0,0.6083834842990156,57.14285714285714,60.83834842990156
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Miai A,11,6,0.5454545454545454,0,0.5139506493188747,54.54545454545454,51.39506493188747
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Miai A,4,2,0.5,0,0.49998825000476577,50.0,49.99882500047658
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Miai A,4,2,0.5,0,0.5000016625257773,50.0,50.00016625257773
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Miai A,3,2,0.6666666666666666,0,0.6666736723333333,66.66666666666666,66.66736723333332
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Miai A,4,3,0.75,0,0.7331376672250001,75.0,73.3137667225
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Miai A,2,1,0.5,0,0.49977305005300005,50.0,49.9773050053
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Miai A,2,1,0.5,0,0.6973275,50.0,69.73275
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Miai A,10,5,0.5,0,0.4926731196906961,50.0,49.26731196906961
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Miai A,3,3,1.0,1,0.998672,100.0,99.8672
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Miai A,4,2,0.5,0,0.504395375,50.0,50.4395375
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Miai A,2,1,0.5,0,0.50005116,50.0,50.00511600000001
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Miai A,3,3,1.0,1,0.9395416666666666,100.0,93.95416666666667
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Miai A,3,3,1.0,1,1.0,100.0,100.0
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Miai A,2,0,0.0,0,5.6118305e-07,0.0,5.611830500000001e-05
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Miai A,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Miai A,2,1,0.5,0,0.500001486855,50.0,50.0001486855
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Miai A,4,2,0.5,0,0.54957577999475,50.0,54.957577999475006
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Miai A,2,2,1.0,1,0.74958,100.0,74.958
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Miai A,2,1,0.5,0,0.500003207355,50.0,50.000320735500004
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Miai A,2,1,0.5,0,0.49999989608,50.0,49.999989608
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Miai A,2,0,0.0,0,0.0008958752524999999,0.0,0.08958752525
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Miai A,2,1,0.5,0,0.5000001855305,50.0,50.00001855305
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Miai A,2,1,0.5,0,0.50000000198131,50.0,50.000000198131
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Miai A,2,1,0.5,0,0.50000461595,50.0,50.000461595000004
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Miai A,2,2,1.0,1,0.9997905,100.0,99.97905
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Miai A,9,4,0.4444444444444444,0,0.5163958233100003,44.44444444444444,51.639582331000035
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Miai B,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Miai B,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Miai B,4,4,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Miai B,3,3,1.0,1,0.9999936666666667,100.0,99.99936666666667
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Miai B,2,1,0.5,0,0.5000004220165,50.0,50.00004220165
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Miai B,2,1,0.5,0,0.500000504305,50.0,50.000050430499996
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Miai B,2,1,0.5,0,0.50000305505,50.0,50.000305505
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Miai B,4,2,0.5,0,0.49999788247974997,50.0,49.999788247975
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Miai B,2,2,1.0,1,0.9997395,100.0,99.97395
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Miai B,8,6,0.75,0,0.7070020727325,75.0,70.70020727325
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Miai B,4,2,0.5,0,0.5002517381275,50.0,50.02517381275
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Miai B,2,1,0.5,0,0.50000001154335,50.0,50.000001154335
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Miai B,6,6,1.0,1,0.999993,100.0,99.9993
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Miai B,4,4,1.0,1,0.9781354999999999,100.0,97.81354999999999
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Miai B,4,4,1.0,1,0.999972,100.0,99.99719999999999
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Miai B,4,4,1.0,1,0.99994925,100.0,99.994925
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Miai B,4,3,0.75,0,0.749967681375,75.0,74.9967681375
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Miai B,7,4,0.5714285714285714,0,0.5146203115762057,57.14285714285714,51.46203115762057
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Miai B,11,6,0.5454545454545454,0,0.5248819425638771,54.54545454545454,52.48819425638771
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Miai B,4,2,0.5,0,0.49996125000206904,50.0,49.9961250002069
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Miai B,4,2,0.5,0,0.50000076017336,50.0,50.000076017336006
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Miai B,3,2,0.6666666666666666,0,0.6666669370076667,66.66666666666666,66.66669370076667
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Miai B,4,3,0.75,0,0.72463415852,75.0,72.463415852
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Miai B,2,1,0.5,0,0.4999475650665,50.0,49.99475650665
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Miai B,2,2,1.0,1,0.845843,100.0,84.5843
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Miai B,10,5,0.5,0,0.4925134864909606,50.0,49.25134864909606
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Miai B,3,3,1.0,1,0.999441,100.0,99.9441
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Miai B,4,2,0.5,0,0.4998197085,50.0,49.98197085
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Miai B,2,1,0.5,0,0.50000163554,50.0,50.000163554
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Miai B,3,3,1.0,1,0.9855616666666668,100.0,98.55616666666668
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Miai B,3,3,1.0,1,1.0,100.0,100.0
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Miai B,2,0,0.0,0,5.840555e-07,0.0,5.840555e-05
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Miai B,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Miai B,2,1,0.5,0,0.50000465291,50.0,50.000465291
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Miai B,4,2,0.5,0,0.5028250111015,50.0,50.28250111015
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Miai B,2,1,0.5,0,0.70709,50.0,70.709
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Miai B,2,1,0.5,0,0.5000206582,50.0,50.00206582
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Miai B,2,1,0.5,0,0.50000020399,50.0,50.000020399
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Miai B,2,0,0.0,0,0.0009374786272,0.0,0.09374786272
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Miai B,2,1,0.5,0,0.500000019488,50.0,50.0000019488
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Miai B,2,1,0.5,0,0.50000000093073,50.0,50.000000093073005
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Miai B,2,1,0.5,0,0.50000112061,50.0,50.000112061
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Miai B,2,2,1.0,1,0.9866775,100.0,98.66775
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Miai B,9,4,0.4444444444444444,0,0.5118980669995111,44.44444444444444,51.18980669995111
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Miai C,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Miai C,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Miai C,4,4,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Miai C,3,3,1.0,1,0.9999996666666666,100.0,99.99996666666667
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Miai C,2,1,0.5,0,0.50482052,50.0,50.482051999999996
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Miai C,2,1,0.5,0,0.500000924515,50.0,50.0000924515
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Miai C,2,1,0.5,0,0.5000022444300001,50.0,50.00022444300001
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Miai C,4,2,0.5,0,0.499998216339,50.0,49.9998216339
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Miai C,2,2,1.0,1,0.9375709999999999,100.0,93.7571
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Miai C,8,6,0.75,0,0.7492622094375,75.0,74.92622094375
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Miai C,4,2,0.5,0,0.5000637135,50.0,50.00637135
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Miai C,2,1,0.5,0,0.5000000070661,50.0,50.00000070661
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Miai C,6,6,1.0,1,0.9999843333333334,100.0,99.99843333333334
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Miai C,4,4,1.0,1,0.9994382500000001,100.0,99.943825
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Miai C,4,4,1.0,1,0.999935,100.0,99.9935
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Miai C,4,4,1.0,1,0.99995425,100.0,99.99542500000001
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Miai C,4,3,0.75,0,0.78234225,75.0,78.234225
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Miai C,7,4,0.5714285714285714,0,0.5404980821450749,57.14285714285714,54.049808214507486
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Miai C,11,7,0.6363636363636364,0,0.6080904201881789,63.63636363636363,60.80904201881789
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Miai C,4,2,0.5,0,0.49998775000055706,50.0,49.99877500005571
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Miai C,4,2,0.5,0,0.5000000000595651,50.0,50.000000005956515
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Miai C,3,2,0.6666666666666666,0,0.6666667793983333,66.66666666666666,66.66667793983333
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Miai C,4,2,0.5,0,0.5000255585014695,50.0,50.00255585014695
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Miai C,2,1,0.5,0,0.499848059041,50.0,49.9848059041
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Miai C,2,2,1.0,1,0.995647,100.0,99.56469999999999
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Miai C,10,5,0.5,0,0.4954329163158017,50.0,49.543291631580175
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Miai C,3,3,1.0,1,0.9997366666666666,100.0,99.97366666666666
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Miai C,4,2,0.5,0,0.499755155075,50.0,49.9755155075
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Miai C,2,1,0.5,0,0.5000004217215,50.0,50.00004217215
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Miai C,3,3,1.0,1,0.9954793333333334,100.0,99.54793333333333
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Miai C,3,3,1.0,1,1.0,100.0,100.0
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Miai C,2,0,0.0,0,2.50476e-07,0.0,2.50476e-05
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Miai C,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Miai C,2,1,0.5,0,0.50000769005,50.0,50.000769005
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Miai C,4,2,0.5,0,0.4954611471962,50.0,49.54611471962
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Miai C,2,2,1.0,1,0.7567545,100.0,75.67545
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Miai C,2,1,0.5,0,0.5001708635,50.0,50.01708634999999
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Miai C,2,1,0.5,0,0.499999783775,50.0,49.9999783775
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Miai C,2,0,0.0,0,0.00011782506589999999,0.0,0.01178250659
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Miai C,2,1,0.5,0,0.5000000041955,50.0,50.00000041954999
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Miai C,2,1,0.5,0,0.50000000062195,50.0,50.00000006219501
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Miai C,2,1,0.5,0,0.500001142985,50.0,50.000114298499994
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Miai C,2,2,1.0,1,0.9981305,100.0,99.81305
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Miai C,9,4,0.4444444444444444,0,0.46988275849097083,44.44444444444444,46.988275849097086
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Miai H,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Miai H,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Miai H,4,4,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Miai H,3,3,1.0,1,1.0,100.0,100.0
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Miai H,2,1,0.5,0,0.50785985,50.0,50.785985
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Miai H,2,1,0.5,0,0.50000182366,50.0,50.000182366000004
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Miai H,2,1,0.5,0,0.50000564115,50.0,50.000564115
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Miai H,4,2,0.5,0,0.499996281585275,50.0,49.9996281585275
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Miai H,2,2,1.0,1,0.989351,100.0,98.93509999999999
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Miai H,8,6,0.75,0,0.7493844577875001,75.0,74.93844577875001
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Miai H,4,2,0.5,0,0.5000251024250001,50.0,50.00251024250001
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Miai H,2,1,0.5,0,0.5000000066834,50.0,50.00000066833999
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Miai H,6,6,1.0,1,0.9999901666666666,100.0,99.99901666666666
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Miai H,4,4,1.0,1,0.99746725,100.0,99.746725
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Miai H,4,4,1.0,1,0.9999045,100.0,99.99045
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Miai H,4,4,1.0,1,0.999118,100.0,99.9118
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Miai H,4,3,0.75,0,0.714083,75.0,71.4083
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Miai H,7,4,0.5714285714285714,0,0.5450229362648142,57.14285714285714,54.502293626481425
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Miai H,11,7,0.6363636363636364,0,0.5996968613909405,63.63636363636363,59.969686139094044
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Miai H,4,2,0.5,0,0.4999345000002098,50.0,49.99345000002098
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Miai H,4,2,0.5,0,0.500000000116916,50.0,50.000000011691604
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Miai H,3,2,0.6666666666666666,0,0.666666711819,66.66666666666666,66.6666711819
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Miai H,4,2,0.5,0,0.5000072700252144,50.0,50.00072700252144
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Miai H,2,1,0.5,0,0.49999726791300003,50.0,49.999726791300006
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Miai H,2,2,1.0,1,0.9937225000000001,100.0,99.37225000000001
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Miai H,10,5,0.5,0,0.4915336391673392,50.0,49.15336391673392
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Miai H,3,3,1.0,1,0.9997326666666667,100.0,99.97326666666667
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Miai H,4,2,0.5,0,0.4999560008625,50.0,49.99560008625
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Miai H,2,1,0.5,0,0.5000002687165,50.0,50.00002687165001
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Miai H,3,3,1.0,1,0.9977756666666666,100.0,99.77756666666666
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Miai H,3,3,1.0,1,1.0,100.0,100.0
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Miai H,2,0,0.0,0,1.1576565e-06,0.0,0.00011576564999999999
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Miai H,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Miai H,2,1,0.5,0,0.500001666625,50.0,50.0001666625
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Miai H,4,2,0.5,0,0.4970930441061125,50.0,49.709304410611246
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Miai H,2,2,1.0,1,0.803466,100.0,80.3466
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Miai H,2,1,0.5,0,0.5000576855,50.0,50.00576855
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Miai H,2,1,0.5,0,0.50000009961,50.0,50.000009961
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Miai H,2,0,0.0,0,0.0027620890745,0.0,0.27620890745
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Miai H,2,1,0.5,0,0.500000004721055,50.0,50.0000004721055
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Miai H,2,1,0.5,0,0.500000000347597,50.0,50.000000034759694
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Miai H,2,1,0.5,0,0.50000089173,50.0,50.00008917299999
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Miai H,2,2,1.0,1,0.9996855,100.0,99.96855
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Miai H,9,4,0.4444444444444444,0,0.4519752593343526,44.44444444444444,45.19752593343526
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,Manue,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,Manue,3,3,1.0,1,,100.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Score-dependent Calling,Manue,4,1,0.25,0,,25.0,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,Manue,3,1,0.3333333333333333,0,,33.33333333333333,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,Manue,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,Manue,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,Manue,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,Manue,4,2,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,Manue,2,1,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,Manue,8,5,0.625,0,,62.5,
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,Manue,4,2,0.5,0,,50.0,
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,Manue,2,1,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,Manue,6,3,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,Manue,4,4,1.0,1,,100.0,
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,Manue,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,Manue,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,Manue,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,Manue,7,4,0.5714285714285714,0,,57.14285714285714,
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,Manue,11,6,0.5454545454545454,0,,54.54545454545454,
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,Manue,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,Manue,4,2,0.5,0,,50.0,
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,Manue,3,1,0.3333333333333333,0,,33.33333333333333,
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,Manue,4,2,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,Manue,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,Manue,10,0,0.0,0,,0.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,Manue,3,2,0.6666666666666666,0,,66.66666666666666,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,Manue,4,0,0.0,0,,0.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,Manue,3,1,0.3333333333333333,0,,33.33333333333333,
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,Manue,3,3,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,Manue,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,Manue,4,2,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,Manue,2,2,1.0,1,,100.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Manue,2,1,0.5,0,,50.0,
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Manue,9,1,0.1111111111111111,0,,11.11111111111111,
