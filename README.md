@@ -6,7 +6,7 @@ The benchmark focuses on the final round, when hand value, score differences, an
 
 ## Explore the benchmark
 
-**[Download the interactive replay viewer](viewer.html)** (use the download button on the GitHub file page, then open the HTML file in your browser). No installation or network connection is required.
+**[Open the interactive replay viewer](https://takumi-kijima.github.io/MahjongStrategicBenchmark/viewer.html)** · [Download the offline HTML](viewer.html) (use the download button on the GitHub file page). No installation is required.
 
 The viewer includes all 161 scenarios, complete public discard and call histories, reference actions and their rationale, agent decisions, Miai's action probabilities, and relevant conditional score settlements. Filter by category, theme, or agent; select a scenario to step through its replay.
 
@@ -46,7 +46,7 @@ For example, all four Miai configurations pass a 1,300-point win when trailing t
 
 Run `python3 verify.py` to check dataset membership and recompute the reported metrics from the saved responses. Optionally run `node verify_viewer.js` (Node.js 18+) to check rendering across all 161 scenarios. These checks verify the release and saved results; they do not rerun the agents.
 
-Evaluation uses Tenhou-style East–South rules with red fives and RiichiEnv 0.4.11. Agent versions: Akochan `53188a0`, Mortal-S42 v4, Mikiri 2612 (`05481ce`), and mjai-manue 0.0.2. Miai A/B/C use the standard 2612 checkpoint with placement bonuses (45, 0, −15, −30), (45, 15, −15, −45), and (30, 15, 0, −45), respectively; H uses the H checkpoint and C’s bonuses. All configurations include a raw-score adjustment.
+Evaluation uses Tenhou-style East–South rules with red fives and RiichiEnv 0.4.11. Agent versions: Akochan `53188a0`, Mortal-S42 v4, Mikiri 2612 (`05481ce`), and mjai-manue 0.0.2. Miai A/B/C use the standard 2612 checkpoint with placement bonuses (45, 0, −15, −30), (45, 15, −15, −45), and (30, 15, 0, −45), respectively; H uses the H checkpoint and C’s bonuses. All four Miai configurations include a raw-score adjustment.
 
 ## Credits
 
