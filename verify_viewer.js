@@ -8,10 +8,10 @@ function fake(id){return {id,value:'',disabled:false,_html:'',set innerHTML(v){t
 global.document={getElementById:id=>nodes[id]??(nodes[id]=fake(id))};
 global.window={scrollTo(){},scrollY:0};
 function verify(){
-    assert.equal(DATA.cases.length,161);
-    assert.equal(DATA.cases.filter(c=>c.group==='Core').length,156);
+    assert.equal(DATA.cases.length,152);
+    assert.equal(DATA.cases.filter(c=>c.group==='Core').length,147);
     assert.equal(DATA.cases.filter(c=>c.group==='Control').length,5);
-    assert.equal(DATA.theme_definitions.length,44);
+    assert.equal(DATA.theme_definitions.length,43);
     assert.equal(DATA.pair_results.length,80);
     assert(!el('reviewGroups').innerHTML.includes('Archive'));
     for(const c of DATA.cases) {
@@ -26,6 +26,6 @@ function verify(){
         step=c.events.length-1;drawStep();
         assert.equal(reveal,false);
     }
-    console.log('All 161 scenario boards, replay steps, and official result panels rendered.');
+    console.log('All 152 scenario boards, replay steps, and official result panels rendered.');
 }
 (async()=>{const instrumented=script.replace('initReview();','initReview();\n('+verify.toString()+')();').replace('document.getElementById("themeMetrics").textContent="Viewer load failed: "+e.message;','throw e;'); await eval(instrumented);})().catch(error=>{console.error(error);process.exitCode=1;});

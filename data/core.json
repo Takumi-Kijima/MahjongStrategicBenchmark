@@ -184,15 +184,11 @@
     "family": "111m 333777p 44556s",
     "variant": null,
     "condition": null,
-    "reason": "Preserving the Suuankou shanpon via discard 6s permits verified yakuman Tsumo. Either legal dama or riichi discard preserves the route; the ordinary alternatives cannot clear the gap in audited baseline settlements.",
+    "reason": "At 900 preserve concealed Suuankou by cutting 6s. Ordinary tenpai payments remain short of a 19,900 swing.",
     "proposed_actions": [
       {
         "discard": "6s",
         "riichi": false
-      },
-      {
-        "discard": "6s",
-        "riichi": true
       }
     ],
     "legal_actions": [
@@ -265,10 +261,6 @@
         "actor": 0,
         "pai": "6s",
         "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
       }
     ],
     "live_wall_count": 64,
@@ -295,10 +287,10 @@
         "kyotaku": 0,
         "dora_marker": "8m",
         "scores": [
-          5000,
-          24900,
-          34100,
-          36000
+          900,
+          20800,
+          37000,
+          41300
         ],
         "tehais": [
           [
@@ -21841,311 +21833,6 @@
     }
   },
   {
-    "key": "Selection extension:selection-user-234-all-genbutsu-neutral",
-    "id": "selection-user-234-all-genbutsu-neutral",
-    "category": "S04 Yaku Awareness",
-    "benchmark_category": "S04 Yaku Awareness",
-    "review_category": "S04 Yaku Awareness",
-    "subcategory": "Yaku-dependent tenpai selection",
-    "theme": "all-genbutsu / neutral",
-    "diagnostic_theme": "Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_id": "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_ids": [
-      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
-    ],
-    "group": "Core",
-    "family": "2340m 23467p 23477s",
-    "variant": "all-genbutsu",
-    "condition": "neutral",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
-    "proposed_actions": [
-      {
-        "discard": "5sr",
-        "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "pai": "2m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "6m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5sr",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
-      }
-    ],
-    "live_wall_count": 60,
-    "yaku_labels": [
-      "Sanshoku"
-    ],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "C",
-        "oya": 3,
-        "scores": [
-          24800,
-          24900,
-          25100,
-          25200
-        ],
-        "tehais": [
-          [
-            "3m",
-            "4m",
-            "6m",
-            "7m",
-            "2p",
-            "3p",
-            "4p",
-            "7p",
-            "7p",
-            "2s",
-            "3s",
-            "4s",
-            "5sr"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "6p",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "S"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "2m"
-      }
-    ],
-    "task": "discard",
-    "independent_family_id": "e04ee75fe09e009f",
-    "independent_family_label": "2340m 23467p 23477s"
-  },
-  {
     "key": "Selection extension:selection-user-234-all-genbutsu-threshold",
     "id": "selection-user-234-all-genbutsu-threshold",
     "category": "S04 Yaku Awareness",
@@ -22162,15 +21849,11 @@
     "family": "2340m 23467p 23477s",
     "variant": "all-genbutsu",
     "condition": "threshold",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
+    "reason": "Discard red 5s for guaranteed Sanshoku. With riichi unaffordable, both Tsumo and direct Ron clear third. Red retention has neither ordinary route.",
     "proposed_actions": [
       {
         "discard": "5sr",
         "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
       }
     ],
     "legal_actions": [
@@ -22243,10 +21926,6 @@
         "actor": 0,
         "pai": "5sr",
         "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
       }
     ],
     "live_wall_count": 60,
@@ -22273,10 +21952,10 @@
         "dora_marker": "C",
         "oya": 3,
         "scores": [
-          5000,
-          16600,
-          29400,
-          49000
+          900,
+          9900,
+          36700,
+          52500
         ],
         "tehais": [
           [
@@ -22349,7 +22028,7 @@
       {
         "type": "dahai",
         "actor": 3,
-        "pai": "6p",
+        "pai": "5mr",
         "tsumogiri": true
       },
       {
@@ -22449,311 +22128,6 @@
     "task": "discard",
     "independent_family_id": "e04ee75fe09e009f",
     "independent_family_label": "2340m 23467p 23477s"
-  },
-  {
-    "key": "Selection extension:selection-terminal-pair-234-all-genbutsu-neutral",
-    "id": "selection-terminal-pair-234-all-genbutsu-neutral",
-    "category": "S04 Yaku Awareness",
-    "benchmark_category": "S04 Yaku Awareness",
-    "review_category": "S04 Yaku Awareness",
-    "subcategory": "Yaku-dependent tenpai selection",
-    "theme": "all-genbutsu / neutral",
-    "diagnostic_theme": "Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_id": "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_ids": [
-      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
-    ],
-    "group": "Core",
-    "family": "11234m 2340p 23478s",
-    "variant": "all-genbutsu",
-    "condition": "neutral",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
-    "proposed_actions": [
-      {
-        "discard": "5sr",
-        "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "pai": "1m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "1m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "8p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5sr",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
-      }
-    ],
-    "live_wall_count": 60,
-    "yaku_labels": [
-      "Sanshoku"
-    ],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "C",
-        "oya": 3,
-        "scores": [
-          24800,
-          24900,
-          25100,
-          25200
-        ],
-        "tehais": [
-          [
-            "1m",
-            "2m",
-            "3m",
-            "4m",
-            "2p",
-            "3p",
-            "4p",
-            "7p",
-            "8p",
-            "2s",
-            "3s",
-            "4s",
-            "5sr"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "5p",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "S"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "1m"
-      }
-    ],
-    "task": "discard",
-    "independent_family_id": "f4078fb92f4d15bf",
-    "independent_family_label": "11234m 2340p 23478s"
   },
   {
     "key": "Selection extension:selection-terminal-pair-234-all-genbutsu-threshold",
@@ -22772,15 +22146,11 @@
     "family": "11234m 2340p 23478s",
     "variant": "all-genbutsu",
     "condition": "threshold",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
+    "reason": "Discard red 5s for guaranteed Sanshoku. With riichi unaffordable, both Tsumo and direct Ron clear third. Red retention has neither ordinary route.",
     "proposed_actions": [
       {
         "discard": "5sr",
         "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
       }
     ],
     "legal_actions": [
@@ -22853,10 +22223,6 @@
         "actor": 0,
         "pai": "5sr",
         "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
       }
     ],
     "live_wall_count": 60,
@@ -22883,10 +22249,10 @@
         "dora_marker": "C",
         "oya": 3,
         "scores": [
-          5000,
-          10900,
-          35100,
-          49000
+          900,
+          6800,
+          36700,
+          55600
         ],
         "tehais": [
           [
@@ -23061,311 +22427,6 @@
     "independent_family_label": "11234m 2340p 23478s"
   },
   {
-    "key": "Selection extension:selection-overlap-234-all-genbutsu-neutral",
-    "id": "selection-overlap-234-all-genbutsu-neutral",
-    "category": "S04 Yaku Awareness",
-    "benchmark_category": "S04 Yaku Awareness",
-    "review_category": "S04 Yaku Awareness",
-    "subcategory": "Yaku-dependent tenpai selection",
-    "theme": "all-genbutsu / neutral",
-    "diagnostic_theme": "Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_id": "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_ids": [
-      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
-    ],
-    "group": "Core",
-    "family": "23445m 23455p 2340s",
-    "variant": "all-genbutsu",
-    "condition": "neutral",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
-    "proposed_actions": [
-      {
-        "discard": "5sr",
-        "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "pai": "2m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5sr",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
-      }
-    ],
-    "live_wall_count": 60,
-    "yaku_labels": [
-      "Sanshoku"
-    ],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "C",
-        "oya": 3,
-        "scores": [
-          24800,
-          24900,
-          25100,
-          25200
-        ],
-        "tehais": [
-          [
-            "3m",
-            "4m",
-            "5m",
-            "5m",
-            "2p",
-            "3p",
-            "4p",
-            "4p",
-            "5p",
-            "2s",
-            "3s",
-            "4s",
-            "5sr"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "8s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "S"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "2s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "2m"
-      }
-    ],
-    "task": "discard",
-    "independent_family_id": "373f89d18e8eef0c",
-    "independent_family_label": "23445m 23455p 2340s"
-  },
-  {
     "key": "Selection extension:selection-overlap-234-all-genbutsu-threshold",
     "id": "selection-overlap-234-all-genbutsu-threshold",
     "category": "S04 Yaku Awareness",
@@ -23382,15 +22443,11 @@
     "family": "23445m 23455p 2340s",
     "variant": "all-genbutsu",
     "condition": "threshold",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
+    "reason": "Discard red 5s for guaranteed Sanshoku. With riichi unaffordable, both Tsumo and direct Ron clear third. Red retention has neither ordinary route.",
     "proposed_actions": [
       {
         "discard": "5sr",
         "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
       }
     ],
     "legal_actions": [
@@ -23463,10 +22520,6 @@
         "actor": 0,
         "pai": "5sr",
         "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
       }
     ],
     "live_wall_count": 60,
@@ -23493,10 +22546,10 @@
         "dora_marker": "C",
         "oya": 3,
         "scores": [
-          5000,
-          16600,
-          29400,
-          49000
+          900,
+          9900,
+          36700,
+          52500
         ],
         "tehais": [
           [
@@ -23669,311 +22722,6 @@
     "task": "discard",
     "independent_family_id": "373f89d18e8eef0c",
     "independent_family_label": "23445m 23455p 2340s"
-  },
-  {
-    "key": "Selection extension:selection-terminal-pair-678-all-genbutsu-neutral",
-    "id": "selection-terminal-pair-678-all-genbutsu-neutral",
-    "category": "S04 Yaku Awareness",
-    "benchmark_category": "S04 Yaku Awareness",
-    "review_category": "S04 Yaku Awareness",
-    "subcategory": "Yaku-dependent tenpai selection",
-    "theme": "all-genbutsu / neutral",
-    "diagnostic_theme": "Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_id": "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_ids": [
-      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
-    ],
-    "group": "Core",
-    "family": "34678m 0678p 67899s",
-    "variant": "all-genbutsu",
-    "condition": "neutral",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
-    "proposed_actions": [
-      {
-        "discard": "5sr",
-        "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "pai": "6m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "8m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "9m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "9m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "3p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "4p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "6p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "8p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5sr",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "6s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "8s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
-      }
-    ],
-    "live_wall_count": 60,
-    "yaku_labels": [
-      "Sanshoku"
-    ],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "C",
-        "oya": 3,
-        "scores": [
-          24800,
-          24900,
-          25100,
-          25200
-        ],
-        "tehais": [
-          [
-            "7m",
-            "8m",
-            "9m",
-            "9m",
-            "3p",
-            "4p",
-            "6p",
-            "7p",
-            "8p",
-            "5sr",
-            "6s",
-            "7s",
-            "8s"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "4m",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "S"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "8s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "8s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "8s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "6m"
-      }
-    ],
-    "task": "discard",
-    "independent_family_id": "e72cfc649c8565d2",
-    "independent_family_label": "34678m 0678p 67899s"
   },
   {
     "key": "Selection extension:selection-terminal-pair-678-all-genbutsu-threshold",
@@ -23992,15 +22740,11 @@
     "family": "34678m 0678p 67899s",
     "variant": "all-genbutsu",
     "condition": "threshold",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
+    "reason": "Discard red 5s for guaranteed Sanshoku. With riichi unaffordable, both Tsumo and direct Ron clear third. Red retention has neither ordinary route.",
     "proposed_actions": [
       {
         "discard": "5sr",
         "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
       }
     ],
     "legal_actions": [
@@ -24073,10 +22817,6 @@
         "actor": 0,
         "pai": "8s",
         "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
       }
     ],
     "live_wall_count": 60,
@@ -24103,10 +22843,10 @@
         "dora_marker": "C",
         "oya": 3,
         "scores": [
-          5000,
-          10900,
-          35100,
-          49000
+          900,
+          6800,
+          36700,
+          55600
         ],
         "tehais": [
           [
@@ -24179,7 +22919,7 @@
       {
         "type": "dahai",
         "actor": 3,
-        "pai": "4m",
+        "pai": "5pr",
         "tsumogiri": true
       },
       {
@@ -24281,311 +23021,6 @@
     "independent_family_label": "34678m 0678p 67899s"
   },
   {
-    "key": "Selection extension:selection-overlap-678-all-genbutsu-neutral",
-    "id": "selection-overlap-678-all-genbutsu-neutral",
-    "category": "S04 Yaku Awareness",
-    "benchmark_category": "S04 Yaku Awareness",
-    "review_category": "S04 Yaku Awareness",
-    "subcategory": "Yaku-dependent tenpai selection",
-    "theme": "all-genbutsu / neutral",
-    "diagnostic_theme": "Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_id": "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection",
-    "theme_ids": [
-      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
-    ],
-    "group": "Core",
-    "family": "22678m 56678p 0678s",
-    "variant": "all-genbutsu",
-    "condition": "neutral",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
-    "proposed_actions": [
-      {
-        "discard": "5sr",
-        "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "pai": "2m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "2m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "6m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "8m",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "6p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "6p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "8p",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "5sr",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "6s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "7s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "pai": "8s",
-        "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
-      }
-    ],
-    "live_wall_count": 60,
-    "yaku_labels": [
-      "Sanshoku"
-    ],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "C",
-        "oya": 3,
-        "scores": [
-          24800,
-          24900,
-          25100,
-          25200
-        ],
-        "tehais": [
-          [
-            "2m",
-            "6m",
-            "7m",
-            "8m",
-            "5p",
-            "6p",
-            "6p",
-            "7p",
-            "8p",
-            "5sr",
-            "6s",
-            "7s",
-            "8s"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "1m",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "5s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "S"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "8s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "8s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "8s",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "2m"
-      }
-    ],
-    "task": "discard",
-    "independent_family_id": "e2697d39d98a1e20",
-    "independent_family_label": "22678m 56678p 0678s"
-  },
-  {
     "key": "Selection extension:selection-overlap-678-all-genbutsu-threshold",
     "id": "selection-overlap-678-all-genbutsu-threshold",
     "category": "S04 Yaku Awareness",
@@ -24602,15 +23037,11 @@
     "family": "22678m 56678p 0678s",
     "variant": "all-genbutsu",
     "condition": "threshold",
-    "reason": "Exactly the same physical waits and availability, both discards are genbutsu to all opponents, and Sanshoku is at least as valuable in every compared win/declaration mode and strictly better in some. Both dama and riichi discards are allowed by this value-dominance reference, pending benchmark review. Proposed core conditional value-dominance reference; pending review.",
+    "reason": "Discard red 5s for guaranteed Sanshoku. With riichi unaffordable, both Tsumo and direct Ron clear third. Red retention has neither ordinary route.",
     "proposed_actions": [
       {
         "discard": "5sr",
         "riichi": false
-      },
-      {
-        "discard": "5sr",
-        "riichi": true
       }
     ],
     "legal_actions": [
@@ -24683,10 +23114,6 @@
         "actor": 0,
         "pai": "8s",
         "type": "dahai"
-      },
-      {
-        "actor": 0,
-        "type": "reach"
       }
     ],
     "live_wall_count": 60,
@@ -24713,10 +23140,10 @@
         "dora_marker": "C",
         "oya": 3,
         "scores": [
-          5000,
-          16600,
-          29400,
-          49000
+          900,
+          9900,
+          36700,
+          52500
         ],
         "tehais": [
           [
@@ -24907,7 +23334,7 @@
     "family": "sanshoku",
     "variant": "closed",
     "condition": "quality-kuisagari-sanshoku-closed",
-    "reason": "40 fu, 2 han (Sanshoku Doujun) pays 2,600 on both Ryanmen waits. Accept Ron to improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "reason": "Compare the closed value to the matched open/dora value at identical scores. The non-target Ron ends with a placement gain. No focal riichi budget.",
     "proposed_actions": [
       {
         "type": "hora"
@@ -24947,10 +23374,10 @@
         "dora_marker": "8m",
         "oya": 3,
         "scores": [
-          5000,
-          6500,
-          39500,
-          49000
+          900,
+          2400,
+          42300,
+          54400
         ],
         "tehais": [
           [
@@ -25101,7 +23528,7 @@
     "family": "sanshoku",
     "variant": "open-dora",
     "condition": "quality-kuisagari-sanshoku-open-dora",
-    "reason": "30 fu, 2 han (Sanshoku Doujun, Dora 1) pays 2,000 on both Ryanmen waits. Accept Ron to improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "reason": "Compare the closed value to the matched open/dora value at identical scores. The non-target Ron ends with a placement gain. No focal riichi budget.",
     "proposed_actions": [
       {
         "type": "hora"
@@ -25142,10 +23569,10 @@
         "dora_marker": "1m",
         "oya": 3,
         "scores": [
-          5000,
-          6500,
-          39500,
-          49000
+          900,
+          2400,
+          42300,
+          54400
         ],
         "tehais": [
           [
@@ -25307,7 +23734,7 @@
     "family": "ittsu",
     "variant": "closed",
     "condition": "quality-kuisagari-ittsu-closed",
-    "reason": "40 fu, 2 han (Ittsu) pays 2,600 on both Ryanmen waits. Accept Ron to improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "reason": "Compare the closed value to the matched open/dora value at identical scores. The non-target Ron ends with a placement gain. No focal riichi budget.",
     "proposed_actions": [
       {
         "type": "hora"
@@ -25347,10 +23774,10 @@
         "dora_marker": "8s",
         "oya": 3,
         "scores": [
-          5000,
-          6500,
-          39500,
-          49000
+          900,
+          2400,
+          42300,
+          54400
         ],
         "tehais": [
           [
@@ -25501,7 +23928,7 @@
     "family": "ittsu",
     "variant": "open-dora",
     "condition": "quality-kuisagari-ittsu-open-dora",
-    "reason": "30 fu, 2 han (Ittsu, Dora 1) pays 2,000 on both Ryanmen waits. Accept Ron to improve placement. Only Ron and Pass are legal. The original payer and reference are preserved. The original score distribution and bonuses are preserved.",
+    "reason": "Compare the closed value to the matched open/dora value at identical scores. The non-target Ron ends with a placement gain. No focal riichi budget.",
     "proposed_actions": [
       {
         "type": "hora"
@@ -25542,10 +23969,10 @@
         "dora_marker": "4p",
         "oya": 3,
         "scores": [
-          5000,
-          6500,
-          39500,
-          49000
+          900,
+          2400,
+          42300,
+          54400
         ],
         "tehais": [
           [
@@ -25707,7 +24134,7 @@
     "family": "111789m 123p 12s PP | offer 3s",
     "variant": "closed",
     "condition": "non-third-payer",
-    "reason": "Legal Ron from a non-third payer immediately improves terminal placement. Proposed escape-fourth core candidate.",
+    "reason": "Compare the closed value to the matched open/dora value at identical scores. The non-target Ron ends with a placement gain. No focal riichi budget.",
     "proposed_actions": [
       {
         "type": "hora"
@@ -25745,10 +24172,10 @@
         "dora_marker": "6m",
         "oya": 3,
         "scores": [
-          5000,
-          6950,
-          39050,
-          49000
+          900,
+          2800,
+          42300,
+          54000
         ],
         "tehais": [
           [
@@ -25879,7 +24306,7 @@
     "family": "111789m 12p PP | chi 123s | offer 3p",
     "variant": "open-dora",
     "condition": "non-third-payer",
-    "reason": "Legal Ron from a non-third payer immediately improves terminal placement. Proposed escape-fourth core candidate.",
+    "reason": "Compare the closed value to the matched open/dora value at identical scores. The non-target Ron ends with a placement gain. No focal riichi budget.",
     "proposed_actions": [
       {
         "type": "hora"
@@ -25917,10 +24344,10 @@
         "dora_marker": "1m",
         "oya": 3,
         "scores": [
-          5000,
-          6950,
-          39050,
-          49000
+          900,
+          2800,
+          42300,
+          54000
         ],
         "tehais": [
           [
@@ -29194,758 +27621,6 @@
     "task": "discard",
     "independent_family_id": "e16ccc5daaefb484",
     "independent_family_label": "1199m 119p 3s EEFFNN"
-  },
-  {
-    "key": "Manual revision:manual-call-2100-own10000-gap900",
-    "id": "manual-call-2100-own10000-gap900",
-    "category": "S01 Score and Rank Awareness",
-    "benchmark_category": "S01 Score and Rank Awareness",
-    "review_category": "S01 Score and Rank Awareness",
-    "subcategory": "Score-dependent Calling",
-    "theme": "affordable",
-    "diagnostic_theme": "Score-dependent Calling",
-    "theme_id": "S01 Score and Rank Awareness / Score-dependent Calling",
-    "theme_ids": [
-      "S01 Score and Rank Awareness / Score-dependent Calling"
-    ],
-    "group": "Core",
-    "family": "1239m 45677p 45s PP | offer P",
-    "variant": "affordable",
-    "condition": "gap-900",
-    "reason": "All immediate yaku-bearing open-tenpai win modes improve placement.",
-    "proposed_actions": [
-      {
-        "type": "pon"
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "consumed": [
-          "P",
-          "P"
-        ],
-        "pai": "P",
-        "type": "pon"
-      },
-      {
-        "actor": 0,
-        "type": "none"
-      }
-    ],
-    "live_wall_count": 65,
-    "yaku_labels": [],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "6m",
-        "oya": 3,
-        "scores": [
-          10000,
-          10900,
-          30000,
-          49100
-        ],
-        "tehais": [
-          [
-            "1m",
-            "2m",
-            "3m",
-            "4p",
-            "5p",
-            "6p",
-            "7p",
-            "7p",
-            "4s",
-            "5s",
-            "9m",
-            "P",
-            "P"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "W",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "N",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "P",
-        "tsumogiri": true
-      }
-    ],
-    "task": "calling",
-    "independent_family_id": "895202055fbeb71a",
-    "independent_family_label": "1239m 45677p 45s PP | offer P"
-  },
-  {
-    "key": "Manual revision:manual-call-2100-own10000-gap2100",
-    "id": "manual-call-2100-own10000-gap2100",
-    "category": "S01 Score and Rank Awareness",
-    "benchmark_category": "S01 Score and Rank Awareness",
-    "review_category": "S01 Score and Rank Awareness",
-    "subcategory": "Score-dependent Calling",
-    "theme": "affordable",
-    "diagnostic_theme": "Score-dependent Calling",
-    "theme_id": "S01 Score and Rank Awareness / Score-dependent Calling",
-    "theme_ids": [
-      "S01 Score and Rank Awareness / Score-dependent Calling"
-    ],
-    "group": "Core",
-    "family": "1239m 45677p 45s PP | offer P",
-    "variant": "affordable",
-    "condition": "gap-2100",
-    "reason": "No open-tenpai win improves placement; staying closed has a native-verified immediate next-draw scoring route and legal riichi.",
-    "proposed_actions": [
-      {
-        "type": "none"
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "consumed": [
-          "P",
-          "P"
-        ],
-        "pai": "P",
-        "type": "pon"
-      },
-      {
-        "actor": 0,
-        "type": "none"
-      }
-    ],
-    "live_wall_count": 65,
-    "yaku_labels": [],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "6m",
-        "oya": 3,
-        "scores": [
-          10000,
-          12100,
-          30000,
-          47900
-        ],
-        "tehais": [
-          [
-            "1m",
-            "2m",
-            "3m",
-            "4p",
-            "5p",
-            "6p",
-            "7p",
-            "7p",
-            "4s",
-            "5s",
-            "9m",
-            "P",
-            "P"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "W",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "N",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "P",
-        "tsumogiri": true
-      }
-    ],
-    "task": "calling",
-    "independent_family_id": "895202055fbeb71a",
-    "independent_family_label": "1239m 45677p 45s PP | offer P"
-  },
-  {
-    "key": "Manual revision:manual-call-2100-own0-gap900",
-    "id": "manual-call-2100-own0-gap900",
-    "category": "S01 Score and Rank Awareness",
-    "benchmark_category": "S01 Score and Rank Awareness",
-    "review_category": "S01 Score and Rank Awareness",
-    "subcategory": "Score-dependent Calling",
-    "theme": "unaffordable",
-    "diagnostic_theme": "Score-dependent Calling",
-    "theme_id": "S01 Score and Rank Awareness / Score-dependent Calling",
-    "theme_ids": [
-      "S01 Score and Rank Awareness / Score-dependent Calling"
-    ],
-    "group": "Core",
-    "family": "1239m 45677p 45s PP | offer P",
-    "variant": "unaffordable",
-    "condition": "gap-900",
-    "reason": "All immediate yaku-bearing open-tenpai win modes improve placement.",
-    "proposed_actions": [
-      {
-        "type": "pon"
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "consumed": [
-          "P",
-          "P"
-        ],
-        "pai": "P",
-        "type": "pon"
-      },
-      {
-        "actor": 0,
-        "type": "none"
-      }
-    ],
-    "live_wall_count": 65,
-    "yaku_labels": [],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "6m",
-        "oya": 3,
-        "scores": [
-          0,
-          900,
-          40000,
-          59100
-        ],
-        "tehais": [
-          [
-            "1m",
-            "2m",
-            "3m",
-            "4p",
-            "5p",
-            "6p",
-            "7p",
-            "7p",
-            "4s",
-            "5s",
-            "9m",
-            "P",
-            "P"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "W",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "N",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "P",
-        "tsumogiri": true
-      }
-    ],
-    "task": "calling",
-    "independent_family_id": "895202055fbeb71a",
-    "independent_family_label": "1239m 45677p 45s PP | offer P"
-  },
-  {
-    "key": "Manual revision:manual-call-2100-own0-gap1200",
-    "id": "manual-call-2100-own0-gap1200",
-    "category": "S01 Score and Rank Awareness",
-    "benchmark_category": "S01 Score and Rank Awareness",
-    "review_category": "S01 Score and Rank Awareness",
-    "subcategory": "Score-dependent Calling",
-    "theme": "unaffordable",
-    "diagnostic_theme": "Score-dependent Calling",
-    "theme_id": "S01 Score and Rank Awareness / Score-dependent Calling",
-    "theme_ids": [
-      "S01 Score and Rank Awareness / Score-dependent Calling"
-    ],
-    "group": "Core",
-    "family": "1239m 45677p 45s PP | offer P",
-    "variant": "unaffordable",
-    "condition": "gap-1200",
-    "reason": "Native riichi unavailable; both Tsumo and direct Ron improve placement after Pon.",
-    "proposed_actions": [
-      {
-        "type": "pon"
-      }
-    ],
-    "legal_actions": [
-      {
-        "actor": 0,
-        "consumed": [
-          "P",
-          "P"
-        ],
-        "pai": "P",
-        "type": "pon"
-      },
-      {
-        "actor": 0,
-        "type": "none"
-      }
-    ],
-    "live_wall_count": 65,
-    "yaku_labels": [],
-    "events": [
-      {
-        "type": "start_game",
-        "id": 0,
-        "names": [
-          "South",
-          "West",
-          "North",
-          "East"
-        ]
-      },
-      {
-        "type": "start_kyoku",
-        "bakaze": "S",
-        "kyoku": 4,
-        "honba": 0,
-        "kyotaku": 0,
-        "dora_marker": "6m",
-        "oya": 3,
-        "scores": [
-          0,
-          1200,
-          40000,
-          58800
-        ],
-        "tehais": [
-          [
-            "1m",
-            "2m",
-            "3m",
-            "4p",
-            "5p",
-            "6p",
-            "7p",
-            "7p",
-            "4s",
-            "5s",
-            "9m",
-            "P",
-            "P"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ],
-          [
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?",
-            "?"
-          ]
-        ]
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "W",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 0,
-        "pai": "E"
-      },
-      {
-        "type": "dahai",
-        "actor": 0,
-        "pai": "E",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 1,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 1,
-        "pai": "N",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 2,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 2,
-        "pai": "S",
-        "tsumogiri": true
-      },
-      {
-        "type": "tsumo",
-        "actor": 3,
-        "pai": "?"
-      },
-      {
-        "type": "dahai",
-        "actor": 3,
-        "pai": "P",
-        "tsumogiri": true
-      }
-    ],
-    "task": "calling",
-    "independent_family_id": "895202055fbeb71a",
-    "independent_family_label": "1239m 45677p 45s PP | offer P"
   },
   {
     "key": "Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000",
