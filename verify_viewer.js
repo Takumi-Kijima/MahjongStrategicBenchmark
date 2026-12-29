@@ -9,10 +9,12 @@ global.document={getElementById:id=>nodes[id]??(nodes[id]=fake(id))};
 global.window={scrollTo(){},scrollY:0};
 function verify(){
     assert.equal(DATA.cases.length,152);
-    assert.equal(DATA.cases.filter(c=>c.group==='Core').length,147);
-    assert.equal(DATA.cases.filter(c=>c.group==='Control').length,5);
+    assert.equal(DATA.cases.filter(c=>c.group==='Core').length,152);
+    assert.equal(DATA.cases.filter(c=>c.group==='Control').length,0);
     assert.equal(DATA.theme_definitions.length,43);
-    assert.equal(DATA.pair_results.length,80);
+    assert(!el('themeMetrics').innerHTML.includes('Matched-control accuracy'));
+    assert(!el('themeMetrics').innerHTML.includes('NaN'));
+    assert.equal(DATA.pair_results.length,0);
     assert(!el('reviewGroups').innerHTML.includes('Archive'));
     for(const c of DATA.cases) {
         openRelated(c.key);

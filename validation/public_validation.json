@@ -3686,7 +3686,7 @@
   {
     "id": "wait-ryanmen-v3-threshold-6-own0-target2-s0--100",
     "key": "Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100",
-    "group": "Control",
+    "group": "Core",
     "exact_public_replay": true,
     "native_legal": [
       {
@@ -3704,7 +3704,7 @@
   {
     "id": "wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0",
     "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0",
-    "group": "Control",
+    "group": "Core",
     "exact_public_replay": true,
     "native_legal": [
       {
@@ -3722,7 +3722,7 @@
   {
     "id": "wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0",
     "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0",
-    "group": "Control",
+    "group": "Core",
     "exact_public_replay": true,
     "native_legal": [
       {
@@ -3740,7 +3740,7 @@
   {
     "id": "manuscript-honba-0",
     "key": "Manuscript revision:manuscript-honba-0",
-    "group": "Control",
+    "group": "Core",
     "exact_public_replay": true,
     "native_legal": [
       {
@@ -3758,7 +3758,7 @@
   {
     "id": "wait-ryanmen-manuscript-deposits-0",
     "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-0",
-    "group": "Control",
+    "group": "Core",
     "exact_public_replay": true,
     "native_legal": [
       {

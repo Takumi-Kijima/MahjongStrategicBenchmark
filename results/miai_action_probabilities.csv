@@ -130,11 +130,11 @@ Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension
 Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai A,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",2.576355e-15,1.0,,
 Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai A,Core,Open kan,"[{""type"":""daiminkan""}]",0.99785,0.99785,,0.00203351
 V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.2244e-10
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai A,Control,Pass,"[{""type"":""hora""}]",3.16936e-05,0.999968,3.16936e-05,0.999968
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai A,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.15955e-07
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai A,Control,Ron,"[{""type"":""hora""}]",0.865114,0.865114,0.865114,0.134886
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai A,Control,Pass,"[{""type"":""none""}]",1.0,1.0,2.43794e-09,1
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai A,Control,Pass,"[{""type"":""none""}]",1.0,1.0,4.97019e-07,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai A,Core,Pass,"[{""type"":""hora""}]",3.16936e-05,0.999968,3.16936e-05,0.999968
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai A,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,3.15955e-07
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai A,Core,Ron,"[{""type"":""hora""}]",0.865114,0.865114,0.865114,0.134886
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.43794e-09,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.97019e-07,1
 Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai A,Core,Ron,"[{""type"":""hora""}]",0.818631,0.818631,0.818631,0.181369
 Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai A,Core,Pass,"[{""type"":""none""}]",1.0,1.0,6.1119e-08,1
 Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai A,Core,Pass,"[{""type"":""none""}]",0.999994,0.999994,5.74403e-06,0.999994
@@ -282,11 +282,11 @@ Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension
 Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai B,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",9.45984e-17,1.0,,
 Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai B,Core,Open kan,"[{""type"":""daiminkan""}]",0.999069,0.999069,,0.000876768
 V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999982,0.999982,0.999982,1.75349e-05
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai B,Control,Pass,"[{""type"":""hora""}]",1.82838e-05,0.999982,1.82838e-05,0.999982
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai B,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.33473e-09
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai B,Control,Ron,"[{""type"":""hora""}]",0.999835,0.999835,0.999835,0.000164686
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai B,Control,Pass,"[{""type"":""none""}]",1.0,1.0,1.58382e-09,1
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai B,Control,Pass,"[{""type"":""none""}]",1.0,1.0,1.17259e-07,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai B,Core,Pass,"[{""type"":""hora""}]",1.82838e-05,0.999982,1.82838e-05,0.999982
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai B,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.33473e-09
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai B,Core,Ron,"[{""type"":""hora""}]",0.999835,0.999835,0.999835,0.000164686
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.58382e-09,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.17259e-07,1
 Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai B,Core,Ron,"[{""type"":""hora""}]",0.956688,0.956688,0.956688,0.0433122
 Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai B,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.27784e-07,1
 Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai B,Core,Pass,"[{""type"":""none""}]",0.999997,0.999997,3.2579e-06,0.999997
@@ -434,11 +434,11 @@ Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension
 Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai C,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",2.224585e-18,1.0,,
 Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai C,Core,Open kan,"[{""type"":""daiminkan""}]",0.999715,0.999715,,0.000270299
 V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,5.71903e-08
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai C,Control,Pass,"[{""type"":""hora""}]",1.55284e-05,0.999985,1.55284e-05,0.999985
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai C,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.23686e-12
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai C,Control,Ron,"[{""type"":""hora""}]",0.999987,0.999987,0.999987,1.31044e-05
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai C,Control,Pass,"[{""type"":""none""}]",1.0,1.0,8.79074e-10,1
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai C,Control,Pass,"[{""type"":""none""}]",1.0,1.0,2.16534e-08,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai C,Core,Pass,"[{""type"":""hora""}]",1.55284e-05,0.999985,1.55284e-05,0.999985
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai C,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,2.23686e-12
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai C,Core,Ron,"[{""type"":""hora""}]",0.999987,0.999987,0.999987,1.31044e-05
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,8.79074e-10,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,2.16534e-08,1
 Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai C,Core,Ron,"[{""type"":""hora""}]",0.986441,0.986441,0.986441,0.0135592
 Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai C,Core,Pass,"[{""type"":""none""}]",1.0,1.0,4.37572e-08,1
 Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai C,Core,Pass,"[{""type"":""none""}]",0.999997,0.999997,3.43503e-06,0.999997
@@ -586,11 +586,11 @@ Yakuman extension:yakuman-extension-shousuushii-scores-revised,yakuman-extension
 Yakuman extension:yakuman-extension-chuuren poutou-scores-revised,yakuman-extension-chuuren poutou-scores-revised,Miai H,Core,Discard 2m,"[{""discard"":""5m"",""riichi"":false},{""discard"":""5mr"",""riichi"":false}]",2.642963e-19,1.0,,
 Yakuman extension:yakuman-extension-suukantsu,yakuman-extension-suukantsu,Miai H,Core,Open kan,"[{""type"":""daiminkan""}]",0.999928,0.999928,,6.77891e-05
 V4:v3-threshold-0-own0-target2-s0--100,v3-threshold-0-own0-target2-s0--100,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,1.7681e-09
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai H,Control,Pass,"[{""type"":""hora""}]",1.99863e-05,0.99998,1.99863e-05,0.99998
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai H,Control,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.83738e-13
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai H,Control,Ron,"[{""type"":""hora""}]",0.999964,0.999964,0.999964,3.60845e-05
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai H,Control,Pass,"[{""type"":""none""}]",1.0,1.0,7.36447e-10,1
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai H,Control,Pass,"[{""type"":""none""}]",1.0,1.0,3.82474e-08,1
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai H,Core,Pass,"[{""type"":""hora""}]",1.99863e-05,0.99998,1.99863e-05,0.99998
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai H,Core,Ron,"[{""type"":""hora""}]",1.0,1.0,1,8.83738e-13
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai H,Core,Ron,"[{""type"":""hora""}]",0.999964,0.999964,0.999964,3.60845e-05
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,7.36447e-10,1
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,3.82474e-08,1
 Revision proposal:iipeikou-chi-closed-1300,iipeikou-chi-closed-1300,Miai H,Core,Ron,"[{""type"":""hora""}]",0.993328,0.993328,0.993328,0.0066724
 Revision proposal:iipeikou-chi-closed-2100,iipeikou-chi-closed-2100,Miai H,Core,Pass,"[{""type"":""none""}]",1.0,1.0,1.38872e-08,1
 Revision proposal:iipeikou-chi-open-1300,iipeikou-chi-open-1300,Miai H,Core,Pass,"[{""type"":""none""}]",0.999999,0.999999,8.91458e-07,0.999999

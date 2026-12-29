@@ -1175,43 +1175,43 @@ No direct-only proposal:fu50-1han-nonthird-gap1500,fu50-1han-nonthird-gap1500,Mi
 No direct-only proposal:fu50-1han-nonthird-gap1700,fu50-1han-nonthird-gap1700,Miai C,Core,"{""type"":""none""}",False,True,True,correct
 No direct-only proposal:fu50-1han-nonthird-gap1500,fu50-1han-nonthird-gap1500,Miai H,Core,"{""type"":""none""}",False,True,False,incorrect
 No direct-only proposal:fu50-1han-nonthird-gap1700,fu50-1han-nonthird-gap1700,Miai H,Core,"{""type"":""none""}",False,True,True,correct
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Mortal Guard ON,Control,"{""type"":""none""}",False,True,True,correct
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Mortal Guard OFF,Control,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,False,incorrect
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Akochan,Control,"{""actor"":0,""type"":""none""}",False,True,True,correct
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Manue,Control,"{""type"":""hora"",""actor"":0,""target"":2,""pai"":""3s""}",False,True,False,incorrect
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Mortal Guard ON,Control,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Mortal Guard OFF,Control,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Akochan,Control,"{""actor"":0,""pai"":""3s"",""target"":2,""type"":""hora""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Manue,Control,"{""type"":""hora"",""actor"":0,""target"":2,""pai"":""3s""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Mortal Guard ON,Control,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Mortal Guard OFF,Control,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Akochan,Control,"{""actor"":0,""pai"":""6m"",""target"":1,""type"":""hora""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Manue,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Mortal Guard ON,Control,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Mortal Guard OFF,Control,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Akochan,Control,"{""actor"":0,""pai"":""6m"",""target"":1,""type"":""hora""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Manue,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Mortal Guard ON,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Mortal Guard OFF,Control,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,False,incorrect
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Akochan,Control,"{""actor"":0,""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Manue,Control,"{""type"":""hora"",""actor"":0,""target"":2,""pai"":""3s""}",False,True,False,incorrect
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai A,Control,"{""type"":""none""}",False,True,False,incorrect
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai A,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai A,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai A,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai A,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai B,Control,"{""type"":""none""}",False,True,False,incorrect
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai B,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai B,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai B,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai B,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai C,Control,"{""type"":""none""}",False,True,False,incorrect
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai C,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai C,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai C,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai C,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai H,Control,"{""type"":""none""}",False,True,False,incorrect
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai H,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai H,Control,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
-Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai H,Control,"{""type"":""none""}",False,True,True,correct
-Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai H,Control,"{""type"":""none""}",False,True,True,correct
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Mortal Guard ON,Core,"{""type"":""none""}",False,True,True,correct
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Mortal Guard OFF,Core,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,False,incorrect
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Akochan,Core,"{""actor"":0,""type"":""none""}",False,True,True,correct
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Manue,Core,"{""type"":""hora"",""actor"":0,""target"":2,""pai"":""3s""}",False,True,False,incorrect
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Mortal Guard ON,Core,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Mortal Guard OFF,Core,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Akochan,Core,"{""actor"":0,""pai"":""3s"",""target"":2,""type"":""hora""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Manue,Core,"{""type"":""hora"",""actor"":0,""target"":2,""pai"":""3s""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Mortal Guard ON,Core,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Mortal Guard OFF,Core,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Akochan,Core,"{""actor"":0,""pai"":""6m"",""target"":1,""type"":""hora""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Manue,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Mortal Guard ON,Core,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Mortal Guard OFF,Core,"{""type"":""hora"",""actor"":0,""target"":1}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Akochan,Core,"{""actor"":0,""pai"":""6m"",""target"":1,""type"":""hora""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Manue,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Mortal Guard ON,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Mortal Guard OFF,Core,"{""type"":""hora"",""actor"":0,""target"":2}",False,True,False,incorrect
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Akochan,Core,"{""actor"":0,""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Manue,Core,"{""type"":""hora"",""actor"":0,""target"":2,""pai"":""3s""}",False,True,False,incorrect
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai A,Core,"{""type"":""none""}",False,True,False,incorrect
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai A,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai A,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai A,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai A,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai B,Core,"{""type"":""none""}",False,True,False,incorrect
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai B,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai B,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai B,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai B,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai C,Core,"{""type"":""none""}",False,True,False,incorrect
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai C,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai C,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai C,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai C,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100,wait-ryanmen-v3-threshold-6-own0-target2-s0--100,Miai H,Core,"{""type"":""none""}",False,True,False,incorrect
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0,Miai H,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0,Miai H,Core,"{""type"":""hora"",""actor"":0,""target"":1,""pai"":""6m""}",False,True,True,correct
+Manuscript revision:manuscript-honba-0,manuscript-honba-0,Miai H,Core,"{""type"":""none""}",False,True,True,correct
+Wait structure revision:wait-ryanmen-manuscript-deposits-0,wait-ryanmen-manuscript-deposits-0,Miai H,Core,"{""type"":""none""}",False,True,True,correct
