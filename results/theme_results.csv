@@ -343,3 +343,46 @@ S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,
 S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,Manue,2,1,0.5,0,,50.0,
 S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,Manue,2,1,0.5,0,,50.0,
 S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,Manue,9,1,0.1111111111111111,0,,11.11111111111111,
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Honba Awareness,MahJax PPO,4,3,0.75,0,0.7500000000003082,75.0,75.00000000003082
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Riichi Deposit Awareness,MahJax PPO,4,3,0.75,0,0.7500000000001246,75.0,75.00000000001246
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Decision,MahJax PPO,4,2,0.5,0,0.5000000000000118,50.0,50.00000000000118
+S01 Score and Rank Awareness,S01 Score and Rank Awareness / Winning Target,MahJax PPO,4,3,0.75,0,0.75,75.0,75.0
+S02 Fu Awareness,S02 Fu Awareness / 100-fu awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S02 Fu Awareness,S02 Fu Awareness / 40-fu awareness,MahJax PPO,2,1,0.5,0,0.5000000000000182,50.0,50.00000000000182
+S02 Fu Awareness,S02 Fu Awareness / 50-fu awareness,MahJax PPO,4,2,0.5,0,0.5000000000000032,50.0,50.00000000000032
+S02 Fu Awareness,S02 Fu Awareness / 60-fu awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S02 Fu Awareness,S02 Fu Awareness / 70-fu awareness,MahJax PPO,8,5,0.625,0,0.625,62.5,62.5
+S02 Fu Awareness,S02 Fu Awareness / 80-fu awareness,MahJax PPO,4,2,0.5,0,0.5,50.0,50.0
+S02 Fu Awareness,S02 Fu Awareness / 90-fu awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S03 Han Awareness,S03 Han Awareness / 1-to-2-han threshold awareness,MahJax PPO,6,3,0.5,0,0.5000000000016404,50.0,50.000000000164036
+S03 Han Awareness,S03 Han Awareness / 11/12-han same-limit awareness,MahJax PPO,4,4,1.0,1,1.0,100.0,100.0
+S03 Han Awareness,S03 Han Awareness / 2-to-3-han threshold awareness,MahJax PPO,4,2,0.5,0,0.5000000000014738,50.0,50.00000000014738
+S03 Han Awareness,S03 Han Awareness / 3-to-4-han threshold awareness,MahJax PPO,4,2,0.5,0,0.5000000000000077,50.0,50.00000000000077
+S03 Han Awareness,S03 Han Awareness / 4-to-5-han threshold awareness,MahJax PPO,4,2,0.5,0,0.5,50.0,50.0
+S03 Han Awareness,S03 Han Awareness / 6/7-han same-limit awareness,MahJax PPO,7,4,0.5714285714285714,0,0.5714285714285714,57.142857142857146,57.14285714285714
+S03 Han Awareness,S03 Han Awareness / 8/9/10-han same-limit awareness,MahJax PPO,11,6,0.5454545454545454,0,0.5454545454545454,54.54545454545455,54.54545454545454
+S03 Han Awareness,S03 Han Awareness / Baiman-to-sanbaiman threshold awareness,MahJax PPO,4,2,0.5,0,0.5,50.0,50.0
+S03 Han Awareness,S03 Han Awareness / Haneman-to-baiman threshold awareness,MahJax PPO,4,2,0.5,0,0.5,50.0,50.0
+S03 Han Awareness,S03 Han Awareness / High-Fu Limit Awareness,MahJax PPO,3,1,0.3333333333333333,0,0.3333333333333333,33.333333333333336,33.33333333333333
+S03 Han Awareness,S03 Han Awareness / Mangan-to-haneman threshold awareness,MahJax PPO,4,2,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Chanta open-hand han reduction,MahJax PPO,2,2,1.0,1,1.0,100.0,100.0
+S04 Yaku Awareness,S04 Yaku Awareness / Chiitoitsu winning-value awareness,MahJax PPO,2,1,0.5,0,0.5000000000224363,50.0,50.000000002243624
+S04 Yaku Awareness,S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection,MahJax PPO,5,0,0.0,0,1.579387740534131e-11,0.0,1.579387740534131e-09
+S04 Yaku Awareness,S04 Yaku Awareness / Honitsu open-hand han reduction,MahJax PPO,3,2,0.6666666666666666,0,0.6666666666666666,66.66666666666667,66.66666666666666
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou tenpai selection,MahJax PPO,4,3,0.75,0,0.8203418550315037,75.0,82.03418550315037
+S04 Yaku Awareness,S04 Yaku Awareness / Honroutou winning-value awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Iipeikou Awareness,MahJax PPO,3,1,0.3333333333333333,0,0.3333333333342319,33.333333333333336,33.333333333423184
+S04 Yaku Awareness,S04 Yaku Awareness / Ippatsu awareness in riichi Ron,MahJax PPO,3,3,1.0,1,0.9999999999995849,100.0,99.99999999995849
+S04 Yaku Awareness,S04 Yaku Awareness / Ittsu open-hand han reduction,MahJax PPO,2,2,1.0,1,0.9999999998707094,100.0,99.99999998707094
+S04 Yaku Awareness,S04 Yaku Awareness / Preserve Nagashi by breaking tenpai,MahJax PPO,2,1,0.5,0,0.49999878680012155,50.0,49.99987868001215
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi by breaking tenpai,MahJax PPO,2,1,0.5,0,0.5000003284076789,50.0,50.000032840767894
+S04 Yaku Awareness,S04 Yaku Awareness / Prevent Nagashi without losing tenpai,MahJax PPO,4,3,0.75,0,0.7381944114644041,75.0,73.81944114644041
+S04 Yaku Awareness,S04 Yaku Awareness / Ryanpeikou winning-value awareness,MahJax PPO,2,1,0.5,0,0.5000000000006298,50.0,50.00000000006298
+S04 Yaku Awareness,S04 Yaku Awareness / Sanankou winning-value awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Sankantsu winning-value awareness,MahJax PPO,2,1,0.5,0,0.5000000000000036,50.0,50.000000000000355
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction,MahJax PPO,2,2,1.0,1,1.0,100.0,100.0
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doujun winning-value awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Sanshoku Doukou winning-value awareness,MahJax PPO,2,1,0.5,0,0.5000000000001067,50.0,50.00000000001067
+S04 Yaku Awareness,S04 Yaku Awareness / Shousangen winning-value awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Suuankou winning-value awareness,MahJax PPO,2,1,0.5,0,0.5,50.0,50.0
+S04 Yaku Awareness,S04 Yaku Awareness / Yakuman Pursuit,MahJax PPO,9,5,0.5555555555555556,0,0.5280218403687319,55.55555555555556,52.80218403687319

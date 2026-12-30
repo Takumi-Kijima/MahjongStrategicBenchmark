@@ -1,0 +1,4 @@
+mahjax==0.4.1
+jax==0.12.2
+flax==0.12.12
+riichienv==0.4.11
