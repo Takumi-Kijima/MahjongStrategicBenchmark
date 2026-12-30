@@ -1,0 +1,14 @@
+seed 201 {'attempted': 9, 'exact': 9}
+seed 202 {'attempted': 10, 'exact': 10}
+seed 203 {'attempted': 10, 'exact': 10}
+seed 204 {'attempted': 18, 'exact': 18}
+seed 205 {'attempted': 9, 'exact': 9}
+seed 206 {'attempted': 16, 'exact': 16}
+seed 207 {'attempted': 20, 'exact': 20}
+seed 208 {'attempted': 19, 'exact': 19}
+seed 209 {'attempted': 12, 'exact': 12}
+seed 210 {'attempted': 10, 'exact': 10}
+seed 211 {'attempted': 6, 'exact': 6}
+seed 212 {'attempted': 9, 'exact': 9}
+validation {'attempted': 148, 'exact': 148} differences {}
+coverage {'tsumo': 115, 'dahai': 33, 'after_pon': 69, 'after_chi': 34, 'after_reach_accepted': 30, 'after_ankan': 13, 'ron_offer': 2}

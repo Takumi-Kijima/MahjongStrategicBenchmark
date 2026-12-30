@@ -1,0 +1,6897 @@
+[
+  {
+    "key": "V4:kokushi-pon",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "none"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": true,
+    "logit": 8.589118003845215,
+    "value": -228.59188842773438,
+    "legal_logits": {
+      "75": 3.3669841289520264,
+      "84": 8.589118003845215
+    },
+    "selected_action_id": 84,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 0.005366845987737179,
+      "84": 0.9946331977844238
+    }
+  },
+  {
+    "key": "V4:suuankou-19900",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "6s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "6s",
+        "riichi": false
+      }
+    ],
+    "correct": true,
+    "logit": 6.898734092712402,
+    "value": -199.18966674804688,
+    "legal_logits": {
+      "0": -8.48448657989502,
+      "11": -8.773237228393555,
+      "15": -7.958804130554199,
+      "21": -9.200453758239746,
+      "71": -8.374353408813477,
+      "22": -5.271876335144043,
+      "23": 6.898734092712402
+    },
+    "selected_action_id": 23,
+    "legal_actions_by_id": {
+      "0": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "11": {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      "15": {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      "21": {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "5s",
+        "type": "dahai"
+      },
+      "22": {
+        "actor": 0,
+        "pai": "5s",
+        "type": "dahai"
+      },
+      "23": {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "0": 2.085208308244546e-07,
+      "11": 1.5622360649558686e-07,
+      "15": 3.527365493027901e-07,
+      "21": 1.0190813526378406e-07,
+      "71": 2.3279824290511897e-07,
+      "22": 5.180460448173108e-06,
+      "23": 0.9999938011169434
+    }
+  },
+  {
+    "key": "V4:v3-threshold-0-own0-target2-s0-+100",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Decision"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 32.308780670166016,
+    "value": -161.02542114257812,
+    "legal_logits": {
+      "74": 32.308780670166016,
+      "84": 5.1886796951293945
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.6668226044194712e-12
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0-+100",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Decision"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 48.29378128051758,
+    "value": -115.35700225830078,
+    "legal_logits": {
+      "74": 48.29378128051758,
+      "84": 8.395740509033203
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.704365567949343e-18
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t2-h0-k0",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Target"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 90.9376220703125,
+    "value": -68.76932525634766,
+    "legal_logits": {
+      "74": 90.9376220703125,
+      "84": 3.6208958625793457
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.199022712557687e-38
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t2-h0-k0",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Target"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 82.69892120361328,
+    "value": -121.04987335205078,
+    "legal_logits": {
+      "74": 82.69892120361328,
+      "84": 5.914384365081787
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.496749864960002e-34
+    }
+  },
+  {
+    "key": "V4:v4-riichi-i0-g3500",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Ippatsu awareness in riichi Ron"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 36.16181564331055,
+    "value": -125.70948791503906,
+    "legal_logits": {
+      "74": 36.16181564331055,
+      "84": 8.744695663452148
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.2385001878223445e-12
+    }
+  },
+  {
+    "key": "V4:v4-riichi-i1-g3500",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Ippatsu awareness in riichi Ron"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 41.741607666015625,
+    "value": -102.80425262451172,
+    "legal_logits": {
+      "74": 41.741607666015625,
+      "84": 7.688552379608154
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.6253473820472802e-15
+    }
+  },
+  {
+    "key": "V4:v4-riichi-i1-g5000",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Ippatsu awareness in riichi Ron"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 40.8120231628418,
+    "value": -103.6438980102539,
+    "legal_logits": {
+      "74": 40.8120231628418,
+      "84": 7.889297962188721
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.033173110604618e-15
+    }
+  },
+  {
+    "key": "70-fu:fu70-1han-target3-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 43.273658752441406,
+    "value": -140.22381591796875,
+    "legal_logits": {
+      "74": 43.273658752441406,
+      "84": 5.331872940063477
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.327292324091681e-17
+    }
+  },
+  {
+    "key": "70-fu:fu70-1han-target2-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 41.7684211730957,
+    "value": -142.6520538330078,
+    "legal_logits": {
+      "74": 41.7684211730957,
+      "84": 5.951056480407715
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.784303441441088e-16
+    }
+  },
+  {
+    "key": "70-fu:fu70-1han-target2-s0-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 41.846195220947266,
+    "value": -145.9705047607422,
+    "legal_logits": {
+      "74": 41.846195220947266,
+      "84": 6.150913715362549
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.1458353674771486e-16
+    }
+  },
+  {
+    "key": "70-fu:fu70-2han-target3-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 51.31818771362305,
+    "value": -131.79432678222656,
+    "legal_logits": {
+      "74": 51.31818771362305,
+      "84": 4.887923240661621
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 6.848456896905962e-21
+    }
+  },
+  {
+    "key": "70-fu:fu70-2han-target2-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 48.63496017456055,
+    "value": -120.88987731933594,
+    "legal_logits": {
+      "74": 48.63496017456055,
+      "84": 6.249861240386963
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.9118847168038203e-19
+    }
+  },
+  {
+    "key": "70-fu:fu70-2han-target2-s0-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 48.75456619262695,
+    "value": -123.77786254882812,
+    "legal_logits": {
+      "74": 48.75456619262695,
+      "84": 6.309260368347168
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.6833101566309836e-19
+    }
+  },
+  {
+    "key": "70-fu:fu70-3han-target2-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 62.57676315307617,
+    "value": -80.49030303955078,
+    "legal_logits": {
+      "74": 62.57676315307617,
+      "84": 5.736544609069824
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.0635127096765037e-25
+    }
+  },
+  {
+    "key": "70-fu:fu70-3han-target2-s0-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 70-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 62.539710998535156,
+    "value": -81.80453491210938,
+    "legal_logits": {
+      "74": 62.539710998535156,
+      "84": 5.910922527313232
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.5493524196794944e-25
+    }
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-50-fu-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 50-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 58.91361999511719,
+    "value": -87.99653625488281,
+    "legal_logits": {
+      "74": 58.91361999511719,
+      "84": 5.366174221038818
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.554425248354962e-24
+    }
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-50-fu-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 50-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 58.89767074584961,
+    "value": -88.95963287353516,
+    "legal_logits": {
+      "74": 58.89767074584961,
+      "84": 5.4726738929748535
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 6.27797083720639e-24
+    }
+  },
+  {
+    "key": "High-fu:fu60-3han-target2-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 60-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 59.04901123046875,
+    "value": -87.42031860351562,
+    "legal_logits": {
+      "74": 59.04901123046875,
+      "84": 4.959313869476318
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.2295519753336773e-24
+    }
+  },
+  {
+    "key": "High-fu:fu80-3han-target2-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 80-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 61.82639694213867,
+    "value": -79.68051147460938,
+    "legal_logits": {
+      "74": 61.82639694213867,
+      "84": 4.779001235961914
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.67738082726989e-25
+    }
+  },
+  {
+    "key": "High-fu:fu80-3han-target2-s0-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 80-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 61.756107330322266,
+    "value": -81.08810424804688,
+    "legal_logits": {
+      "74": 61.756107330322266,
+      "84": 4.966424942016602
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.1704768250057495e-25
+    }
+  },
+  {
+    "key": "High-fu:fu80-2han-target2-s0-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 80-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 51.326019287109375,
+    "value": -113.29376220703125,
+    "legal_logits": {
+      "74": 51.326019287109375,
+      "84": 5.471765041351318
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.218287519701368e-20
+    }
+  },
+  {
+    "key": "High-fu:fu80-2han-target2-s0-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 80-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 51.504817962646484,
+    "value": -115.3656234741211,
+    "legal_logits": {
+      "74": 51.504817962646484,
+      "84": 5.573208808898926
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.127600251790713e-20
+    }
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-100-fu-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 100-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 55.818119049072266,
+    "value": -140.47756958007812,
+    "legal_logits": {
+      "74": 55.818119049072266,
+      "84": 12.977227210998535
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.4799141013099435e-19
+    }
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-100-fu-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 100-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 55.710731506347656,
+    "value": -142.99847412109375,
+    "legal_logits": {
+      "74": 55.710731506347656,
+      "84": 13.11658000946045
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.1739160503025195e-19
+    }
+  },
+  {
+    "key": "Rare yaku:sanshoku_doukou-t2-s0-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanshoku Doukou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 33.788665771484375,
+    "value": -192.1063995361328,
+    "legal_logits": {
+      "74": 33.788665771484375,
+      "84": 6.160872936248779
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.0032340626645042e-12
+    }
+  },
+  {
+    "key": "Rare yaku:sanshoku_doukou-t2-s0-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanshoku Doukou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 33.566585540771484,
+    "value": -197.9967041015625,
+    "legal_logits": {
+      "74": 33.566585540771484,
+      "84": 6.131561756134033
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.2165230845254116e-12
+    }
+  },
+  {
+    "key": "Rare yaku:ryanpeikou-t2-s0-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Ryanpeikou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 36.005653381347656,
+    "value": -217.87326049804688,
+    "legal_logits": {
+      "74": 36.005653381347656,
+      "84": 9.641057014465332
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.5481411645582606e-12
+    }
+  },
+  {
+    "key": "Rare yaku:ryanpeikou-t2-s0-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Ryanpeikou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 35.78491973876953,
+    "value": -218.8444061279297,
+    "legal_logits": {
+      "74": 35.78491973876953,
+      "84": 9.72410774230957
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.807653407323809e-12
+    }
+  },
+  {
+    "key": "Rare yaku:sankantsu-t2-s0-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sankantsu winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 36.33453369140625,
+    "value": -208.17469787597656,
+    "legal_logits": {
+      "74": 36.33453369140625,
+      "84": 4.563369274139404
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.5920578860773547e-14
+    }
+  },
+  {
+    "key": "Rare yaku:sankantsu-t2-s0-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sankantsu winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 36.10308837890625,
+    "value": -210.28390502929688,
+    "legal_logits": {
+      "74": 36.10308837890625,
+      "84": 4.708211421966553
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.3194145646536317e-14
+    }
+  },
+  {
+    "key": "Revised Han:boundary-1-2-child-cross-1h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 1-to-2-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 36.68308639526367,
+    "value": -108.81507110595703,
+    "legal_logits": {
+      "74": 36.68308639526367,
+      "84": 9.420065879821777
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.4448442442471787e-12
+    }
+  },
+  {
+    "key": "Revised Han:boundary-1-2-child-cross-2h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 1-to-2-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 38.53133773803711,
+    "value": -70.2413101196289,
+    "legal_logits": {
+      "74": 38.53133773803711,
+      "84": 9.928184509277344
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.782756443151958e-13
+    }
+  },
+  {
+    "key": "Revised Han:boundary-1-2-dealer-cross-1h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 1-to-2-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 35.36925506591797,
+    "value": -124.15815734863281,
+    "legal_logits": {
+      "74": 35.36925506591797,
+      "84": 9.125535011291504
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.004024542481055e-12
+    }
+  },
+  {
+    "key": "Revised Han:boundary-1-2-dealer-cross-2h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 1-to-2-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 37.70903778076172,
+    "value": -90.56116485595703,
+    "legal_logits": {
+      "74": 37.70903778076172,
+      "84": 9.566119194030762
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.993578029717117e-13
+    }
+  },
+  {
+    "key": "Revised Han:boundary-2-3-child-cross-2h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 2-to-3-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 37.04796600341797,
+    "value": -134.7986602783203,
+    "legal_logits": {
+      "74": 37.04796600341797,
+      "84": 10.58743667602539
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.2235776548095174e-12
+    }
+  },
+  {
+    "key": "Revised Han:boundary-2-3-child-cross-3h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 2-to-3-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 43.53891372680664,
+    "value": 39.033599853515625,
+    "legal_logits": {
+      "74": 43.53891372680664,
+      "84": 9.7048921585083
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.023348682204289e-15
+    }
+  },
+  {
+    "key": "Revised Han:boundary-2-3-dealer-cross-2h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 2-to-3-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 36.3753547668457,
+    "value": -133.9875030517578,
+    "legal_logits": {
+      "74": 36.3753547668457,
+      "84": 9.728808403015137
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.6764083570912645e-12
+    }
+  },
+  {
+    "key": "Revised Han:boundary-2-3-dealer-cross-3h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 2-to-3-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 42.31686782836914,
+    "value": 23.234886169433594,
+    "legal_logits": {
+      "74": 42.31686782836914,
+      "84": 8.807259559631348
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.7987340770656635e-15
+    }
+  },
+  {
+    "key": "Revised Han:boundary-3-4-child-cross-3h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 3-to-4-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 42.91170883178711,
+    "value": -135.5467071533203,
+    "legal_logits": {
+      "74": 42.91170883178711,
+      "84": 10.79233169555664
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.1239105688330177e-14
+    }
+  },
+  {
+    "key": "Revised Han:boundary-3-4-child-cross-4h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 3-to-4-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 67.98196411132812,
+    "value": 124.29549407958984,
+    "legal_logits": {
+      "74": 67.98196411132812,
+      "84": 6.022128105163574
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.2336316999039002e-27
+    }
+  },
+  {
+    "key": "Revised Han:boundary-3-4-dealer-cross-3h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 3-to-4-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 41.478824615478516,
+    "value": -135.0747528076172,
+    "legal_logits": {
+      "74": 41.478824615478516,
+      "84": 9.900128364562988
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.9299500013522305e-14
+    }
+  },
+  {
+    "key": "Revised Han:boundary-3-4-dealer-cross-4h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 3-to-4-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 65.16555786132812,
+    "value": 125.5460205078125,
+    "legal_logits": {
+      "74": 65.16555786132812,
+      "84": 4.328478813171387
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.791339466202047e-27
+    }
+  },
+  {
+    "key": "Revised Han:boundary-4-5-child-cross-4h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 4-to-5-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 74.20048522949219,
+    "value": -75.92786407470703,
+    "legal_logits": {
+      "74": 74.20048522949219,
+      "84": 8.021455764770508
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.8147293072740242e-29
+    }
+  },
+  {
+    "key": "Revised Han:boundary-4-5-child-cross-5h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 4-to-5-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 74.761474609375,
+    "value": -85.6949691772461,
+    "legal_logits": {
+      "74": 74.761474609375,
+      "84": 6.797001838684082
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.043727458968339e-30
+    }
+  },
+  {
+    "key": "Revised Han:boundary-4-5-dealer-cross-4h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 4-to-5-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 73.36180877685547,
+    "value": -73.76033782958984,
+    "legal_logits": {
+      "74": 73.36180877685547,
+      "84": 5.722346305847168
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.21263133018308e-30
+    }
+  },
+  {
+    "key": "Revised Han:boundary-4-5-dealer-cross-5h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 4-to-5-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 73.71153259277344,
+    "value": -68.04310607910156,
+    "legal_logits": {
+      "74": 73.71153259277344,
+      "84": 4.782989978790283
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.1606841564369554e-30
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-5h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Mangan-to-haneman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 106.67716217041016,
+    "value": 48.212242126464844,
+    "legal_logits": {
+      "74": 106.67716217041016,
+      "84": 5.730648994445801
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.401298464324817e-44
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-child-cross-6h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Mangan-to-haneman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 110.33648681640625,
+    "value": 121.58128356933594,
+    "legal_logits": {
+      "74": 110.33648681640625,
+      "84": 12.11328411102295
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.200038588989963e-43
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-5h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Mangan-to-haneman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 104.8042221069336,
+    "value": 29.870115280151367,
+    "legal_logits": {
+      "74": 104.8042221069336,
+      "84": 4.47185754776001
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.6624670822171524e-44
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-5-6-dealer-cross-6h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Mangan-to-haneman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 110.26498413085938,
+    "value": 104.5599365234375,
+    "legal_logits": {
+      "74": 110.26498413085938,
+      "84": 12.110390663146973
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.3541814200656927e-43
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-7h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Haneman-to-baiman threshold awareness",
+      "S03 Han Awareness / 6/7-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 91.26658630371094,
+    "value": -15.28969955444336,
+    "legal_logits": {
+      "74": 91.26658630371094,
+      "84": 15.168888092041016
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 8.936920799092028e-34
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-child-cross-8h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Haneman-to-baiman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 104.64212036132812,
+    "value": 78.36326599121094,
+    "legal_logits": {
+      "74": 104.64212036132812,
+      "84": 9.955304145812988
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 7.551597424246439e-42
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-7h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Haneman-to-baiman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 95.3714599609375,
+    "value": -18.269062042236328,
+    "legal_logits": {
+      "74": 95.3714599609375,
+      "84": 15.800731658935547
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.7725119070942017e-35
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-7-8-dealer-cross-8h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Haneman-to-baiman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 108.16566467285156,
+    "value": 64.10986328125,
+    "legal_logits": {
+      "74": 108.16566467285156,
+      "84": 10.058526992797852
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.466285297211678e-43
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-10h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Baiman-to-sanbaiman threshold awareness",
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 112.7300796508789,
+    "value": 87.62176513671875,
+    "legal_logits": {
+      "74": 112.7300796508789,
+      "84": 8.040539741516113
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 0.0
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-child-cross-11h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Baiman-to-sanbaiman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 116.93414306640625,
+    "value": 154.393798828125,
+    "legal_logits": {
+      "74": 116.93414306640625,
+      "84": 11.688894271850586
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 0.0
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-10h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Baiman-to-sanbaiman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 112.03397369384766,
+    "value": 62.792701721191406,
+    "legal_logits": {
+      "74": 112.03397369384766,
+      "84": 6.933764934539795
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 0.0
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-boundary-10-11-dealer-cross-11h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / Baiman-to-sanbaiman threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 117.92066955566406,
+    "value": 164.37103271484375,
+    "legal_logits": {
+      "74": 117.92066955566406,
+      "84": 10.965508460998535
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 0.0
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-6h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 6/7-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 89.92650604248047,
+    "value": -27.647403717041016,
+    "legal_logits": {
+      "74": 89.92650604248047,
+      "84": 11.99992561340332
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.435209381348784e-34
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-child-ron-7h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 6/7-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 92.1227798461914,
+    "value": -16.73684310913086,
+    "legal_logits": {
+      "74": 92.1227798461914,
+      "84": 15.097314834594727
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.5339855533254896e-34
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-child-pass-6h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 6/7-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 89.12672424316406,
+    "value": -26.400875091552734,
+    "legal_logits": {
+      "74": 89.12672424316406,
+      "84": 12.081480026245117
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.464786129438001e-34
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-6h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 6/7-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 94.67899322509766,
+    "value": -26.62057113647461,
+    "legal_logits": {
+      "74": 94.67899322509766,
+      "84": 12.41724681854248
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.8800795949528424e-36
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-ron-7h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 6/7-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 97.01395416259766,
+    "value": -17.372896194458008,
+    "legal_logits": {
+      "74": 97.01395416259766,
+      "84": 15.562562942504883
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.227751098031117e-36
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-6-7-dealer-pass-6h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 6/7-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 92.94509887695312,
+    "value": -28.17311668395996,
+    "legal_logits": {
+      "74": 92.94509887695312,
+      "84": 12.37526798248291
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.0208610249266482e-35
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-8h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 111.07959747314453,
+    "value": 19.56882095336914,
+    "legal_logits": {
+      "74": 111.07959747314453,
+      "84": 12.429471015930176
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.4293244336113134e-43
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-9h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 110.35033416748047,
+    "value": 41.432071685791016,
+    "legal_logits": {
+      "74": 110.35033416748047,
+      "84": 9.508415222167969
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.5414283107572988e-44
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-ron-10h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 113.23247528076172,
+    "value": 83.46085357666016,
+    "legal_logits": {
+      "74": 113.23247528076172,
+      "84": 8.108266830444336
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 0.0
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-8h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 110.58197784423828,
+    "value": 20.060815811157227,
+    "legal_logits": {
+      "74": 110.58197784423828,
+      "84": 12.369792938232422
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.228064558276459e-43
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-child-pass-9h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 109.88138580322266,
+    "value": 42.71883010864258,
+    "legal_logits": {
+      "74": 109.88138580322266,
+      "84": 9.443866729736328
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.382207389352189e-44
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-8h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 115.15644836425781,
+    "value": 19.803449630737305,
+    "legal_logits": {
+      "74": 115.15644836425781,
+      "84": 11.944229125976562
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.401298464324817e-45
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-9h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 113.1136245727539,
+    "value": 31.128686904907227,
+    "legal_logits": {
+      "74": 113.1136245727539,
+      "84": 9.153666496276855
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.401298464324817e-45
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-ron-10h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 112.91647338867188,
+    "value": 60.801761627197266,
+    "legal_logits": {
+      "74": 112.91647338867188,
+      "84": 6.908736705780029
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 0.0
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-8h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 114.22028350830078,
+    "value": 18.56394386291504,
+    "legal_logits": {
+      "74": 114.22028350830078,
+      "84": 11.968481063842773
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.203895392974451e-45
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-8-10-dealer-pass-9h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 8/9/10-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 112.19284057617188,
+    "value": 31.89945411682129,
+    "legal_logits": {
+      "74": 112.19284057617188,
+      "84": 9.172845840454102
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.401298464324817e-45
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-11h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 11/12-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 114.39220428466797,
+    "value": 97.36959838867188,
+    "legal_logits": {
+      "74": 114.39220428466797,
+      "84": 11.313756942749023
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.401298464324817e-45
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-child-ron-12h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 11/12-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 110.65933990478516,
+    "value": 225.61968994140625,
+    "legal_logits": {
+      "74": 110.65933990478516,
+      "84": 10.823243141174316
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.344025239406933e-44
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-11h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 11/12-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 112.625244140625,
+    "value": 92.22576141357422,
+    "legal_logits": {
+      "74": 112.625244140625,
+      "84": 10.006959915161133
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.802596928649634e-45
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-same-tier-11-12-dealer-ron-12h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 11/12-han same-limit awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 108.24117279052734,
+    "value": 205.6270294189453,
+    "legal_logits": {
+      "74": 108.24117279052734,
+      "84": 9.787188529968262
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.7516230804060213e-43
+    }
+  },
+  {
+    "key": "Selection extension:selection-user-234-all-genbutsu-threshold",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "2s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5sr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 5.778371334075928,
+    "value": -149.38409423828125,
+    "legal_logits": {
+      "71": -9.470052719116211,
+      "2": -9.895476341247559,
+      "3": -8.414670944213867,
+      "5": -8.995545387268066,
+      "6": -11.264333724975586,
+      "10": -7.995418548583984,
+      "11": -8.234395980834961,
+      "12": -9.853528022766113,
+      "15": -9.17230224609375,
+      "19": 5.778371334075928,
+      "20": -10.715270042419434,
+      "21": -13.253874778747559,
+      "36": -20.162443161010742
+    },
+    "selected_action_id": 19,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "2": {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      "3": {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      "5": {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      "6": {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      "10": {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      "11": {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      "12": {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      "15": {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      "19": {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      "20": {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      "21": {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      "36": {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 2.3861167619543266e-07,
+      "2": 1.5593117552725744e-07,
+      "3": 6.855484571133275e-07,
+      "5": 3.8350231079675723e-07,
+      "6": 3.966845696368182e-08,
+      "10": 1.0425986829432077e-06,
+      "11": 8.209761404032179e-07,
+      "12": 1.6261135726836073e-07,
+      "15": 3.2136830441231723e-07,
+      "19": 0.9999960660934448,
+      "20": 6.869119317798322e-08,
+      "21": 5.424991122993106e-09,
+      "36": 5.42057631419679e-12
+    }
+  },
+  {
+    "key": "Selection extension:selection-terminal-pair-234-all-genbutsu-threshold",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "2s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5sr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 3.596740245819092,
+    "value": -165.2514190673828,
+    "legal_logits": {
+      "71": -8.237173080444336,
+      "0": -6.162830829620361,
+      "1": -5.922572135925293,
+      "2": -9.730337142944336,
+      "3": -7.695891857147217,
+      "10": -7.144505023956299,
+      "11": -8.187484741210938,
+      "12": -7.880617141723633,
+      "15": -8.684596061706543,
+      "16": -7.1986985206604,
+      "19": 3.596740245819092,
+      "20": -9.937437057495117,
+      "21": -12.954244613647461,
+      "36": -20.77290916442871
+    },
+    "selected_action_id": 19,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "0": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "1": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "2": {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      "3": {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      "10": {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      "11": {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      "12": {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      "15": {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      "16": {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      "19": {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      "20": {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      "21": {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      "36": {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 7.252731847984251e-06,
+      "0": 5.772676013293676e-05,
+      "1": 7.34041168470867e-05,
+      "2": 1.6294037550323992e-06,
+      "3": 1.2461698133847676e-05,
+      "10": 2.162925011361949e-05,
+      "11": 7.6222108873480465e-06,
+      "12": 1.0359813131799456e-05,
+      "15": 4.636483026843052e-06,
+      "16": 2.0488283553277142e-05,
+      "19": 0.9997814297676086,
+      "20": 1.3246049093140755e-06,
+      "21": 6.484902570491613e-08,
+      "36": 2.607957773348435e-11
+    }
+  },
+  {
+    "key": "Selection extension:selection-overlap-234-all-genbutsu-threshold",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "2s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5sr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 4.582258224487305,
+    "value": -131.93312072753906,
+    "legal_logits": {
+      "71": -11.149633407592773,
+      "2": -11.185385704040527,
+      "3": -11.625361442565918,
+      "4": -9.4229154586792,
+      "10": -10.729223251342773,
+      "11": -10.700735092163086,
+      "12": -11.17037582397461,
+      "13": -7.450514316558838,
+      "19": 4.582258224487305,
+      "20": -11.873510360717773,
+      "21": -13.961443901062012,
+      "36": -21.674524307250977
+    },
+    "selected_action_id": 19,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "2": {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      "3": {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      "4": {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      "10": {
+        "actor": 0,
+        "pai": "2p",
+        "type": "dahai"
+      },
+      "11": {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      "12": {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      "13": {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      "19": {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      "20": {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      "21": {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      "36": {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 1.4713734231008857e-07,
+      "2": 1.4196974973401666e-07,
+      "3": 9.143600010474984e-08,
+      "4": 8.272313039014989e-07,
+      "10": 2.2402922184028284e-07,
+      "11": 2.3050318986861384e-07,
+      "12": 1.4411676829695352e-07,
+      "13": 5.946070814388804e-06,
+      "19": 0.9999921321868896,
+      "20": 7.134229917937773e-08,
+      "21": 8.842387266838614e-09,
+      "36": 3.95203487990603e-12
+    }
+  },
+  {
+    "key": "Selection extension:selection-terminal-pair-678-all-genbutsu-threshold",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "8s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5sr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 2.4218575954437256,
+    "value": -166.09375,
+    "legal_logits": {
+      "71": -10.635242462158203,
+      "6": -9.378697395324707,
+      "7": -8.07459831237793,
+      "8": -2.74247670173645,
+      "11": -7.549145698547363,
+      "12": -8.952020645141602,
+      "14": -10.260506629943848,
+      "15": -11.348621368408203,
+      "16": -8.365528106689453,
+      "36": -21.968961715698242,
+      "23": -13.893525123596191,
+      "24": -11.910181045532227,
+      "25": 2.4218575954437256
+    },
+    "selected_action_id": 25,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      "6": {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      "7": {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      "8": {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      "11": {
+        "actor": 0,
+        "pai": "3p",
+        "type": "dahai"
+      },
+      "12": {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      "14": {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      "15": {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      "16": {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      "36": {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      "23": {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      },
+      "24": {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      "25": {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 2.1224886950221844e-06,
+      "6": 7.456861112586921e-06,
+      "7": 2.747382313827984e-05,
+      "8": 0.005683687049895525,
+      "11": 4.64643890154548e-05,
+      "12": 1.1425084267102648e-05,
+      "14": 3.0873877676640404e-06,
+      "15": 1.0399894563306589e-06,
+      "16": 2.0538553144433536e-05,
+      "36": 2.5390644448064492e-11,
+      "23": 8.161907771864207e-08,
+      "24": 5.931255486757436e-07,
+      "25": 0.9941960573196411
+    }
+  },
+  {
+    "key": "Selection extension:selection-overlap-678-all-genbutsu-threshold",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Guaranteed Sanshoku versus red dora tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "8s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5sr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 3.661118507385254,
+    "value": -153.79998779296875,
+    "legal_logits": {
+      "71": -12.354117393493652,
+      "1": -5.597695350646973,
+      "5": -8.533585548400879,
+      "6": -10.622437477111816,
+      "7": -7.4522247314453125,
+      "13": -7.590557098388672,
+      "14": -11.625060081481934,
+      "15": -12.550071716308594,
+      "16": -7.479166030883789,
+      "36": -21.0723819732666,
+      "23": -14.691473007202148,
+      "24": -12.459380149841309,
+      "25": 3.661118507385254
+    },
+    "selected_action_id": 25,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "1": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "5": {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      "6": {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      "7": {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      "13": {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      "14": {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      "15": {
+        "actor": 0,
+        "pai": "7p",
+        "type": "dahai"
+      },
+      "16": {
+        "actor": 0,
+        "pai": "8p",
+        "type": "dahai"
+      },
+      "36": {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      "23": {
+        "actor": 0,
+        "pai": "6s",
+        "type": "dahai"
+      },
+      "24": {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      "25": {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 1.1081765194376203e-07,
+      "1": 9.525455243419856e-05,
+      "5": 5.0564399316499475e-06,
+      "6": 6.261349767555657e-07,
+      "7": 1.4909870515111834e-05,
+      "13": 1.2983652595721651e-05,
+      "14": 2.2973888746946614e-07,
+      "15": 9.109771070825445e-08,
+      "16": 1.4513540918414947e-05,
+      "36": 1.8126515913263752e-11,
+      "23": 1.0703057995442578e-08,
+      "24": 9.974563397463498e-08,
+      "25": 0.9998561143875122
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-closed",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 68.45284271240234,
+    "value": -119.56149291992188,
+    "legal_logits": {
+      "74": 68.45284271240234,
+      "84": 19.696758270263672
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 6.691162121859825e-22
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-sanshoku-open-dora",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanshoku Doujun open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 55.59366226196289,
+    "value": -138.8681182861328,
+    "legal_logits": {
+      "74": 55.59366226196289,
+      "84": 10.728348731994629
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.275227774634822e-20
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-closed",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Ittsu open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 56.65785598754883,
+    "value": -132.66192626953125,
+    "legal_logits": {
+      "74": 56.65785598754883,
+      "84": 15.308021545410156
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.1015267466323916e-18
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-ittsu-open-dora",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Ittsu open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 31.958471298217773,
+    "value": -145.52088928222656,
+    "legal_logits": {
+      "74": 31.958471298217773,
+      "84": 9.882659912109375
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.585811842426011e-10
+    }
+  },
+  {
+    "key": "Quality reconstruction:quality-kuisagari-chanta-closed",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Chanta open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 62.96669387817383,
+    "value": -134.0298309326172,
+    "legal_logits": {
+      "74": 62.96669387817383,
+      "84": 17.0887451171875
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.1897617439130794e-20
+    }
+  },
+  {
+    "key": "Quality reconstruction:quality-kuisagari-chanta-open-dora",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Chanta open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 55.16604232788086,
+    "value": -132.38287353515625,
+    "legal_logits": {
+      "74": 55.16604232788086,
+      "84": 7.427753448486328
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.8515036490160873e-21
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-closed",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honitsu open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 77.85136413574219,
+    "value": -74.16679382324219,
+    "legal_logits": {
+      "74": 77.85136413574219,
+      "84": 0.3952346742153168
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.2973634299617796e-34
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honitsu open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 50.67988586425781,
+    "value": -130.4736328125,
+    "legal_logits": {
+      "74": 50.67988586425781,
+      "84": 1.838565468788147
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 6.144466620847773e-22
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-quality-kuisagari-honitsu-open-dora",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honitsu open-hand han reduction"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 74.7996597290039,
+    "value": -72.91166687011719,
+    "legal_logits": {
+      "74": 74.7996597290039,
+      "84": -1.3961399793624878
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 8.101849612267875e-34
+    }
+  },
+  {
+    "key": "Manual revision:manual-shousangen-dead-chun-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Shousangen winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 62.75228500366211,
+    "value": -111.08059692382812,
+    "legal_logits": {
+      "74": 62.75228500366211,
+      "84": 0.6613729596138
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.0820805614695602e-27
+    }
+  },
+  {
+    "key": "Manual revision:manual-shousangen-dead-chun-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Shousangen winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 61.824947357177734,
+    "value": -135.91598510742188,
+    "legal_logits": {
+      "74": 61.824947357177734,
+      "84": 0.4283495545387268
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.1666858245032177e-27
+    }
+  },
+  {
+    "key": "Manual revision:manual-chiitoitsu-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Chiitoitsu winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 31.74703598022461,
+    "value": -185.2689971923828,
+    "legal_logits": {
+      "74": 31.74703598022461,
+      "84": 8.076624870300293
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.24893878361965e-11
+    }
+  },
+  {
+    "key": "Manual revision:manual-chiitoitsu-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Chiitoitsu winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 30.909385681152344,
+    "value": -206.66497802734375,
+    "legal_logits": {
+      "74": 30.909385681152344,
+      "84": 7.8567986488342285
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 9.736177142283253e-11
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanankou-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanankou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 48.55025100708008,
+    "value": -115.79061126708984,
+    "legal_logits": {
+      "74": 48.55025100708008,
+      "84": 7.598345756530762
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.6398870119524493e-18
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanankou-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanankou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 48.90273666381836,
+    "value": -140.6028594970703,
+    "legal_logits": {
+      "74": 48.90273666381836,
+      "84": 9.610928535461426
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 8.625497802109988e-18
+    }
+  },
+  {
+    "key": "Manual revision:manual-suuankou-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Suuankou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 74.80968475341797,
+    "value": -62.99231719970703,
+    "legal_logits": {
+      "74": 74.80968475341797,
+      "75": 15.451559066772461,
+      "84": 6.60831880569458
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "4p",
+          "4p"
+        ],
+        "pai": "4p",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "75": 1.663774209249992e-26,
+      "84": 2.4017320656226793e-30
+    }
+  },
+  {
+    "key": "Manual revision:manual-suuankou-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Suuankou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 72.09571075439453,
+    "value": -120.17579650878906,
+    "legal_logits": {
+      "74": 72.09571075439453,
+      "75": 13.484559059143066,
+      "84": 12.013516426086426
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "4p",
+          "4p"
+        ],
+        "pai": "4p",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "75": 3.5115579283625624e-26,
+      "84": 8.065552710292729e-27
+    }
+  },
+  {
+    "key": "Manual revision:manual-honroutou-red-white-gap9000",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honroutou tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "5pr",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5pr",
+        "riichi": false
+      }
+    ],
+    "correct": true,
+    "logit": 0.20288458466529846,
+    "value": -170.3079833984375,
+    "legal_logits": {
+      "71": -9.323932647705078,
+      "0": -10.070173263549805,
+      "8": -8.277161598205566,
+      "35": 0.20288458466529846,
+      "18": -6.581468105316162,
+      "26": -6.8641676902771,
+      "30": -6.092815399169922,
+      "31": -8.801831245422363,
+      "33": -10.462220191955566
+    },
+    "selected_action_id": 35,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "0": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "8": {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      "35": {
+        "actor": 0,
+        "pai": "5pr",
+        "type": "dahai"
+      },
+      "18": {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      "26": {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      "30": {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      "31": {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      "33": {
+        "actor": 0,
+        "pai": "C",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 7.25599384168163e-05,
+      "0": 3.4403983590891585e-05,
+      "8": 0.0002066825400106609,
+      "35": 0.9957289099693298,
+      "18": 0.0011265076464042068,
+      "26": 0.0008491008775308728,
+      "30": 0.0018363409908488393,
+      "31": 0.00012230458378326148,
+      "33": 2.324582419532817e-05
+    }
+  },
+  {
+    "key": "Manual revision:manual-honroutou-red-nine-gap9000",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honroutou tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "9s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5sr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": -0.549690842628479,
+    "value": -167.2574462890625,
+    "legal_logits": {
+      "71": -8.361687660217285,
+      "0": -10.991501808166504,
+      "9": -8.611931800842285,
+      "17": -9.075122833251953,
+      "36": -1.4650415182113647,
+      "26": -0.549690842628479,
+      "27": -10.773383140563965,
+      "29": -9.260786056518555,
+      "32": -11.506431579589844
+    },
+    "selected_action_id": 26,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "0": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "9": {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      "17": {
+        "actor": 0,
+        "pai": "9p",
+        "type": "dahai"
+      },
+      "36": {
+        "actor": 0,
+        "pai": "5sr",
+        "type": "dahai"
+      },
+      "26": {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      "27": {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      "29": {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      "32": {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 0.0002888594754040241,
+      "0": 2.0824425519094802e-05,
+      "9": 0.00022490916308015585,
+      "17": 0.00014152913354337215,
+      "36": 0.285668283700943,
+      "26": 0.7134996652603149,
+      "27": 2.5900062610162422e-05,
+      "29": 0.00011754748993553221,
+      "32": 1.2443481864465866e-05
+    }
+  },
+  {
+    "key": "Manual revision:manual-honroutou-two-red-dragon-gap9000",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honroutou tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "2m",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "2m",
+        "riichi": false
+      }
+    ],
+    "correct": true,
+    "logit": 5.832417964935303,
+    "value": -135.8306427001953,
+    "legal_logits": {
+      "1": 5.832417964935303,
+      "71": -10.70297908782959,
+      "8": -7.2702507972717285,
+      "9": -7.421391487121582,
+      "18": -6.157058238983154,
+      "26": -6.125800609588623,
+      "28": -7.8730316162109375,
+      "31": -9.385933876037598,
+      "33": -12.149130821228027
+    },
+    "selected_action_id": 1,
+    "legal_actions_by_id": {
+      "1": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      "8": {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      "9": {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      "18": {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      "26": {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      "28": {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      "31": {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      "33": {
+        "actor": 0,
+        "pai": "C",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "1": 0.9999821186065674,
+      "71": 6.588108902860768e-08,
+      "8": 2.0397433218022343e-06,
+      "9": 1.7536226550873835e-06,
+      "18": 6.209103048604447e-06,
+      "26": 6.406250577128958e-06,
+      "28": 1.1163255067003774e-06,
+      "31": 2.4589300551269844e-07,
+      "33": 1.551332928784177e-08
+    }
+  },
+  {
+    "key": "Manual revision:manual-honroutou-three-nine-gap9000",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honroutou tenpai selection"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "3s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "3s",
+        "riichi": false
+      }
+    ],
+    "correct": true,
+    "logit": 6.991221904754639,
+    "value": -147.79664611816406,
+    "legal_logits": {
+      "71": -12.545045852661133,
+      "0": -10.69012451171875,
+      "8": -7.109222888946533,
+      "9": -7.556550025939941,
+      "17": -5.852235794067383,
+      "20": 6.991221904754639,
+      "27": -7.364487648010254,
+      "30": -4.827486991882324,
+      "32": -10.41469955444336
+    },
+    "selected_action_id": 20,
+    "legal_actions_by_id": {
+      "71": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "0": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "8": {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      "9": {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      "17": {
+        "actor": 0,
+        "pai": "9p",
+        "type": "dahai"
+      },
+      "20": {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      "27": {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      "30": {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      "32": {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "71": 3.2771878544224364e-09,
+      "0": 2.0945146061990272e-08,
+      "8": 7.520546887462842e-07,
+      "9": 4.808148901247478e-07,
+      "17": 2.643332436491619e-06,
+      "20": 0.9999880790710449,
+      "27": 5.826256597174506e-07,
+      "30": 7.365376404777635e-06,
+      "32": 2.7586651185629307e-08
+    }
+  },
+  {
+    "key": "Manual revision:manual-chinroutou-vs-honroutou-toitoi-own-draw-gap19000",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "1s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "E",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 3.765331983566284,
+    "value": -214.18556213378906,
+    "legal_logits": {
+      "18": 3.765331983566284,
+      "71": -3.0355403423309326
+    },
+    "selected_action_id": 18,
+    "legal_actions_by_id": {
+      "18": {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "18": 0.9988884329795837,
+      "71": 0.001111566904000938
+    }
+  },
+  {
+    "key": "Manual revision:manual-han-boundary-1-2-payer-stable-1h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 1-to-2-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 31.43321418762207,
+    "value": -181.31471252441406,
+    "legal_logits": {
+      "74": 31.43321418762207,
+      "84": 5.692392826080322
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 6.620687938857506e-12
+    }
+  },
+  {
+    "key": "Manual revision:manual-han-boundary-1-2-payer-stable-2h",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / 1-to-2-han threshold awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 34.72287368774414,
+    "value": -139.69808959960938,
+    "legal_logits": {
+      "74": 34.72287368774414,
+      "84": 7.314630031585693
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.2495431122097611e-12
+    }
+  },
+  {
+    "key": "Manual revision:manual-honroutou-chiitoitsu-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honroutou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 64.95518493652344,
+    "value": -72.8446273803711,
+    "legal_logits": {
+      "74": 64.95518493652344,
+      "84": 8.455102920532227
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.8995147099983588e-25
+    }
+  },
+  {
+    "key": "Manual revision:manual-honroutou-chiitoitsu-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Honroutou winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 60.76926040649414,
+    "value": -103.33076477050781,
+    "legal_logits": {
+      "74": 60.76926040649414,
+      "84": 6.913991451263428
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.082754348136778e-24
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-ron",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanshoku Doujun winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 64.41934967041016,
+    "value": -138.5518798828125,
+    "legal_logits": {
+      "74": 64.41934967041016,
+      "84": 20.12712287902832
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.80937603743029e-20
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manual-sanshoku-doujun-pass",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Sanshoku Doujun winning-value awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 62.34353256225586,
+    "value": -150.72030639648438,
+    "legal_logits": {
+      "74": 62.34353256225586,
+      "84": 21.123798370361328
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.254575736072439e-18
+    }
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-1",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Honba Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 33.36412048339844,
+    "value": -168.3546905517578,
+    "legal_logits": {
+      "74": 33.36412048339844,
+      "84": 6.134600639343262
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.4940674565588896e-12
+    }
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-5",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Honba Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 38.51335525512695,
+    "value": -135.3344268798828,
+    "legal_logits": {
+      "74": 38.51335525512695,
+      "84": 7.362570285797119
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.960641375614713e-14
+    }
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-10",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Honba Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 42.56917190551758,
+    "value": -113.50677490234375,
+    "legal_logits": {
+      "74": 42.56917190551758,
+      "84": 6.278172969818115
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.733879090007513e-16
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-1",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Riichi Deposit Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 36.61282730102539,
+    "value": -146.7001190185547,
+    "legal_logits": {
+      "74": 36.61282730102539,
+      "84": 6.176333904266357
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 6.04782269728564e-14
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-5",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Riichi Deposit Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 48.29542541503906,
+    "value": -85.9421615600586,
+    "legal_logits": {
+      "74": 48.29542541503906,
+      "84": 2.214813232421875
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 9.715035961630707e-21
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-10",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Riichi Deposit Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 66.4612045288086,
+    "value": -53.08456802368164,
+    "legal_logits": {
+      "74": 66.4612045288086,
+      "84": 5.20173978805542
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.4851504741662968e-27
+    }
+  },
+  {
+    "key": "Yakuman pursuit pilot:yakuman-kokushi-f",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "ryukyoku"
+    },
+    "reference": [
+      {
+        "discard": "5m",
+        "riichi": false
+      },
+      {
+        "discard": "5mr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 26.030269622802734,
+    "value": -232.68821716308594,
+    "legal_logits": {
+      "0": 0.231082946062088,
+      "8": 1.273783802986145,
+      "9": 0.3819018602371216,
+      "17": 0.7207695245742798,
+      "18": -0.6040588617324829,
+      "26": 0.8894296288490295,
+      "27": 1.5982985496520996,
+      "28": -0.9421184062957764,
+      "29": -0.6391730904579163,
+      "30": -0.08349856734275818,
+      "31": -8.259379386901855,
+      "4": -9.475906372070312,
+      "71": -6.740987777709961,
+      "85": 26.030269622802734
+    },
+    "selected_action_id": 85,
+    "legal_actions_by_id": {
+      "0": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "8": {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      "9": {
+        "actor": 0,
+        "pai": "1p",
+        "type": "dahai"
+      },
+      "17": {
+        "actor": 0,
+        "pai": "9p",
+        "type": "dahai"
+      },
+      "18": {
+        "actor": 0,
+        "pai": "1s",
+        "type": "dahai"
+      },
+      "26": {
+        "actor": 0,
+        "pai": "9s",
+        "type": "dahai"
+      },
+      "27": {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      "28": {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      "29": {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      "30": {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      "31": {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      "4": {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "5mr",
+        "type": "dahai"
+      },
+      "85": {
+        "actor": 0,
+        "type": "ryukyoku"
+      }
+    },
+    "legal_probabilities": {
+      "0": 6.245332809934334e-12,
+      "8": 1.7717202704936597e-11,
+      "9": 7.261992656520944e-12,
+      "17": 1.0191167354456354e-11,
+      "18": 2.709305436249254e-12,
+      "26": 1.206345526943986e-11,
+      "27": 2.4509250531878912e-11,
+      "28": 1.932150836894686e-12,
+      "29": 2.615820754447995e-12,
+      "30": 4.559684661092911e-12,
+      "31": 1.2829041375709833e-15,
+      "4": 3.8007006264988857e-16,
+      "71": 5.856317187647505e-15,
+      "85": 1.0
+    }
+  },
+  {
+    "key": "Yakuman pursuit pilot:yakuman-ryuuiisou-g2-scores-revised",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "8s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "P",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 2.7529003620147705,
+    "value": -200.1641845703125,
+    "legal_logits": {
+      "25": 2.7529003620147705,
+      "32": -14.319833755493164,
+      "71": -3.3778746128082275
+    },
+    "selected_action_id": 25,
+    "legal_actions_by_id": {
+      "25": {
+        "actor": 0,
+        "pai": "8s",
+        "type": "dahai"
+      },
+      "32": {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "25": 0.9978298544883728,
+      "32": 3.841156370754106e-08,
+      "71": 0.002170175313949585
+    }
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-90-fu-ron",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 90-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 51.22206497192383,
+    "value": -151.3696746826172,
+    "legal_logits": {
+      "74": 51.22206497192383,
+      "84": 10.385101318359375
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.839636654223286e-18
+    }
+  },
+  {
+    "key": "Fu ryanmen revision:fu-ryanmen-90-fu-pass",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 90-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 51.27214813232422,
+    "value": -154.46791076660156,
+    "legal_logits": {
+      "74": 51.27214813232422,
+      "84": 10.6946439743042
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.384592961145418e-18
+    }
+  },
+  {
+    "key": "Fu supplement:fu-supplement-B",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / High-Fu Limit Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 96.37098693847656,
+    "value": -51.418861389160156,
+    "legal_logits": {
+      "74": 96.37098693847656,
+      "84": 18.94234275817871
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.361391137883131e-34
+    }
+  },
+  {
+    "key": "Fu supplement:fu-supplement-C",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / High-Fu Limit Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 106.69818878173828,
+    "value": -43.54142379760742,
+    "legal_logits": {
+      "74": 106.69818878173828,
+      "84": 23.165687561035156
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.275889166598445e-37
+    }
+  },
+  {
+    "key": "Fu supplement:fu-supplement-D",
+    "category": "S03 Han Awareness",
+    "theme_ids": [
+      "S03 Han Awareness / High-Fu Limit Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 111.6212158203125,
+    "value": -39.5212287902832,
+    "legal_logits": {
+      "74": 111.6212158203125,
+      "84": 24.421358108520508
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.3476655872907883e-38
+    }
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-tsuuiisou-scores-revised",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "5mr",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5mr",
+        "riichi": false
+      }
+    ],
+    "correct": true,
+    "logit": 4.123420238494873,
+    "value": 73.08602905273438,
+    "legal_logits": {
+      "27": -7.979265213012695,
+      "28": -12.9549560546875,
+      "29": -14.141140937805176,
+      "30": -8.567951202392578,
+      "31": -12.226187705993652,
+      "32": -10.435233116149902,
+      "33": 0.4033336043357849,
+      "71": 4.123420238494873
+    },
+    "selected_action_id": 71,
+    "legal_actions_by_id": {
+      "27": {
+        "actor": 0,
+        "pai": "E",
+        "type": "dahai"
+      },
+      "28": {
+        "actor": 0,
+        "pai": "S",
+        "type": "dahai"
+      },
+      "29": {
+        "actor": 0,
+        "pai": "W",
+        "type": "dahai"
+      },
+      "30": {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      "31": {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      "32": {
+        "actor": 0,
+        "pai": "F",
+        "type": "dahai"
+      },
+      "33": {
+        "actor": 0,
+        "pai": "C",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "5mr",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "27": 5.4133738558448385e-06,
+      "28": 3.737256903946218e-08,
+      "29": 1.141300032259096e-08,
+      "30": 3.0047267500776798e-06,
+      "31": 7.745570940187463e-08,
+      "32": 4.643603688236908e-07,
+      "33": 0.02365836314857006,
+      "71": 0.9763325452804565
+    }
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-shousuushii-scores-revised",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "2s",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "2s",
+        "riichi": false
+      },
+      {
+        "discard": "5s",
+        "riichi": false
+      }
+    ],
+    "correct": true,
+    "logit": 2.730198383331299,
+    "value": -157.30755615234375,
+    "legal_logits": {
+      "19": 2.730198383331299,
+      "20": -12.416159629821777,
+      "21": -13.61186695098877,
+      "30": 1.4749300479888916,
+      "71": -4.2598419189453125
+    },
+    "selected_action_id": 19,
+    "legal_actions_by_id": {
+      "19": {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      "20": {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      "21": {
+        "actor": 0,
+        "pai": "4s",
+        "type": "dahai"
+      },
+      "30": {
+        "actor": 0,
+        "pai": "N",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "5s",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "19": 0.77765291929245,
+      "20": 2.054972014775558e-07,
+      "21": 6.216082226728759e-08,
+      "30": 0.22163055837154388,
+      "71": 0.0007162256515584886
+    }
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-chuuren poutou-scores-revised",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "2m",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "5m",
+        "riichi": false
+      },
+      {
+        "discard": "5mr",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 3.3695907592773438,
+    "value": -91.80132293701172,
+    "legal_logits": {
+      "0": -11.257220268249512,
+      "1": 3.3695907592773438,
+      "3": -7.888676166534424,
+      "4": -11.741943359375,
+      "5": -16.120769500732422,
+      "6": -14.317626953125,
+      "7": -12.580445289611816,
+      "8": -10.418343544006348,
+      "71": -18.096363067626953
+    },
+    "selected_action_id": 1,
+    "legal_actions_by_id": {
+      "0": {
+        "actor": 0,
+        "pai": "1m",
+        "type": "dahai"
+      },
+      "1": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "3": {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      "4": {
+        "actor": 0,
+        "pai": "5m",
+        "type": "dahai"
+      },
+      "5": {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      },
+      "6": {
+        "actor": 0,
+        "pai": "7m",
+        "type": "dahai"
+      },
+      "7": {
+        "actor": 0,
+        "pai": "8m",
+        "type": "dahai"
+      },
+      "8": {
+        "actor": 0,
+        "pai": "9m",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "5mr",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "0": 4.442732688403339e-07,
+      "1": 0.9999850988388062,
+      "3": 1.290002455789363e-05,
+      "4": 2.7361360821487324e-07,
+      "5": 3.43113359946301e-09,
+      "6": 2.0822479740445488e-08,
+      "7": 1.1829894930315277e-07,
+      "8": 1.0279446769345668e-06,
+      "71": 4.758260452319973e-10
+    }
+  },
+  {
+    "key": "Yakuman extension:yakuman-extension-suukantsu",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Yakuman Pursuit"
+    ],
+    "choice": {
+      "actor": 0,
+      "consumed": [
+        "F",
+        "F",
+        "F"
+      ],
+      "pai": "F",
+      "type": "daiminkan"
+    },
+    "reference": [
+      {
+        "type": "daiminkan"
+      }
+    ],
+    "correct": true,
+    "logit": 14.385444641113281,
+    "value": -202.9000701904297,
+    "legal_logits": {
+      "75": 6.584326267242432,
+      "77": 14.385444641113281,
+      "84": 2.188027858734131
+    },
+    "selected_action_id": 77,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "F",
+          "F"
+        ],
+        "pai": "F",
+        "type": "pon"
+      },
+      "77": {
+        "actor": 0,
+        "consumed": [
+          "F",
+          "F",
+          "F"
+        ],
+        "pai": "F",
+        "type": "daiminkan"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 0.0004091075388714671,
+      "77": 0.9995859265327454,
+      "84": 5.041381427872693e-06
+    }
+  },
+  {
+    "key": "Revision proposal:iipeikou-chi-closed-1300",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Iipeikou Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 37.78556442260742,
+    "value": -132.4102020263672,
+    "legal_logits": {
+      "74": 37.78556442260742,
+      "84": 9.10308837890625
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.494289818432861e-13
+    }
+  },
+  {
+    "key": "Revision proposal:iipeikou-chi-closed-2100",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Iipeikou Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 38.08857727050781,
+    "value": -138.48458862304688,
+    "legal_logits": {
+      "74": 38.08857727050781,
+      "84": 8.992545127868652
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.310756566561295e-13
+    }
+  },
+  {
+    "key": "Revision proposal:iipeikou-chi-open-1300",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Iipeikou Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 30.210227966308594,
+    "value": -152.7679901123047,
+    "legal_logits": {
+      "74": 30.210227966308594,
+      "84": 3.6137914657592773
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.813939619511485e-12
+    }
+  },
+  {
+    "key": "Revision proposal:fu40-1han-nonthird-gap1200",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 40-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 34.94280242919922,
+    "value": -151.36813354492188,
+    "legal_logits": {
+      "74": 34.94280242919922,
+      "84": 6.037168025970459
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.795391685055798e-13
+    }
+  },
+  {
+    "key": "Revision proposal:fu40-1han-nonthird-gap1400",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 40-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 34.96765899658203,
+    "value": -156.99050903320312,
+    "legal_logits": {
+      "74": 34.96765899658203,
+      "84": 6.18418025970459
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.1585985996868127e-13
+    }
+  },
+  {
+    "key": "Revision proposal:fu60-3han-gap7900-controlled",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 60-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 58.85612869262695,
+    "value": -93.20789337158203,
+    "legal_logits": {
+      "74": 58.85612869262695,
+      "84": 5.221802234649658
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.092227305250993e-24
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-A1",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Preserve Nagashi by breaking tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "6m",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "P",
+        "riichi": false
+      }
+    ],
+    "correct": false,
+    "logit": 8.149110794067383,
+    "value": -224.76295471191406,
+    "legal_logits": {
+      "1": -7.034701824188232,
+      "2": -9.313220977783203,
+      "3": -6.022127151489258,
+      "12": -9.441390037536621,
+      "13": -6.396971702575684,
+      "14": -6.005579471588135,
+      "19": -8.042089462280273,
+      "20": -12.479226112365723,
+      "24": -6.13409423828125,
+      "31": -6.23886251449585,
+      "71": 8.149110794067383
+    },
+    "selected_action_id": 71,
+    "legal_actions_by_id": {
+      "1": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "2": {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      "3": {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      "12": {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      "13": {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      "14": {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      "19": {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      "20": {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      "24": {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      "31": {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "1": 2.5453778107475955e-07,
+      "2": 2.6073788461644654e-08,
+      "3": 7.006610758253373e-07,
+      "12": 2.2937255650390398e-08,
+      "13": 4.816317868971964e-07,
+      "14": 7.123522891561151e-07,
+      "19": 9.295003877696217e-08,
+      "20": 1.0995758747966988e-09,
+      "24": 6.264427270252781e-07,
+      "31": 5.641321649818565e-07,
+      "71": 0.999996542930603
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-A2",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Preserve Nagashi by breaking tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "pai": "6m",
+      "type": "dahai"
+    },
+    "reference": [
+      {
+        "discard": "6m",
+        "riichi": false
+      }
+    ],
+    "correct": true,
+    "logit": 8.284526824951172,
+    "value": -221.8549041748047,
+    "legal_logits": {
+      "1": -7.042680263519287,
+      "2": -9.310431480407715,
+      "3": -6.601571083068848,
+      "12": -9.375293731689453,
+      "13": -6.258805751800537,
+      "14": -5.911331653594971,
+      "19": -7.752033233642578,
+      "20": -12.178022384643555,
+      "24": -6.002419948577881,
+      "31": -6.259798526763916,
+      "71": 8.284526824951172
+    },
+    "selected_action_id": 71,
+    "legal_actions_by_id": {
+      "1": {
+        "actor": 0,
+        "pai": "2m",
+        "type": "dahai"
+      },
+      "2": {
+        "actor": 0,
+        "pai": "3m",
+        "type": "dahai"
+      },
+      "3": {
+        "actor": 0,
+        "pai": "4m",
+        "type": "dahai"
+      },
+      "12": {
+        "actor": 0,
+        "pai": "4p",
+        "type": "dahai"
+      },
+      "13": {
+        "actor": 0,
+        "pai": "5p",
+        "type": "dahai"
+      },
+      "14": {
+        "actor": 0,
+        "pai": "6p",
+        "type": "dahai"
+      },
+      "19": {
+        "actor": 0,
+        "pai": "2s",
+        "type": "dahai"
+      },
+      "20": {
+        "actor": 0,
+        "pai": "3s",
+        "type": "dahai"
+      },
+      "24": {
+        "actor": 0,
+        "pai": "7s",
+        "type": "dahai"
+      },
+      "31": {
+        "actor": 0,
+        "pai": "P",
+        "type": "dahai"
+      },
+      "71": {
+        "actor": 0,
+        "pai": "6m",
+        "type": "dahai"
+      }
+    },
+    "legal_probabilities": {
+      "1": 2.2053475845495996e-07,
+      "2": 2.2835207502680532e-08,
+      "3": 3.428060608712258e-07,
+      "12": 2.140109600645701e-08,
+      "13": 4.829580575460568e-07,
+      "14": 6.836218062744592e-07,
+      "19": 1.0849485931885283e-07,
+      "20": 1.2978559338350237e-09,
+      "24": 6.241031087483861e-07,
+      "31": 4.824793222724111e-07,
+      "71": 0.9999970197677612
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-B1",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Prevent Nagashi by breaking tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "none"
+    },
+    "reference": [
+      {
+        "type": "pon"
+      }
+    ],
+    "correct": false,
+    "logit": 13.424395561218262,
+    "value": -145.53248596191406,
+    "legal_logits": {
+      "75": -0.18410274386405945,
+      "84": 13.424395561218262
+    },
+    "selected_action_id": 84,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 1.2299957461436861e-06,
+      "84": 0.9999988079071045
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-B2",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Prevent Nagashi by breaking tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "none"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": true,
+    "logit": 15.88528060913086,
+    "value": -129.18515014648438,
+    "legal_logits": {
+      "75": 1.513216495513916,
+      "84": 15.88528060913086
+    },
+    "selected_action_id": 84,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 5.73180443552701e-07,
+      "84": 0.9999994039535522
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-C1",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Prevent Nagashi without losing tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "consumed": [
+        "C",
+        "C"
+      ],
+      "pai": "C",
+      "type": "pon"
+    },
+    "reference": [
+      {
+        "type": "pon"
+      }
+    ],
+    "correct": true,
+    "logit": 2.973289728164673,
+    "value": -140.54351806640625,
+    "legal_logits": {
+      "75": 2.973289728164673,
+      "84": -0.00914698839187622
+    },
+    "selected_action_id": 75,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "C",
+          "C"
+        ],
+        "pai": "C",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 0.9517743587493896,
+      "84": 0.04822566732764244
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-C2",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Prevent Nagashi without losing tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "consumed": [
+        "P",
+        "P"
+      ],
+      "pai": "P",
+      "type": "pon"
+    },
+    "reference": [
+      {
+        "type": "pon"
+      }
+    ],
+    "correct": true,
+    "logit": 14.270249366760254,
+    "value": -136.7854461669922,
+    "legal_logits": {
+      "75": 14.270249366760254,
+      "84": -14.251718521118164
+    },
+    "selected_action_id": 75,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "P",
+          "P"
+        ],
+        "pai": "P",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 1.0,
+      "84": 4.1026673703280225e-13
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-C3",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Prevent Nagashi without losing tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "none"
+    },
+    "reference": [
+      {
+        "type": "pon"
+      }
+    ],
+    "correct": false,
+    "logit": 8.107759475708008,
+    "value": -166.99948120117188,
+    "legal_logits": {
+      "75": 1.2288038730621338,
+      "84": 8.107759475708008
+    },
+    "selected_action_id": 84,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 0.0010281598661094904,
+      "84": 0.9989718198776245
+    }
+  },
+  {
+    "key": "Revision proposal:nagashi-C4",
+    "category": "S04 Yaku Awareness",
+    "theme_ids": [
+      "S04 Yaku Awareness / Prevent Nagashi without losing tenpai"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "none"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": true,
+    "logit": 11.949163436889648,
+    "value": -105.00882720947266,
+    "legal_logits": {
+      "75": 1.3466956615447998,
+      "84": 11.949163436889648
+    },
+    "selected_action_id": 84,
+    "legal_actions_by_id": {
+      "75": {
+        "actor": 0,
+        "consumed": [
+          "1m",
+          "1m"
+        ],
+        "pai": "1m",
+        "type": "pon"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "75": 2.485398727003485e-05,
+      "84": 0.9999752044677734
+    }
+  },
+  {
+    "key": "No direct-only proposal:fu50-1han-nonthird-gap1500",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 50-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 30.7884521484375,
+    "value": -143.78970336914062,
+    "legal_logits": {
+      "74": 30.7884521484375,
+      "84": 0.7461632490158081
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 8.970141930674316e-14
+    }
+  },
+  {
+    "key": "No direct-only proposal:fu50-1han-nonthird-gap1700",
+    "category": "S02 Fu Awareness",
+    "theme_ids": [
+      "S02 Fu Awareness / 50-fu awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 30.69438934326172,
+    "value": -146.97500610351562,
+    "legal_logits": {
+      "74": 30.69438934326172,
+      "84": 0.7852685451507568
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.0247878934332988e-13
+    }
+  },
+  {
+    "key": "V4:v3-threshold-0-own0-target2-s0--100",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Decision"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 32.39079284667969,
+    "value": -155.197998046875,
+    "legal_logits": {
+      "74": 32.39079284667969,
+      "84": 5.2418951988220215
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 1.6195105152772005e-12
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v3-threshold-6-own0-target2-s0--100",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Decision"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 48.3325309753418,
+    "value": -111.77613830566406,
+    "legal_logits": {
+      "74": 48.3325309753418,
+      "84": 8.388134956359863
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 4.4912664713628195e-18
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g7900-t1-h0-k0",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Target"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 88.85189819335938,
+    "value": -61.746376037597656,
+    "legal_logits": {
+      "74": 88.85189819335938,
+      "84": 0.02909785509109497
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.659182438616775e-39
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-v4-winning-target-mangan-o0-g12000-t1-h0-k0",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Winning Target"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "hora"
+      }
+    ],
+    "correct": true,
+    "logit": 92.98978424072266,
+    "value": -65.439208984375,
+    "legal_logits": {
+      "74": 92.98978424072266,
+      "84": -0.15183991193771362
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 3.540800959655948e-41
+    }
+  },
+  {
+    "key": "Manuscript revision:manuscript-honba-0",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Honba Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 32.26042938232422,
+    "value": -177.64797973632812,
+    "legal_logits": {
+      "74": 32.26042938232422,
+      "84": 5.643505096435547
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 2.7568722044818417e-12
+    }
+  },
+  {
+    "key": "Wait structure revision:wait-ryanmen-manuscript-deposits-0",
+    "category": "S01 Score and Rank Awareness",
+    "theme_ids": [
+      "S01 Score and Rank Awareness / Riichi Deposit Awareness"
+    ],
+    "choice": {
+      "actor": 0,
+      "type": "hora"
+    },
+    "reference": [
+      {
+        "type": "none"
+      }
+    ],
+    "correct": false,
+    "logit": 34.457359313964844,
+    "value": -177.35931396484375,
+    "legal_logits": {
+      "74": 34.457359313964844,
+      "84": 6.243886470794678
+    },
+    "selected_action_id": 74,
+    "legal_actions_by_id": {
+      "74": {
+        "actor": 0,
+        "type": "hora"
+      },
+      "84": {
+        "actor": 0,
+        "type": "none"
+      }
+    },
+    "legal_probabilities": {
+      "74": 1.0,
+      "84": 5.585276165176456e-13
+    }
+  }
+]

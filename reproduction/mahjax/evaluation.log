@@ -1,0 +1,24 @@
+Built 152 of 152 wait cache CacheInfo(hits=806, misses=173, maxsize=None, currsize=173)
+Model loaded
+progress 1 / 152
+progress 11 / 152
+progress 21 / 152
+progress 31 / 152
+progress 41 / 152
+progress 51 / 152
+progress 61 / 152
+progress 71 / 152
+progress 81 / 152
+progress 91 / 152
+progress 101 / 152
+progress 111 / 152
+progress 121 / 152
+progress 131 / 152
+progress 141 / 152
+progress 151 / 152
+RESULT Counter({True: 88, False: 64})
+S01 Score and Rank Awareness Counter({True: 11, False: 5})
+S02 Fu Awareness Counter({True: 13, False: 11})
+S03 Han Awareness Counter({True: 30, False: 23})
+S04 Yaku Awareness Counter({True: 34, False: 25})
+themes exact 5 43

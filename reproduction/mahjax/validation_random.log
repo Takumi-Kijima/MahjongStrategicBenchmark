@@ -1,0 +1,18 @@
+seed 117 {'attempted': 18, 'exact': 18}
+seed 118 {'attempted': 13, 'exact': 13}
+seed 119 {'attempted': 5, 'exact': 5}
+seed 120 {'attempted': 11, 'exact': 11}
+seed 121 {'attempted': 20, 'exact': 20}
+seed 122 {'attempted': 20, 'exact': 20}
+seed 123 {'attempted': 19, 'exact': 19}
+seed 124 {'attempted': 13, 'exact': 13}
+seed 125 {'attempted': 9, 'exact': 9}
+seed 126 {'attempted': 22, 'exact': 22}
+seed 127 {'attempted': 21, 'exact': 21}
+seed 128 {'attempted': 14, 'exact': 14}
+seed 129 {'attempted': 9, 'exact': 9}
+seed 130 {'attempted': 19, 'exact': 19}
+seed 131 {'attempted': 19, 'exact': 19}
+seed 132 {'attempted': 17, 'exact': 17}
+validation {'attempted': 249, 'exact': 249} differences {}
+coverage {'dahai': 36, 'after_chi': 222, 'tsumo': 213, 'after_pon': 185, 'after_daiminkan': 28, 'after_ankan': 2}
