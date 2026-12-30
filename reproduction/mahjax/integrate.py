@@ -138,19 +138,12 @@ def main():
     assert (overall["correct"],overall["exact_themes"])==(88,5)
     assert (win_rows[0]["eligible"],win_rows[0]["selected_ron"],win_rows[0]["insufficient_ron_accepted"])==(126,126,51)
 
-    # Preserve historical rows. Replace only this model's rows, grouping
-    # case responses in their existing scenario order.
+    # Preserve historical rows and their order. Replace only this model's rows.
     for path,new in [("results/case_level_results.csv",list(entries.values())),("validation/response_validation.csv",list(validation.values())),
         ("results/overall_accuracy.csv",[overall]),("results/category_accuracy.csv",cats),("results/theme_results.csv",theme_rows),("results/winning_offer_summary.csv",win_rows)]:
         fields,old=read_csv(path)
         old=[r for r in old if r["model"]!=MODEL]
-        if path in ("results/case_level_results.csv","validation/response_validation.csv"):
-            grouped=defaultdict(list)
-            for r in old: grouped[r["key"]].append(r)
-            fresh={r["key"]:r for r in new}
-            rows=[r for c in cases for r in [*grouped[c["key"]],fresh[c["key"]]]]
-        else:
-            rows=old+new
+        rows=old+new
         write_csv(path,fields,rows)
 
     view=ROOT/"viewer.html"
